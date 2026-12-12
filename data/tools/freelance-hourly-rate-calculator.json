@@ -1,0 +1,153 @@
+{
+  "slug": "freelance-hourly-rate-calculator",
+  "name": "Freelance Hourly & Project Rate Calculator (US)",
+  "shortName": "Freelance Hourly Rate",
+  "icon": "freelance-rate",
+  "primaryCategory": "freelance-tax",
+  "categories": ["freelance-tax"],
+  "seoTitle": "Freelance Hourly & Project Rate Calculator | {{brandName}}",
+  "metaDescription": "Calculate your minimum US freelance hourly rate, 8-hour day rate, and fixed project quote after 1099 taxes, overhead, PTO, and admin hours.",
+  "h1": "Freelance Hourly & Project Rate Calculator (US)",
+  "intro": "Stop dividing your old W-2 salary by 2,080 hours. Calculate the exact hourly rate, full-day rate, and fixed-price project quote you need in the US to hit your target take-home income after 1099 taxes, software/health overhead, paid time off, and non-billable admin hours.",
+  "cardSummary": "Calculate your true US freelance hourly rate, day rate, and project quote after 1099 taxes, PTO, and non-billable time.",
+  "highlights": ["Billable Utilization Math", "Hourly, Day & Project Quotes"],
+  "keywords": [
+    "freelance hourly rate calculator",
+    "freelance rate calculator us",
+    "consulting hourly rate calculator",
+    "freelance project quote calculator",
+    "w2 to 1099 hourly rate calculator"
+  ],
+  "updatedLabel": "Calibrated for US 1099 Contractors & Consultants",
+  "presets": {},
+  "defaults": {
+    "targetAnnualTakeHome": 95000,
+    "annualBusinessExpenses": 8400,
+    "effectiveTaxRatePercent": 28,
+    "vacationWeeksPerYear": 4,
+    "holidaysAndSickDays": 10,
+    "workHoursPerWeek": 40,
+    "billableUtilizationPercent": 65,
+    "projectEstimatedHours": 35,
+    "projectBufferPercent": 15
+  },
+  "guide": [
+    {
+      "id": "how-to-use",
+      "heading": "How to Use This US Freelance Hourly & Project Rate Calculator",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The single biggest pricing mistake new US freelancers and independent consultants make is taking a desired $100,000 salary, dividing it by 2,080 work hours (40 hours × 52 weeks), and charging $48/hour. In reality, an independent 1099 business owner pays both halves of FICA (15.3% self-employment tax), covers their own health insurance and software stack, gets zero paid holidays or vacation days, and spends roughly 30% to 40% of every week on non-billable proposals, client calls, bookkeeping, and marketing."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Enter your Target Annual Net Take-Home Pay—the actual after-tax cash you want landing in your personal checking account each year.",
+            "Add your Annual Business Expenses (software subscriptions, health insurance premiums, equipment, coworking, professional liability insurance, and payment processing fees) and your Estimated Combined Tax Rate % (typically 25%–32% for US self-employment + federal/state income taxes).",
+            "Set your Time Off: enter how many Vacation Weeks and Holidays / Sick Days you plan to take off per year so your rate funds your own paid time off.",
+            "Adjust your Weekly Work Hours and Billable Utilization % (60%–70% is standard for active solo freelancers, meaning 24 to 28 truly billable client hours out of a 40-hour workweek).",
+            "To price a fixed-fee engagement, enter the Project Estimated Hours and a Scope Buffer % (15%–20% recommended) to see your instant fixed project quote, then click Copy Summary."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "formula-breakdown",
+      "heading": "The US Freelance Rate Formula & Why 2,080 Hours Is a Myth",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Working backward from after-tax take-home pay requires three concrete accounting steps: grossing up your net income target for self-employment and income taxes, adding annual business overhead, and dividing that required gross revenue strictly by the hours a client pays for."
+        },
+        {
+          "type": "formula",
+          "label": "Minimum Viable Hourly Rate & Project Quote Equations",
+          "expression": "Required Gross Revenue = (Target Take-Home ÷ (1 - Tax Rate)) + Business Expenses | Annual Billable Hours = (52 - Vacation Wks - (Holidays ÷ 5)) × Weekly Hours × Utilization % | Hourly Rate = Required Gross Revenue ÷ Annual Billable Hours"
+        },
+        {
+          "type": "paragraph",
+          "text": "Look at what happens to a US designer, developer, or marketer targeting $95,000 in after-tax take-home pay with $8,400/year in business expenses ($700/mo), a 28% combined effective tax rate, 4 weeks of vacation, 10 holidays/sick days (46 working weeks), and 65% billable utilization (26 billable hours/week = 1,196 billable hours/year):"
+        },
+        {
+          "type": "table",
+          "caption": "Real US Freelancer Breakdown: Why a $95,000 Take-Home Goal Requires ~$117/Hour (Not $46/Hour)",
+          "headers": ["Financial / Time Metric", "Calculation", "Result"],
+          "rows": [
+            ["Target Annual After-Tax Take-Home", "Personal cash goal", "$95,000.00"],
+            ["Pre-Tax Net Profit Needed (at 28% tax)", "$95,000 ÷ (1 - 0.28)", "$131,944.44"],
+            ["Plus Annual Business Overhead ($700/mo)", "$131,944.44 + $8,400.00", "$140,344.44 Gross Revenue"],
+            ["Actual Working Weeks per Year", "52 - 4 vacation - 2 holiday/sick wks", "46.0 weeks"],
+            ["True Annual Billable Hours (65% of 40h)", "46 wks × 26 billable hrs/wk", "1,196 billable hours"],
+            ["Minimum Viable Hourly Rate", "$140,344.44 ÷ 1,196 hrs", "$117.34 / hour"],
+            ["Full-Day Rate (8 Billable Hours)", "$117.34 × 8", "$938.76 / day"],
+            ["35-Hour Project Quote (+15% Buffer)", "40.25 buffered hrs × $117.34", "$4,723.13 fixed quote"]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Rule of Thumb: The W-2 to 1099 Hourly Multiplier",
+          "text": "A fast sanity check used by veteran US agencies and contractors is to divide your desired W-2 annual salary by 1,000 (instead of 2,080). Under that rule, a $115,000 W-2 salary requires roughly $115/hour as an independent 1099 contractor—aligning closely with our exact utilization and tax formula above."
+        }
+      ]
+    },
+    {
+      "id": "maximize-profit",
+      "heading": "Actionable Tips to Raise Your Effective Hourly Rate",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "1. Quote Fixed-Price Projects or Monthly Retainers Using Your Buffered Rate"
+        },
+        {
+          "type": "paragraph",
+          "text": "Charging strictly by the hour punishes you for getting faster and triggers client anxiety on every invoice. Use this calculator internally to compute your 35-hour + 15% buffer project price ($4,725), then present a flat-fee deliverable proposal tied to business outcomes. As your templates and workflow speed up, your effective hourly earnings climb past $150–$200/hr."
+        },
+        {
+          "type": "subheading",
+          "text": "2. Audit Your Billable Utilization for Two Weeks"
+        },
+        {
+          "type": "paragraph",
+          "text": "Most solo freelancers overestimate their billable hours until they track them with a timer. Between Slack messages, discovery calls that do not close, revisions, and invoicing, hitting more than 25–28 billable hours a week sustainably is rare. Pricing at 60%–65% utilization gives you breathing room during slower client transition weeks."
+        },
+        {
+          "type": "subheading",
+          "text": "3. Add a Rush Fee (25%–50%) for Weekend or 48-Hour Turnarounds"
+        },
+        {
+          "type": "paragraph",
+          "text": "Once you know your baseline day rate ($940/day), protecting your calendar becomes straightforward. Include a standard clause in your statement of work noting that expedited requests compressing standard timelines incur a +25% to +50% rush multiplier."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How many billable hours per week is realistic for a full-time US freelancer?",
+      "answer": "For a solo freelancer working 40 hours per week, 24 to 28 billable hours (60% to 70% utilization) is realistic over a full year. The remaining 12 to 16 hours per week go toward lead generation, discovery calls, proposals, client communication, bookkeeping, and professional development."
+    },
+    {
+      "question": "How do I convert a W-2 salary to a 1099 contractor hourly rate?",
+      "answer": "Because a 1099 contractor covers the employer half of FICA (7.65%), their own PTO/holidays (~10% of the year), health insurance/retirement, and non-billable downtime, your 1099 hourly rate generally needs to be 1.4x to 1.8x higher than an equivalent W-2 hourly wage."
+    },
+    {
+      "question": "What effective tax rate should I enter for US freelance income?",
+      "answer": "Most profitable full-time US freelancers set aside 25% to 32% of net business profit to cover both the 15.3% federal self-employment tax (roughly 14.13% effective after the 92.35% Schedule SE adjustment) and federal plus state income taxes. You can run your exact numbers in our 1099 Self-Employment Tax Estimator."
+    },
+    {
+      "question": "Why should I add a 15%–20% buffer to fixed-price project quotes?",
+      "answer": "Even well-scoped projects experience minor feedback rounds, stakeholder delays, or edge-case revisions. Building a 15% to 20% time buffer into fixed-fee quotes protects your target hourly rate without nickel-and-diming the client for small adjustments."
+    },
+    {
+      "question": "How should I calculate my freelance day rate?",
+      "answer": "Multiply your minimum viable hourly rate by 8 hours (and never offer a day-rate discount unless the client guarantees a multi-week or monthly block booking upfront, which saves you non-billable sales time)."
+    }
+  ],
+  "relatedSlugs": [
+    "1099-self-employment-tax-calculator",
+    "quarterly-estimated-tax-calculator",
+    "stripe-paypal-fee-calculator"
+  ]
+}

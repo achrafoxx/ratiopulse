@@ -1,0 +1,152 @@
+{
+  "slug": "roas-break-even-calculator",
+  "name": "ROAS & Break-Even ROAS Calculator",
+  "shortName": "ROAS & Break-Even",
+  "icon": "roas",
+  "primaryCategory": "marketing-ads",
+  "categories": ["marketing-ads", "ecommerce"],
+  "seoTitle": "ROAS & Break-Even ROAS Calculator | {{brandName}}",
+  "metaDescription": "Calculate Return on Ad Spend (ROAS), exact Break-Even ROAS from your product margins, Target ROAS for desired profit, and net ad profit in USD.",
+  "h1": "ROAS & Break-Even ROAS Calculator",
+  "intro": "Stop guessing whether a 2.5x ROAS is making or losing money. Calculate your actual ROAS, exact Break-Even ROAS from your COGS and shipping margins, Target ROAS for your profit goal, and net ad profit in real time.",
+  "cardSummary": "Calculate actual ROAS, exact Break-Even ROAS from product margins, Target ROAS, and net ad profit for Meta, Google, or TikTok ads.",
+  "highlights": ["Break-Even & Target ROAS", "% Margin or Unit $ Mode"],
+  "keywords": [
+    "roas calculator",
+    "break even roas calculator",
+    "target roas calculator",
+    "return on ad spend calculator",
+    "ecommerce ad profit calculator"
+  ],
+  "updatedLabel": "Built for US Meta, Google & TikTok Advertisers",
+  "presets": {},
+  "defaults": {
+    "marginMode": "percent",
+    "adSpend": 2500,
+    "adRevenue": 8250,
+    "cogsPercent": 28,
+    "shippingPercent": 9,
+    "paymentFeePercent": 3,
+    "averageOrderValue": 75,
+    "cogsDollar": 21,
+    "fulfillmentDollar": 6.75,
+    "paymentFeeDollar": 2.25,
+    "targetNetMarginPercent": 20
+  },
+  "guide": [
+    {
+      "id": "how-to-use",
+      "heading": "How to Use This ROAS & Break-Even Calculator",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Advertising platforms like Meta Ads Manager, Google Ads, and TikTok Ads celebrate a '3.0x ROAS' as a win—but a 3.0x ROAS can actually lose cash if your landed product cost, shipping, and processing fees eat 70% of every dollar collected. Before scaling your daily ad budget, you need to know your exact Break-Even ROAS and Target ROAS."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Choose how you want to define your margins: switch between 'By % of Revenue' (fastest if you know your average COGS, shipping, and fee percentages) or 'By Unit Order ($)' (enter your exact Average Order Value and dollar costs per order).",
+            "Enter your Total Ad Spend and Ad-Attributed Revenue in US dollars to see your Actual ROAS, MER Ad Spend %, and Net Ad Profit.",
+            "Set your Target Net Margin % (for example, 15% or 20% bottom-line profit after ad spend and variable costs) to reveal the minimum Target ROAS your campaigns must maintain.",
+            "Compare Actual ROAS against Break-Even ROAS in the KPI cards and revenue split bar, then click Copy Summary to save the campaign benchmark."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "formula-breakdown",
+      "heading": "ROAS & Break-Even Formula with Real US E-commerce Examples",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "ROAS measures gross revenue generated for every $1.00 spent on ads. Break-Even ROAS answers a sharper question: given your pre-ad contribution margin (what remains of each sales dollar after COGS, shipping, and merchant processing), what is the minimum ROAS required so Net Ad Profit equals $0.00?"
+        },
+        {
+          "type": "formula",
+          "label": "Core ROAS & Break-Even Equations",
+          "expression": "Actual ROAS = Ad Revenue ÷ Ad Spend | Break-Even ROAS = 1 ÷ Pre-Ad Contribution Margin Ratio | Target ROAS = 1 ÷ (Contribution Margin Ratio - Target Net Margin Ratio)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Suppose a US Shopify brand spends $2,500 on Meta Ads and generates $8,250 in revenue (a 3.30x ROAS). If COGS is 28%, shipping/fulfillment is 9%, and payment/platform fees are 3%, total variable costs equal 40%—leaving a 60% (0.60) pre-ad contribution margin. Dividing 1 by 0.60 produces a Break-Even ROAS of 1.67x. Because 3.30x sits well above 1.67x, the campaign produces $2,450 in net ad profit (a 29.70% net margin on ad sales)."
+        },
+        {
+          "type": "table",
+          "caption": "How Product Margin Dictates Break-Even & 20% Profit Target ROAS",
+          "headers": ["Total Variable Cost %", "Pre-Ad Contribution Margin", "Break-Even ROAS", "Target ROAS (for 20% Net Margin)"],
+          "rows": [
+            ["30% (e.g., high-margin supplements)", "70%", "1.43x (143%)", "2.00x (200%)"],
+            ["40% (typical DTC Shopify brand)", "60%", "1.67x (167%)", "2.50x (250%)"],
+            ["50% (apparel or heavier shipping)", "50%", "2.00x (200%)", "3.33x (333%)"],
+            ["65% (low-margin reseller)", "35%", "2.86x (286%)", "6.67x (667%)"],
+            ["75% (thin-margin dropship)", "25%", "4.00x (400%)", "20.00x (2,000%)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Watch Out for Platform Attribution Over-Reporting",
+          "text": "Ad platforms often double-count view-through conversions across Meta, Google, and TikTok. Always cross-check platform ROAS against your storewide Marketing Efficiency Ratio (MER = Total Store Revenue ÷ Total Ad Spend) inside this calculator."
+        }
+      ]
+    },
+    {
+      "id": "maximize-roas",
+      "heading": "Actionable Tips to Lower Your Break-Even ROAS & Scale Profitably",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "1. Raise Average Order Value (AOV) Through Bundles & Tiered Free Shipping"
+        },
+        {
+          "type": "paragraph",
+          "text": "Notice in the table above how dropping variable costs from 50% to 40% cuts your Break-Even ROAS from 2.00x to 1.67x. Adding multi-pack bundles or setting a 'Free US Shipping at $75' threshold spreads your fixed fulfillment label across more revenue, improving your contribution margin without needing cheaper ad clicks."
+        },
+        {
+          "type": "subheading",
+          "text": "2. Separate Prospecting Target ROAS from Retargeting ROAS"
+        },
+        {
+          "type": "paragraph",
+          "text": "Warm retargeting campaigns routinely show 5.0x–8.0x ROAS, while cold top-of-funnel prospecting may run at 1.9x–2.3x. Judging both by the same blended benchmark can trick you into shutting off the exact prospecting ads feeding your customer pipeline. If your product has strong repeat purchases (LTV), you can safely bid closer to Break-Even ROAS on first-order acquisition."
+        },
+        {
+          "type": "subheading",
+          "text": "3. Include Pick-Pack, Returns, and Agency Retainers in Your Margin Check"
+        },
+        {
+          "type": "paragraph",
+          "text": "Omitted costs like a 3% return rate, 3PL pick-and-pack fees, or credit card fees create false confidence. Enter every true per-order variable cost here so your Break-Even ROAS serves as an honest guardrail for your media buyer."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is a good ROAS for e-commerce in the US?",
+      "answer": "There is no universal 'good' ROAS because profitability depends entirely on your product margins. A SaaS or supplement brand with a 75% contribution margin is profitable above 1.33x ROAS, while a reseller with a 35% margin loses money below 2.86x ROAS. Most US DTC brands aim for 2.5x to 4.0x on cold traffic."
+    },
+    {
+      "question": "How do you calculate Break-Even ROAS?",
+      "answer": "Subtract all variable costs (COGS, shipping, packaging, and merchant fees) from 100% to get your Pre-Ad Contribution Margin percentage, then divide 1 by that decimal. For example, a 60% contribution margin (0.60) gives 1 ÷ 0.60 = 1.67x Break-Even ROAS."
+    },
+    {
+      "question": "What is the difference between Break-Even ROAS and Target ROAS?",
+      "answer": "Break-Even ROAS is the exact point where your campaign generates $0.00 net profit ($0 loss, $0 gain). Target ROAS adds your desired net profit margin (such as 15% or 20% of revenue) on top of variable costs so every dollar spent on ads produces real bottom-line cash."
+    },
+    {
+      "question": "Why does Target ROAS show 'Not Achievable' when I enter a high target margin?",
+      "answer": "You cannot earn a higher net profit margin after ads than your product earns before ads. If your pre-ad contribution margin is 45% and you ask for a 50% net margin, no positive ROAS can satisfy that goal—you must either lower variable costs or choose a smaller target net margin."
+    },
+    {
+      "question": "What is MER (Marketing Efficiency Ratio) and how does it relate to ROAS?",
+      "answer": "MER is your storewide Total Revenue divided by Total Ad Spend across all channels. Using storewide revenue and total ad spend in this calculator gives you your blended Break-Even MER, eliminating inflated in-platform attribution numbers."
+    }
+  ],
+  "relatedSlugs": [
+    "cpm-cpc-funnel-calculator",
+    "ltv-cac-ratio-calculator",
+    "tiktok-shop-profit-calculator",
+    "shopify-fee-calculator"
+  ]
+}

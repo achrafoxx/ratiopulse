@@ -1,0 +1,160 @@
+{
+  "slug": "utm-builder-generator",
+  "name": "UTM Campaign URL Builder & Parameter Generator",
+  "shortName": "UTM URL Builder",
+  "icon": "utm",
+  "primaryCategory": "marketing-ads",
+  "categories": ["marketing-ads", "seo-tools"],
+  "seoTitle": "UTM Campaign URL Builder (GA4) | {{brandName}}",
+  "metaDescription": "Build clean, URL-encoded Google Analytics 4 (GA4) UTM tracking links with presets for Meta Ads, Google Ads, TikTok Ads, Newsletters, and Influencers.",
+  "h1": "UTM Campaign URL Builder & Parameter Generator",
+  "intro": "Create clean, properly encoded Google Analytics 4 (GA4) campaign URLs in seconds—with channel presets for Meta Ads, Google Ads, TikTok Ads, Email Newsletters, and Influencers, automatic lowercase normalization, and instant GA4 Channel Group verification.",
+  "cardSummary": "Build clean GA4 UTM tracking URLs with Meta, Google, TikTok, Newsletter, and Influencer presets plus automatic lowercase encoding.",
+  "highlights": ["GA4 Channel Verification", "Meta / Google / TikTok Presets"],
+  "keywords": [
+    "utm builder",
+    "utm campaign url builder",
+    "ga4 utm generator",
+    "utm parameter builder",
+    "campaign tracking link generator"
+  ],
+  "updatedLabel": "Aligned with Google Analytics 4 Default Channel Groups",
+  "presets": {},
+  "defaults": {
+    "presetId": "meta",
+    "baseUrl": "{{url}}/tools/roas-break-even-calculator",
+    "utmSource": "facebook",
+    "utmMedium": "paid_social",
+    "utmCampaign": "q4_retargeting_offer",
+    "utmTerm": "",
+    "utmContent": "ugc_video_hook_1",
+    "utmId": "",
+    "enforceCleanFormat": true
+  },
+  "guide": [
+    {
+      "id": "how-to-use",
+      "heading": "How to Use This GA4 UTM Campaign URL Builder",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Without consistent UTM (Urchin Tracking Module) parameters, paid social clicks, email blasts, and influencer links get dumped into 'Direct' or 'Unassigned' inside Google Analytics 4—making it impossible to tell which ad creative or creator actually drove revenue. This UTM builder encodes your links cleanly while validating that your `utm_source` and `utm_medium` map into the right GA4 Default Channel Group."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Pick a Channel Preset (Meta Ads, Google Ads, TikTok Ads, Email Newsletter, Influencer, or Custom) to pre-fill GA4-compliant `utm_source` and `utm_medium` pairings.",
+            "Paste your full Destination Landing Page URL—existing query parameters (like `?variant=123`) and `#section` anchors are automatically preserved in the right order.",
+            "Enter a descriptive `utm_campaign` name (for example, `black_friday_2026` or `spring_lead_magnet`) plus optional `utm_content` (to A/B test ad hooks or email buttons), `utm_term` (paid keyword or audience name), and `utm_id` (GA4 Campaign ID).",
+            "Keep 'Enforce Clean Lowercase & Underscores' ON to stop capitalization typos (like `Facebook` vs. `facebook`) from fragmenting your GA4 reports.",
+            "Check the Expected GA4 Channel badge, then click Copy Tracking URL to paste the finished link into your ad manager or email platform."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "utm-breakdown",
+      "heading": "The 5 Standard UTM Parameters & GA4 Channel Mapping Rules",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Google Analytics 4 uses strict regex rules on `utm_source` and `utm_medium` to bucket sessions into Default Channel Groups such as Paid Social, Paid Search, Email, and Display. Using ad-hoc medium names like `fb-ad` or `promo` sends paid traffic into the 'Unassigned' bucket in GA4 acquisition reports, obscuring where a $5,000 monthly ad budget actually converted."
+        },
+        {
+          "type": "formula",
+          "label": "Standard GA4 Campaign URL Structure",
+          "expression": "https://yourdomain.com/landing-page?utm_source={platform}&utm_medium={channel}&utm_campaign={campaign}&utm_content={creative_variant}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Consider a US direct-to-consumer store launching a holiday bundle across Meta Ads, TikTok Spark Ads, and a Klaviyo subscriber email on the same morning. Without UTMs, all three sources blur together inside Shopify and GA4 whenever mobile in-app browsers strip HTTP referrer headers. By tagging each destination link cleanly—for example, `utm_source=facebook&utm_medium=paid_social&utm_campaign=holiday_bundle_2026&utm_content=ugc_hook_1` versus `utm_source=klaviyo&utm_medium=email&utm_campaign=holiday_bundle_2026&utm_content=hero_cta`—your marketing team sees exact revenue, bounce rate, and conversion rate per channel and per creative angle."
+        },
+        {
+          "type": "table",
+          "caption": "Recommended GA4-Safe UTM Naming Conventions for US Marketers",
+          "headers": ["Marketing Channel", "utm_source", "utm_medium", "GA4 Channel Group Result"],
+          "rows": [
+            ["Meta Ads (FB / IG)", "facebook / instagram", "paid_social", "Paid Social"],
+            ["TikTok Paid Ads", "tiktok", "paid_social", "Paid Social"],
+            ["Google Search Ads", "google", "cpc", "Paid Search"],
+            ["Klaviyo / Mailchimp Email", "klaviyo / newsletter", "email", "Email"],
+            ["Creator / Influencer Bio", "instagram / youtube", "influencer", "Organic Social / Creator"],
+            ["Partner Affiliate Link", "partner_name", "affiliate", "Affiliates"]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Never Put UTM Parameters on Internal Links Inside Your Own Website",
+          "text": "Adding `?utm_source=homepage` to a banner button linking to another page on your own domain overwrites the visitor's original Google Ads or Meta attribution and starts a brand-new GA4 session—destroying conversion attribution. Only use UTM links on external traffic coming INTO your site."
+        }
+      ]
+    },
+    {
+      "id": "best-practices",
+      "heading": "Actionable Tips for Clean Attribution Across Meta, Google & Email",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "1. Always Use Lowercase and Underscores Across Your Whole Team"
+        },
+        {
+          "type": "paragraph",
+          "text": "GA4 treats `utm_source=Email`, `utm_source=email`, and `utm_source=EMAIL` as three completely separate traffic sources. Standardizing on lowercase letters and underscores (or hyphens) keeps every spreadsheet export and Looker Studio dashboard clean without manual regex cleanup."
+        },
+        {
+          "type": "subheading",
+          "text": "2. Use utm_content to Track Winning Hooks & Email CTA Placements"
+        },
+        {
+          "type": "paragraph",
+          "text": "When running three video variations inside the same Meta ad set or placing two links inside a weekly Klaviyo email, keep `utm_source`, `utm_medium`, and `utm_campaign` identical and vary only `utm_content` (for example, `ugc_hook_problem` vs. `static_comparison_chart`, or `top_button` vs. `ps_text_link`)."
+        },
+        {
+          "type": "subheading",
+          "text": "3. Pair Clean Canonical Tags with UTM Landing Pages for SEO Safety"
+        },
+        {
+          "type": "paragraph",
+          "text": "Because UTM links create parameterized URLs like `/offer?utm_source=tiktok...`, confirm every landing page outputs a clean self-referencing `<link rel=\"canonical\" href=\"https://yourdomain.com/offer\" />` tag so Google Search never accidentally indexes duplicate campaign URLs."
+        },
+        {
+          "type": "subheading",
+          "text": "4. Include utm_id When Importing Meta or TikTok Ad Spend Into GA4"
+        },
+        {
+          "type": "paragraph",
+          "text": "If you upload non-Google ad cost CSVs or connect a data pipeline to Google Analytics 4 so you can see true blended ROAS inside GA4's Advertising workspace, GA4 requires a matching `utm_id` parameter (Campaign ID) on every clicked ad URL. Populating our optional `utm_id` field with a short, stable code like `meta_q4_2026` lets GA4 join ad spend directly to landing-page revenue without manual spreadsheet lookups."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which UTM parameters are required by Google Analytics 4?",
+      "answer": "At a minimum, always include utm_source, utm_medium, and utm_campaign. Without both utm_source and utm_medium, GA4 cannot assign the session to the correct Default Channel Group and may label traffic as Unassigned."
+    },
+    {
+      "question": "Are UTM parameters case-sensitive in GA4?",
+      "answer": "Yes. 'Facebook' and 'facebook' are logged as two separate rows in GA4 reports. Leaving our Clean Lowercase & Underscores toggle enabled guarantees consistent lowercase formatting automatically."
+    },
+    {
+      "question": "Do UTM parameters hurt my Google SEO rankings or create duplicate content?",
+      "answer": "No—as long as your pages include proper canonical tags pointing to the clean base URL without query parameters. Googlebot recognizes standard UTM parameters and consolidates ranking signals onto the canonical URL."
+    },
+    {
+      "question": "What happens if my destination URL already has a question mark (?) or a #hash anchor?",
+      "answer": "Our builder uses the native URL API to safely append UTM parameters using '&' if query parameters already exist, and keeps any `#section` hash fragment cleanly at the very end of the URL so your links never break."
+    },
+    {
+      "question": "Should I use utm_source=facebook with utm_medium=cpc or paid_social?",
+      "answer": "Both map to Paid Social in GA4 when paired with 'facebook', 'instagram', or 'tiktok', though 'paid_social' is the cleanest modern standard because it distinguishes paid social traffic clearly from Google Search 'cpc' traffic at a glance."
+    }
+  ],
+  "relatedSlugs": [
+    "roas-break-even-calculator",
+    "cpm-cpc-funnel-calculator",
+    "email-marketing-roi-calculator",
+    "meta-tag-og-generator"
+  ]
+}

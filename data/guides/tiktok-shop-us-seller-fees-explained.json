@@ -1,0 +1,181 @@
+{
+  "slug": "tiktok-shop-us-seller-fees-explained",
+  "title": "TikTok Shop US Seller Fees Explained (2026 Breakdown & Profit Margins)",
+  "shortTitle": "TikTok Shop US Seller Fees (2026)",
+  "seoTitle": "TikTok Shop US Seller Fees Explained (2026) | {{brandName}}",
+  "metaDescription": "2026 US TikTok Shop seller fee breakdown: 6%–8% category referral fees, creator affiliate math, FBT fulfillment, coupons, and real margin tables.",
+  "h1": "TikTok Shop US Seller Fees Explained (2026 Breakdown & Profit Margins)",
+  "excerpt": "Understand every fee deducted from a US TikTok Shop payout in 2026—from 6%–8% category referral tiers and creator affiliate bases to seller-funded vs. platform-funded coupons, FBT shipping, and GMV Max ad stacking.",
+  "category": "ecommerce",
+  "categoryLabel": "E-commerce",
+  "readingTimeMinutes": 8,
+  "publishedDate": "2026-12-09",
+  "updatedDate": "2026-12-10",
+  "lastVerified": "December 2026",
+  "author": "Achraf Fedjikh",
+  "officialSources": [
+    {
+      "label": "TikTok Shop Academy (US Seller Center)",
+      "url": "https://seller-us.tiktok.com/university/"
+    }
+  ],
+  "keyTakeaways": [
+    "Standard US TikTok Shop referral fees range from 6% to 8% depending on product category (with 5% for qualifying collectibles/fine jewelry and 3% temporary new-seller promos), and payment processing is bundled inside that rate.",
+    "TikTok calculates its referral fee on (Selling Price - Seller Discount + Buyer-Paid Shipping), excluding US state sales tax.",
+    "Creator affiliate commissions apply strictly to (Selling Price - Seller Discount)—never to shipping or state sales tax.",
+    "Stacking a 15%–20% open affiliate commission, a seller-funded flash coupon, and GMV Max ad spend is the #1 reason high-GMV TikTok Shop launches lose cash."
+  ],
+  "featuredCalculators": [
+    {
+      "slug": "tiktok-shop-profit-calculator",
+      "label": "TikTok Shop Seller Fee & Profit Calculator",
+      "reason": "Model 6% vs. 8% referral tiers, affiliate commissions, shipping, and net profit per order."
+    },
+    {
+      "slug": "roas-break-even-calculator",
+      "label": "ROAS & Break-Even ROAS Calculator",
+      "reason": "Find the minimum GMV Max / Spark Ads ROAS required to stay cash-flow positive."
+    },
+    {
+      "slug": "amazon-fba-profit-calculator",
+      "label": "Amazon FBA & FBM Profit Calculator",
+      "reason": "Compare your TikTok Shop unit margins directly against Amazon US 15% referral + FBA fees."
+    }
+  ],
+  "sections": [
+    {
+      "id": "complete-fee-architecture",
+      "heading": "How TikTok Shop US Seller Fees Work in 2026",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Compared with Etsy (which charges separate listing, transaction, payment processing, and Offsite Ads fees) or Amazon (which averages 15% referral fees before FBA pick-and-pack), TikTok Shop US looks remarkably simple on paper. There is no per-item listing fee, no monthly store subscription fee, and no separate 2.9% + $0.30 credit card gateway charge."
+        },
+        {
+          "type": "paragraph",
+          "text": "Instead, TikTok Shop bundles card processing into a single category-based referral fee—ranging between 6% and 8% depending on product category under the 2026 US Seller Fee Schedule. Where sellers get tripped up is not the base platform commission itself, but how TikTok's referral base interacts with buyer shipping, seller coupons, Fulfilled by TikTok (FBT) rates, refund administration fees, and 12%–25% creator affiliate payouts."
+        },
+        {
+          "type": "table",
+          "caption": "2026 US TikTok Shop Fee Schedule Overview",
+          "headers": ["Fee / Deduction Type", "Typical US Rate", "What Base Amount It Applies To"],
+          "rows": [
+            ["Standard Category Referral Fee", "6.0% – 8.0%", "(Item Price - Seller Discount) + Buyer-Paid Shipping (ex-tax)"],
+            ["Collectibles & Select Fine Jewelry", "5.0%", "(Item Price - Seller Discount) + Buyer-Paid Shipping (ex-tax)"],
+            ["New Seller Promotional Window", "3.0% (capped/time-limited)", "Eligible orders during approved US onboarding period"],
+            ["Payment Processing Fee", "$0.00 (Included)", "Bundled directly inside the category referral fee"],
+            ["Creator Affiliate Commission", "10% – 25% (seller-set)", "Discounted item price only (excludes shipping & sales tax)"],
+            ["Refund Administration Fee", "20% of original referral fee", "Retained on refunded orders (capped at $5.00 per unit)"]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exact-settlement-formulas",
+      "heading": "Exact Payout Formulas: Seller Coupons vs. Platform Vouchers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every accurate TikTok Shop P&L sheet separates discounts into two completely different buckets: Seller-Funded Discounts (store coupons, flash deals, or 'Buy X Get Y%' offers you configure in Seller Center) and TikTok-Funded Vouchers (platform-subsidized new-customer or seasonal coupons paid by TikTok)."
+        },
+        {
+          "type": "formula",
+          "label": "US TikTok Shop Referral & Affiliate Base Equations",
+          "expression": "Referral Fee = Referral % × (Item Price - Seller-Funded Discount + Buyer Shipping) | Affiliate Fee = Affiliate % × (Item Price - Seller-Funded Discount) | Net Settlement = (Item Price - Seller Discount + Buyer Shipping) - Referral Fee - Affiliate Fee - FBT/Label Cost"
+        },
+        {
+          "type": "paragraph",
+          "text": "Why does the voucher source matter so much? Suppose you list a vitamin bundle at $40.00 with free shipping in a 6% category. If a first-time TikTok Shop buyer redeems a $10.00 TikTok-funded platform coupon and only pays $30.00 out of pocket, TikTok still treats the order as a $40.00 sale for your settlement—deducting 6% of $40.00 ($2.40) and crediting your shop based on the full $40.00 price. By contrast, if YOU fund a $10.00 seller flash coupon, your gross revenue drops to $30.00 (referral fee becomes 6% of $30.00 = $1.80), while your COGS and shipping label stay fixed at 100%."
+        },
+        {
+          "type": "callout",
+          "title": "Referral Fee vs. Affiliate Base When You Charge for Shipping",
+          "text": "If you sell a $25.00 kitchen gadget and charge the buyer $4.99 for shipping, TikTok's 6%–8% referral fee applies to $29.99 (item + shipping), whereas a creator's 15% affiliate commission applies strictly to the $25.00 item ($3.75)—never to the $4.99 shipping charge."
+        }
+      ]
+    },
+    {
+      "id": "three-real-sku-scenarios",
+      "heading": "Three Real US Product Margin Scenarios (6% vs. 8% Tiers & Bundles)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Compare how unit economics shift across three realistic US TikTok Shop products—and test your own SKUs side-by-side inside our TikTok Shop Seller Fee & Profit Calculator:"
+        },
+        {
+          "type": "table",
+          "caption": "Side-by-Side US TikTok Shop Unit Economics Comparison",
+          "headers": ["Line Item", "$22 Single Item (6% Tier, Free Ship)", "$48 Apparel SKU (8% Tier, -$6 Coupon)", "$40 2-Pack Bundle (6% Tier, Free Ship)"],
+          "rows": [
+            ["Net Order Revenue Collected", "$22.00", "$42.00 ($48 - $6 coupon)", "$40.00"],
+            ["Category Referral Fee", "-$1.32 (6.0%)", "-$3.36 (8.0%)", "-$2.40 (6.0%)"],
+            ["Creator Affiliate Commission", "-$3.30 (15%)", "-$7.56 (18%)", "-$5.60 (14%)"],
+            ["Landed Product COGS", "-$5.20", "-$11.50", "-$10.40 (2 units)"],
+            ["USPS / FBT Shipping & Mailer", "-$4.75 (21.6% of rev)", "-$5.60 (13.3% of rev)", "-$5.45 (13.6% of rev)"],
+            ["Return & Creator Sample Buffer", "-$0.75", "-$2.40", "-$1.50"],
+            ["Pre-Ad Contribution Profit", "$6.68 (30.4%)", "$11.58 (27.6%)", "$14.65 (36.6%)"],
+            ["Break-Even ROAS for Paid Ads", "3.29x min ROAS", "3.63x min ROAS", "2.73x min ROAS"]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Look closely at the bottom two rows of that comparison. On the $22 single unit, shipping eats 21.6% of revenue, requiring at least a 3.29x ROAS on Spark Ads just to break even ($0 net profit). Bundling two units into a $40 2-pack cuts shipping drag from 21.6% down to 13.6%, raises pre-ad contribution profit to $14.65 (36.6% margin), and lowers Break-Even ROAS to 2.73x—giving paid campaigns wider margin room while increasing net cash per order."
+        }
+      ]
+    },
+    {
+      "id": "fbt-affiliate-gmv-max",
+      "heading": "Managing FBT Fulfillment, Creator Affiliates & GMV Max Stacking",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "1. Fulfilled by TikTok (FBT) vs. Seller-Shipped (3PL / USPS)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fulfilled by TikTok (FBT) stores your inventory in TikTok-partnered US warehouses and ships orders within platform SLA windows, while Seller Shipping lets you fulfill from your own warehouse or 3PL. Because FBT pick-and-pack weight tiers, storage rates, and co-funded free-shipping rules are updated periodically, always verify current FBT versus Seller Shipping terms directly inside TikTok Seller Center and enter your exact per-order cost in the Seller Shipping Cost field."
+        },
+        {
+          "type": "subheading",
+          "text": "2. How Open Affiliate Commissions Stack With GMV Max Ads"
+        },
+        {
+          "type": "paragraph",
+          "text": "In TikTok Shop's GMV Max automated campaign engine, TikTok boosts both your brand's organic videos and high-performing affiliate creator videos under one blended ROI target. Whenever a paid ad impression on a creator's video drives a purchase, your shop pays BOTH the paid ad spend AND the creator's affiliate commission on that order. If your Open Collaboration rate is set too high (for example, 25%), your pre-ad margin collapses—leaving no room for paid amplification. Most disciplined US brands keep Open Collaboration at 10%–12% and reserve 18%–22% Target Collaborations for vetted creators whose videos convert organically."
+        },
+        {
+          "type": "subheading",
+          "text": "3. Accounting for Sample Seeding and the 20% Refund Admin Fee"
+        },
+        {
+          "type": "paragraph",
+          "text": "Two hidden leaks distort monthly TikTok Shop bookkeeping. First, when an order is refunded after shipment, TikTok refunds the referral fee minus a 20% refund administration fee (capped at $5.00 per unit), and you lose outbound shipping plus any damaged inventory. Second, sending 50 free creator samples at $9.00 landed COGS + $4.75 postage costs $687.50 in hard cash—if those samples help drive 500 orders that month, that equals $1.38 per order in sample overhead that belongs inside your Other Costs buffer."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Did TikTok Shop US raise referral fees from 6% to 8%?",
+      "answer": "TikTok Shop US operates tiered category referral fees where standard categories range between 6% and 8% depending on product vertical, while select categories like qualifying collectibles or fine jewelry sit at 5% and eligible new sellers may receive a temporary 3% promotional window. Always check your exact subcategory rate inside US Seller Center and select the matching 6% or 8% tier in our calculator."
+    },
+    {
+      "question": "Does TikTok Shop charge a separate Stripe or credit card processing fee?",
+      "answer": "No. Payment gateway processing for credit cards, debit cards, Apple Pay, Venmo, and Klarna/Affirm on US TikTok Shop is bundled inside the category referral fee—unlike Shopify or Etsy, there is no separate 2.9% + $0.30 fee."
+    },
+    {
+      "question": "Who pays for US state sales tax on TikTok Shop?",
+      "answer": "As a registered US Marketplace Facilitator, TikTok Shop automatically calculates, collects from the buyer, and remits state and local sales tax across US jurisdictions. Sales tax is excluded from your seller revenue and excluded from referral and affiliate commission calculations."
+    },
+    {
+      "question": "How fast does TikTok Shop pay out US sellers?",
+      "answer": "Standard US settlement payouts release after confirmed delivery plus a post-delivery settlement hold window (typically 8 calendar days after delivery for standard shops, shortening to 1–5 days for established shops with strong Shop Performance Scores)."
+    }
+  ],
+  "relatedToolSlugs": [
+    "tiktok-shop-profit-calculator",
+    "roas-break-even-calculator",
+    "shopify-fee-calculator",
+    "amazon-fba-profit-calculator"
+  ]
+}

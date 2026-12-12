@@ -1,0 +1,150 @@
+{
+  "slug": "ltv-cac-ratio-calculator",
+  "name": "SaaS & E-commerce LTV to CAC Ratio Calculator",
+  "shortName": "LTV : CAC Calculator",
+  "icon": "ltv-cac",
+  "primaryCategory": "marketing-ads",
+  "categories": ["marketing-ads", "ecommerce"],
+  "seoTitle": "SaaS & E-commerce LTV:CAC Calculator | {{brandName}}",
+  "metaDescription": "Calculate Customer Lifetime Value (LTV), Customer Acquisition Cost (CAC), gross-margin-adjusted LTV:CAC ratio, and CAC payback period in months.",
+  "h1": "SaaS & E-commerce LTV to CAC Ratio Calculator",
+  "intro": "Measure the unit economics of your customer acquisition engine. Calculate gross-margin-adjusted Customer Lifetime Value (LTV), Customer Acquisition Cost (CAC), your LTV:CAC ratio health score, and CAC payback period in months for both E-commerce and SaaS.",
+  "cardSummary": "Calculate gross-margin-adjusted LTV, CAC, your LTV:CAC health score (3:1 benchmark), and CAC payback period in months.",
+  "highlights": ["E-commerce & SaaS Modes", "CAC Payback in Months"],
+  "keywords": [
+    "ltv cac calculator",
+    "ltv to cac ratio calculator",
+    "customer lifetime value calculator",
+    "cac payback period calculator",
+    "saas ltv cac calculator"
+  ],
+  "updatedLabel": "Supports Both E-commerce & Subscription SaaS Models",
+  "presets": {},
+  "defaults": {
+    "model": "ecommerce",
+    "averageOrderValue": 78,
+    "purchasesPerYear": 2.4,
+    "retentionYears": 2.5,
+    "monthlyArpu": 89,
+    "monthlyChurnPercent": 4.0,
+    "grossMarginPercent": 62,
+    "marketingAndSalesSpend": 14000,
+    "newCustomersAcquired": 200
+  },
+  "guide": [
+    {
+      "id": "how-to-use",
+      "heading": "How to Use This LTV to CAC Ratio Calculator",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "While single-order ROAS tells you whether today's ad click paid for itself on the first purchase, the LTV to CAC ratio (Customer Lifetime Value divided by Customer Acquisition Cost) measures the true long-term health of a growing US e-commerce brand or subscription SaaS business. Importantly, real financial analysts and investors always calculate LTV on gross margin dollars—never on raw top-line revenue."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Choose your Business Model tab: select 'E-commerce / Repeat Purchase' if customers buy discrete orders over time, or 'SaaS / Monthly Subscription' if you bill recurring monthly revenue (MRR/ARPU) with a monthly churn rate.",
+            "For E-commerce, enter your Average Order Value (AOV), Average Purchases per Year, and Typical Customer Lifespan in Years. For SaaS, enter Monthly ARPU ($) and Monthly Customer Churn %.",
+            "Enter your Gross Margin % (revenue minus product COGS, shipping, or hosting/support delivery costs)—this converts top-line lifetime revenue into real contribution margin LTV.",
+            "Input your Total Marketing & Sales Spend and New Customers Acquired over the same period (for example, last month or last quarter) to compute your blended CAC.",
+            "Review your LTV:CAC Ratio, Health Score badge, CAC Payback Period in months, and Net Lifetime Profit per Customer, then click Copy Summary."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "formula-breakdown",
+      "heading": "Gross-Margin LTV, CAC & Payback Period Formulas",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Counting 100% of a customer's lifetime revenue as 'LTV' is a dangerous mistake if 40% of that revenue goes right out the door to pay for product manufacturing and shipping labels. True Net Margin LTV multiplies lifetime revenue by your Gross Margin percentage so you compare acquisition cost directly against the gross profit dollars a customer generates."
+        },
+        {
+          "type": "formula",
+          "label": "E-commerce & SaaS LTV:CAC Equations",
+          "expression": "E-comm Net LTV = (AOV × Orders/Yr × Years) × Gross Margin % | SaaS Net LTV = (Monthly ARPU ÷ Monthly Churn Rate) × Gross Margin % | CAC = Marketing & Sales Spend ÷ New Customers | LTV:CAC = Net LTV ÷ CAC | Payback (Mos) = CAC ÷ Monthly Gross Margin per Customer"
+        },
+        {
+          "type": "paragraph",
+          "text": "Consider a US DTC wellness brand where the average customer spends $78 per order, buys 2.4 times per year over 2.5 years ($468.00 gross lifetime revenue), and the brand operates at a 62% gross margin ($290.16 Net Margin LTV). If the brand spends $14,000 in a month to acquire 200 new customers ($70.00 CAC), its LTV:CAC ratio is $290.16 ÷ $70.00 = 4.15 : 1, and it recovers its $70 CAC in 7.2 months."
+        },
+        {
+          "type": "table",
+          "caption": "US Industry Benchmarks: Interpreting Your LTV : CAC Ratio",
+          "headers": ["LTV : CAC Ratio", "Health Rating", "What It Means for Your Business", "Recommended Action"],
+          "rows": [
+            ["Under 1.5 : 1", "Critical", "You lose money or barely break even after overhead", "Pause low-performing ad sets; raise AOV or fix onboarding churn"],
+            ["1.5 : 1 to 2.9 : 1", "Caution / Tight", "Unit economics work slowly; cash flow can get strained", "Improve 60-day repeat purchase rate or lower blended CAC"],
+            ["3.0 : 1 to 4.9 : 1", "Healthy Target", "Strong balance of growth speed and contribution profit", "Maintain efficiency while scaling winning channels steadily"],
+            ["5.0 : 1 and Above", "High Efficiency", "Strong product-market fit; potentially under-spending on growth", "Test deploying more acquisition budget to capture market share"]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Why CAC Payback Period Matters Just as Much as a 3:1 Ratio",
+          "text": "A 4:1 LTV:CAC ratio looks wonderful on a pitch deck, but if your customer lifespan is 5 years, waiting 18 months just to earn back the initial $70 CAC will starve a bootstrapped business of cash. Most healthy US e-commerce brands target a 1 to 4 month payback window (often breaking even on Order #1 or Order #2), while bootstrapped SaaS companies target a payback period under 6 to 12 months."
+        }
+      ]
+    },
+    {
+      "id": "maximize-ltv",
+      "heading": "Actionable Tips to Improve Your LTV:CAC Ratio",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "1. Compress Payback Window with Post-Purchase Upsells & 30-Day Replenishment Flows"
+        },
+        {
+          "type": "paragraph",
+          "text": "Adding $12 to your first-order AOV via a one-click post-purchase cross-sell or launching an automated 30-day email/SMS replenishment offer raises early gross margin dollars immediately—pulling CAC payback forward without spending an extra cent on paid media."
+        },
+        {
+          "type": "subheading",
+          "text": "2. Cut Monthly SaaS Churn by 1% to Compound Net LTV"
+        },
+        {
+          "type": "paragraph",
+          "text": "Because SaaS customer lifespan equals 1 divided by monthly churn, dropping monthly churn from 5.0% (20-month average lifespan) down to 3.3% (30-month lifespan) increases Customer Lifetime Value by 50% across that cohort. Focus on annual billing incentives (such as '2 months free on annual plans') and structured 14-day onboarding check-ins."
+        },
+        {
+          "type": "subheading",
+          "text": "3. Measure Paid CAC Separate from Blended (Organic + Paid) CAC"
+        },
+        {
+          "type": "paragraph",
+          "text": "Blended CAC divides total marketing spend by all new customers (including word-of-mouth and organic SEO), whereas Paid CAC divides ad spend strictly by ad-attributed new customers. Track both in this calculator so strong organic referrals do not mask an unprofitable paid ad channel."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is a good LTV to CAC ratio for SaaS and e-commerce?",
+      "answer": "A 3:1 to 4:1 LTV:CAC ratio (calculated using gross-margin-adjusted LTV) is widely considered the healthy benchmark for both US SaaS and e-commerce companies. Below 2:1 leaves very little margin for operating overhead, while above 5:1 often signals you could grow faster by investing more in marketing."
+    },
+    {
+      "question": "Should LTV be calculated using gross revenue or gross margin?",
+      "answer": "Always use gross margin (revenue minus COGS, fulfillment, and variable delivery costs). If a customer spends $300 over their lifetime at a 50% product cost, you only have $150 in gross profit available to pay back CAC and generate net profit."
+    },
+    {
+      "question": "How do you calculate CAC Payback Period in months?",
+      "answer": "Divide your Customer Acquisition Cost (CAC) by the average monthly gross margin dollars a customer generates. For example, if CAC is $120 and a SaaS customer generates $40/month in gross margin ($50 ARPU × 80% gross margin), your CAC payback period is 3.0 months."
+    },
+    {
+      "question": "How does monthly churn convert into customer lifespan for SaaS?",
+      "answer": "Divide 1 by your monthly churn decimal. A 4% monthly churn rate (0.04) equals 1 ÷ 0.04 = 25 months of average customer lifespan. A 2% monthly churn rate (0.02) equals 50 months."
+    },
+    {
+      "question": "What costs should be included inside CAC?",
+      "answer": "For an honest picture, include total paid ad spend plus creative production, marketing agency retainers, and any direct sales commissions or marketing software used to acquire new customers during that period."
+    }
+  ],
+  "relatedSlugs": [
+    "roas-break-even-calculator",
+    "cpm-cpc-funnel-calculator",
+    "shopify-fee-calculator",
+    "tiktok-shop-profit-calculator"
+  ]
+}

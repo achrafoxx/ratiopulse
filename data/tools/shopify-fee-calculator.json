@@ -1,0 +1,237 @@
+{
+  "slug": "shopify-fee-calculator",
+  "name": "Shopify Fee & Profit Margin Calculator",
+  "shortName": "Shopify Fee & Margin",
+  "icon": "shopify",
+  "primaryCategory": "ecommerce",
+  "categories": ["ecommerce"],
+  "seoTitle": "Shopify Fee & Profit Margin Calculator | {{brandName}}",
+  "metaDescription": "Calculate US Shopify Payments card fees, third-party gateway surcharges, net profit margin, break-even price, and Basic vs. Grow plan upgrade savings.",
+  "h1": "Shopify Fee & Profit Margin Calculator",
+  "intro": "Calculate exact US Shopify Payments fees, third-party gateway transaction penalties, order-level net profit margin, and whether upgrading from Basic to Grow or Advanced lowers your total monthly bill.",
+  "cardSummary": "Compare Shopify Basic, Grow, and Advanced fees, catch third-party gateway penalties, and model monthly net profit.",
+  "highlights": ["All US Shopify Plans", "Plan Upgrade Break-Even"],
+  "keywords": [
+    "shopify fee calculator",
+    "shopify profit margin calculator",
+    "shopify payments fees",
+    "shopify basic vs grow calculator",
+    "shopify transaction fee calculator"
+  ],
+  "updatedLabel": "Updated for 2026 US Shopify Pricing",
+  "presets": {
+    "plans": [
+      {
+        "id": "basic",
+        "label": "Basic ($39/mo — 2.9% + $0.30)",
+        "ratePercent": 2.9,
+        "fixedFee": 0.3,
+        "thirdPartyFeePercent": 2.0,
+        "monthlyFee": 39,
+        "note": "Best for new US stores; 2.0% extra fee if not using Shopify Payments."
+      },
+      {
+        "id": "grow",
+        "label": "Grow ($105/mo — 2.7% + $0.30)",
+        "ratePercent": 2.7,
+        "fixedFee": 0.3,
+        "thirdPartyFeePercent": 1.0,
+        "monthlyFee": 105,
+        "note": "Lower card rate (2.7%) and 1.0% third-party transaction fee."
+      },
+      {
+        "id": "advanced",
+        "label": "Advanced ($399/mo — 2.5% + $0.30)",
+        "ratePercent": 2.5,
+        "fixedFee": 0.3,
+        "thirdPartyFeePercent": 0.6,
+        "monthlyFee": 399,
+        "note": "Designed for scaling brands with high monthly checkout volume."
+      },
+      {
+        "id": "plus",
+        "label": "Shopify Plus ($2,300/mo — 2.25% + $0.30)",
+        "ratePercent": 2.25,
+        "fixedFee": 0.3,
+        "thirdPartyFeePercent": 0.2,
+        "monthlyFee": 2300,
+        "note": "Enterprise tier; check custom negotiated interchange rates if applicable."
+      },
+      {
+        "id": "custom",
+        "label": "Custom Plan / Negotiated Rate",
+        "ratePercent": 2.9,
+        "fixedFee": 0.3,
+        "thirdPartyFeePercent": 2.0,
+        "monthlyFee": 39,
+        "note": "Enter custom card rates, Amex/international rates, or annual-billed plan cost."
+      }
+    ]
+  },
+  "defaults": {
+    "planId": "basic",
+    "useShopifyPayments": true,
+    "sellingPrice": 65,
+    "shippingCharged": 5.99,
+    "taxCollected": 4.97,
+    "cogs": 18,
+    "fulfillmentCost": 6.5,
+    "adSpendPerOrder": 14,
+    "processingRatePercent": 2.9,
+    "processingFixedFee": 0.3,
+    "thirdPartyFeePercent": 2.0,
+    "monthlyPlanFee": 39,
+    "monthlyOrders": 220
+  },
+  "guide": [
+    {
+      "id": "how-to-use",
+      "heading": "How to Use This Shopify Fee & Profit Margin Calculator",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Understanding your true Shopify store profitability requires looking past your gross sales dashboard. Between card processing percentages, fixed per-order cents, shipping labels, paid customer acquisition costs (CAC), and your monthly Shopify subscription, a $65 order can leave a very different net profit depending on your plan and payment gateway."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Select your US Shopify Plan (Basic, Grow, Advanced, Shopify Plus, or Custom) to pre-load official online card processing rates and monthly subscription costs.",
+            "Toggle Shopify Payments ON or OFF. Turning it off simulates using an external gateway like Authorize.Net or Stripe directly, which triggers Shopify's extra third-party transaction fee (2.0% on Basic, 1.0% on Grow, 0.6% on Advanced).",
+            "Enter your Product Selling Price, Shipping Charged to Customer, and Average US Sales Tax Collected (tax is excluded from your revenue, but payment processors still charge their percentage fee on the tax collected at checkout).",
+            "Input your Product Cost (COGS), Actual Shipping & Fulfillment Cost, Paid Ad Spend per Order (CAC), and Estimated Monthly Orders.",
+            "Review your per-order Net Profit, Gross vs. Net Margin, Monthly Net Profit after your Shopify subscription, and our automated Plan Upgrade Insight."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "formula-breakdown",
+      "heading": "Shopify US Fee Formula & Plan-by-Plan Breakdown",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "One of the most common accounting mistakes new US Shopify merchants make is forgetting that credit card fees apply to the total amount captured at checkout—including shipping and sales tax—while your real store revenue excludes sales tax because you remit it to the state."
+        },
+        {
+          "type": "formula",
+          "label": "Shopify Processing & Net Profit Formulas",
+          "expression": "Total Captured = Selling Price + Shipping Charged + Sales Tax | Shopify Fee = (Total Captured × Processing %) + $0.30 (+ 3rd-Party % if applicable) | Net Profit = (Selling Price + Shipping Charged) - Shopify Fee - COGS - Fulfillment - Ad Spend"
+        },
+        {
+          "type": "table",
+          "caption": "US Shopify Example: $65.00 Order + $5.99 Shipping + $4.97 Tax ($75.96 Total Charged at Checkout)",
+          "headers": ["Metric", "Basic Plan ($39/mo)", "Grow Plan ($105/mo)", "Advanced ($399/mo)"],
+          "rows": [
+            ["Online Card Rate (Shopify Payments)", "2.9% + $0.30", "2.7% + $0.30", "2.5% + $0.30"],
+            ["Processing Fee on $75.96 Captured", "$2.50", "$2.35", "$2.20"],
+            ["Effective Fee % of $70.99 Revenue", "3.53%", "3.31%", "3.10%"],
+            ["COGS ($18) + Fulfillment ($6.50) + Ads ($14)", "-$38.50", "-$38.50", "-$38.50"],
+            ["Net Profit per Order", "$29.99 (42.25%)", "$30.14 (42.45%)", "$30.29 (42.67%)"],
+            ["3rd-Party Gateway Penalty (if enabled)", "+2.0% ($1.52/order)", "+1.0% ($0.76/order)", "+0.6% ($0.46/order)"]
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Scenario 2: Ad-Driven DTC Apparel Order With Free Shipping & Return Allowance"
+        },
+        {
+          "type": "paragraph",
+          "text": "Paid-social DTC brands offering free US shipping and free size exchanges often misread Shopify's gross margin report because return shipping labels and Meta CPA sit outside Shopify Payments. Here is how an $88.00 dress order performs on Shopify Grow ($105/mo) once amortized return costs and $29.00 paid-social CAC are included:"
+        },
+        {
+          "type": "table",
+          "caption": "Scenario 2: $88.00 Apparel Order + Free Shipping + $6.60 Sales Tax ($94.60 Card Capture on Shopify Grow)",
+          "headers": ["Unit Economics Component", "Formula / Basis", "Amount (USD)"],
+          "rows": [
+            ["Store Order Revenue (Ex-Tax)", "$88.00 item + $0.00 shipping", "$88.00"],
+            ["Shopify Payments Fee (Grow 2.7% + $0.30)", "(2.7% × $94.60 captured) + $0.30", "-$2.85 (3.24%)"],
+            ["Landed Product COGS", "Cut-and-sew + freight in", "-$22.00"],
+            ["Outbound Label + Amortized Return Cost", "$5.40 outbound + $2.40 return reserve", "-$7.80"],
+            ["Paid Social Acquisition Cost (CPA)", "Meta / TikTok ad spend per order", "-$29.00"],
+            ["Net Contribution Profit per Order", "Before $105/mo plan & fixed apps", "$26.35 (29.94%)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Exact Break-Even Volume to Upgrade Your Shopify Plan",
+          "text": "Upgrading from Basic ($39/mo, 2.9%) to Grow ($105/mo, 2.7%) costs an extra $66/month in subscription fees and saves 0.20% on card processing. Dividing $66 by 0.002 gives $33,000/month in gross checkout volume—meaning once your store processes more than ~$33,000/month on Shopify Payments, the Grow plan immediately pays for itself in fee savings alone."
+        }
+      ]
+    },
+    {
+      "id": "maximize-profit",
+      "heading": "Actionable Tips to Protect Your Shopify Profit Margin",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "1. Eliminate Third-Party Gateway Double Fees"
+        },
+        {
+          "type": "paragraph",
+          "text": "If you are on Shopify Basic and route credit cards through a separate third-party processor, you pay that processor's ~2.9% + $0.30 fee PLUS Shopify's 2.0% transaction penalty—nearly 5% off the top of every sale. Unless your product category is restricted by Shopify Payments, enabling Shopify Payments is the fastest margin win available."
+        },
+        {
+          "type": "subheading",
+          "text": "2. Raise Average Order Value (AOV) to Dilute Fixed Fees & CAC"
+        },
+        {
+          "type": "paragraph",
+          "text": "The $0.30 per-transaction fee is tiny on a $120 cart (0.25%) but painful on a $15 cart (2.0%). More importantly, your Meta or Google ad spend per purchase stays relatively flat when customers add a second item via post-purchase upsells or free-shipping thresholds (for example, 'Free US shipping over $75')."
+        },
+        {
+          "type": "subheading",
+          "text": "3. Audit Monthly App Subscriptions Alongside Plan Tiers"
+        },
+        {
+          "type": "paragraph",
+          "text": "Before judging monthly profit, remember that Shopify app subscriptions (email marketing, reviews, upsell drawers, and helpdesks) often add $100 to $400 per month on top of your base plan. Combine your Shopify base fee and fixed app stack in the Monthly Plan Fee field using the Custom preset to see your true fixed overhead."
+        }
+      ]
+    },
+    {
+      "id": "common-mistakes",
+      "heading": "Common Shopify Fee & Margin Mistakes to Avoid",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Forgetting that card processing fees are kept on refunded orders: When a customer returns an $88 item, Shopify Payments refunds the buyer in full but does not return the original ~$2.85 processing fee.",
+            "Calculating card fees on product price alone instead of total checkout capture: State sales tax (6%–10% in most US states) and buyer-paid shipping increase the dollar amount charged by 2.5%–2.9%.",
+            "Staying on Shopify Basic well past $35,000/month in card volume: Once monthly volume passes $33,000, the 0.2% processing rate drop on Shopify Grow saves more than the $66 subscription difference.",
+            "Leaving an external gateway active when eligible for Shopify Payments: Paying an extra 1%–2% third-party transaction surcharge on top of Stripe or Authorize.Net cuts net margin by 5%–12% on low-margin SKUs."
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is the difference between Shopify credit card fees and third-party transaction fees?",
+      "answer": "Credit card processing fees (2.9% + $0.30 on Basic) are paid to process the customer's card through Shopify Payments. Third-party transaction fees (2.0% on Basic, 1.0% on Grow, 0.6% on Advanced) are an extra surcharge Shopify charges ONLY if you use an external credit card gateway instead of Shopify Payments."
+    },
+    {
+      "question": "Does Shopify charge processing fees on shipping and US sales tax?",
+      "answer": "Yes. Card networks and Shopify Payments assess the percentage fee on the entire dollar amount authorized on the customer's card, including shipping charges and state sales tax. That is why this calculator includes an optional Sales Tax Collected input for maximum accuracy."
+    },
+    {
+      "question": "When should I upgrade from Shopify Basic to Shopify Grow?",
+      "answer": "At standard monthly billing ($39 vs. $105), upgrading saves 0.2% per transaction. Your exact break-even point is $33,000 in monthly gross checkout volume ($66 ÷ 0.002). Above $33,000/month, Grow is strictly cheaper than Basic—and the Plan Upgrade Insight box above computes this automatically for your numbers."
+    },
+    {
+      "question": "Does Shopify charge the 2% third-party fee on PayPal Express or Shop Pay?",
+      "answer": "When Shopify Payments is active on your store, Shopify waives its third-party transaction fee on Shop Pay, Apple Pay, Google Pay, and accelerated wallets like PayPal Express—you only pay PayPal's own merchant fee on PayPal orders."
+    },
+    {
+      "question": "What is a good net profit margin for a US Shopify store?",
+      "answer": "Healthy direct-to-consumer (DTC) Shopify brands typically aim for a 60%+ gross margin (before ads and overhead) and a 15% to 25% net profit margin after payment fees, shipping, and paid advertising."
+    }
+  ],
+  "relatedSlugs": [
+    "tiktok-shop-profit-calculator",
+    "amazon-fba-profit-calculator",
+    "roas-break-even-calculator",
+    "stripe-paypal-fee-calculator"
+  ]
+}

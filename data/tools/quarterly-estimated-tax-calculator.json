@@ -1,0 +1,187 @@
+{
+  "slug": "quarterly-estimated-tax-calculator",
+  "name": "Quarterly Estimated Tax & Safe Harbor Calculator (US)",
+  "shortName": "Quarterly Tax & Safe Harbor",
+  "icon": "quarterly-tax",
+  "primaryCategory": "freelance-tax",
+  "categories": ["freelance-tax"],
+  "seoTitle": "Quarterly Estimated Tax Calculator (US) | {{brandName}}",
+  "metaDescription": "Calculate US IRS Form 1040-ES quarterly estimated tax payments, 100% vs. 110% Safe Harbor rules, W-2 withholding offsets, and upcoming IRS due dates.",
+  "h1": "Quarterly Estimated Tax & Safe Harbor Calculator (US)",
+  "intro": "Avoid IRS underpayment penalties without overpaying early. Calculate your exact US Form 1040-ES quarterly payment using IRS Safe Harbor rules (90% of current-year tax vs. 100% or 110% of prior-year tax), W-2 withholding credits, and remaining quarterly deadlines.",
+  "cardSummary": "Calculate IRS Form 1040-ES quarterly payments, 100% vs. 110% Safe Harbor thresholds, and official IRS payment deadlines.",
+  "highlights": ["100% / 110% IRS Safe Harbor", "Form 1040-ES Due Dates"],
+  "keywords": [
+    "quarterly estimated tax calculator",
+    "irs safe harbor tax calculator",
+    "form 1040-es calculator",
+    "110 percent safe harbor rule",
+    "freelance quarterly tax payment calculator"
+  ],
+  "updatedLabel": "Updated for 2026 & 2025 US IRS Safe Harbor Rules",
+  "presets": {},
+  "defaults": {
+    "taxYear": "2026",
+    "filingStatus": "single",
+    "priorYearAgi": 115000,
+    "priorYearTotalTax": 18500,
+    "projectedCurrentYearTax": 26000,
+    "expectedW2Withholding": 0,
+    "estimatedPaidYtd": 0,
+    "remainingQuarters": 4
+  },
+  "guide": [
+    {
+      "id": "how-to-use",
+      "heading": "How to Use This US Quarterly Estimated Tax & Safe Harbor Calculator",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If you earn 1099 freelance income, operate a profitable Shopify or Amazon LLC, or realize significant capital gains in the United States, the IRS expects you to pay federal taxes throughout the year—not in one lump sum next April. Paying too little triggers an IRS underpayment penalty (even if you pay the full balance on April 15), while overpaying hands the government an interest-free loan. The IRS Safe Harbor rule gives you an exact legal floor that guarantees zero underpayment penalties."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Select the Tax Year and your IRS Filing Status—Married Filing Separately triggers the 110% high-earner Safe Harbor threshold at $75,000 prior-year AGI, while Single, Married Filing Jointly, and Head of Household trigger it above $150,000 prior-year AGI.",
+            "Pull two numbers straight from last year's Form 1040: your Prior-Year Adjusted Gross Income (Line 11) and Prior-Year Total Tax (Line 24—do not use the refund/amount-owed line).",
+            "Enter your Projected Current-Year Total Federal Tax (combining both Federal Income Tax and 15.3% Self-Employment Tax—you can estimate SE tax with our 1099 Self-Employment Tax Estimator).",
+            "Enter any Expected Current-Year W-2 Federal Withholding (from a day job or spouse's paycheck) plus any Estimated Tax Already Paid YTD, and set Remaining Quarters (1 to 4).",
+            "Compare your Penalty-Free Safe Harbor Quarterly Payment against your Full-Tax Catch-Up Payment, check the estimated April 15 balance due, and click Copy Summary."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safe-harbor-breakdown",
+      "heading": "The IRS Safe Harbor Formula Explained (90% vs. 100% / 110%)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Under IRS Form 2210 and Publication 505, US individual taxpayers generally avoid federal estimated tax underpayment penalties if they owe less than $1,000 after withholding OR if their combined timely quarterly payments and W-2 withholding meet the LESSER of two thresholds:"
+        },
+        {
+          "type": "formula",
+          "label": "IRS Federal Safe Harbor Minimum Formula",
+          "expression": "Safe Harbor Annual Minimum = min( 90% × Current-Year Total Tax,  [100% or 110%] × Prior-Year Total Tax ) | Remaining Safe Harbor Due = max(0, Safe Harbor Minimum - W-2 Withholding - Paid YTD)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Why is the prior-year Safe Harbor rule so valuable for fast-growing US freelancers and e-commerce founders? Suppose your prior-year AGI was $115,000 and your prior-year Total Tax (Line 24) was $18,500, and this year your business expands so your projected tax rises to $26,000. Ninety percent of $26,000 is $23,400, whereas 100% of prior-year tax is only $18,500. By paying $4,625 per quarter ($18,500 total), you avoid IRS underpayment penalties and keep the remaining $7,500 earning ~4.5% APY in a business treasury or high-yield savings account until April 15."
+        },
+        {
+          "type": "table",
+          "caption": "Safe Harbor Example: Growing US Freelancer (Prior Tax $18,500 vs. Projected $26,000)",
+          "headers": ["Comparison Metric", "Prior AGI <= $150k (100% Rule)", "Prior AGI > $150k (110% Rule)"],
+          "rows": [
+            ["Prior-Year Safe Harbor Target", "$18,500.00 (100%)", "$20,350.00 (110%)"],
+            ["90% Current-Year Tax Target", "$23,400.00 (90%)", "$23,400.00 (90%)"],
+            ["Minimum Safe Harbor Required (Lesser)", "$18,500.00 (Prior-Year Rule)", "$20,350.00 (Prior-Year Rule)"],
+            ["Quarterly Safe Harbor Payment (÷ 4)", "$4,625.00 / quarter", "$5,087.50 / quarter"],
+            ["Quarterly Full-Tax Payment (Zero April Balance)", "$6,500.00 / quarter", "$6,500.00 / quarter"],
+            ["Balance Saved to Pay on April 15 (Penalty-Free)", "$7,500.00", "$5,650.00"]
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Scenario 2: Mid-Year Q3 Catch-Up With Spouse W-2 Withholding Offset"
+        },
+        {
+          "type": "paragraph",
+          "text": "Many married US business owners launch or scale a 1099 consultancy mid-year without sending Q1 or Q2 vouchers, while their spouse earns a W-2 salary. Because joint Form 1040 returns pool both spouses' W-2 federal income tax withholding toward the shared Safe Harbor floor, existing paycheck withholding often covers most of the penalty threshold."
+        },
+        {
+          "type": "table",
+          "caption": "Scenario 2: Married Filing Jointly ($168,000 Prior AGI, $24,000 Prior Line 24 Tax, $38,000 Projected Tax, $16,400 W-2 Withholding, 2 Quarters Left)",
+          "headers": ["Safe Harbor Calculation Step", "Formula Applied", "Amount (USD)"],
+          "rows": [
+            ["Prior-Year Safe Harbor (110% Rule)", "$24,000 prior tax × 110% (AGI > $150k)", "$26,400.00"],
+            ["Current-Year 90% Target", "$38,000 projected tax × 90%", "$34,200.00"],
+            ["Active Safe Harbor Floor (Lesser)", "min($26,400, $34,200)", "$26,400.00"],
+            ["Less Spouse W-2 Federal Withholding", "$26,400.00 - $16,400.00 credit", "$10,000.00 remaining"],
+            ["Q3 & Q4 Safe Harbor Installment (÷ 2)", "$10,000.00 ÷ 2 remaining quarters", "$5,000.00 / quarter"],
+            ["Remaining April 15 Balance to Reserve", "$38,000 - $16,400 - $10,000", "$11,600.00"]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Educational Tax Planning Notice (Federal Only)",
+          "text": "This calculator models federal IRS Form 1040-ES Safe Harbor thresholds only. Most US states with an income tax (such as California, New York, or Illinois) require separate state quarterly estimated payments with their own deadlines and safe-harbor percentages. Consult a licensed CPA for personalized tax advice."
+        }
+      ]
+    },
+    {
+      "id": "maximize-cashflow",
+      "heading": "Actionable Tips for Managing US Quarterly Estimated Taxes",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "1. Always Pay Online via IRS Direct Pay or EFTPS (Skip Paper Vouchers)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mailing paper Form 1040-ES checks risks USPS delays and lost vouchers. Paying electronically through IRS Direct Pay (free from your checking account) or EFTPS gives you an instant timestamped confirmation number mapped directly to your SSN and tax year."
+        },
+        {
+          "type": "subheading",
+          "text": "2. Use W-2 Paycheck Withholding as a Built-In Catch-Up Lever"
+        },
+        {
+          "type": "paragraph",
+          "text": "Unlike quarterly estimated tax payments—which the IRS evaluates quarter by quarter—federal income tax withheld from a W-2 paycheck (yours or a spouse's on a joint return) is generally treated as paid evenly throughout the entire year. If you missed Q1 or Q2, increasing W-2 withholding via Form W-4 in Q4 can legally erase earlier quarterly gaps."
+        },
+        {
+          "type": "subheading",
+          "text": "3. Remember That Safe Harbor Only Delays the Extra Tax Until April 15"
+        },
+        {
+          "type": "paragraph",
+          "text": "Paying the prior-year Safe Harbor minimum protects you from underpayment penalties, NOT from owing the remaining tax on your higher income year. Park the difference shown in our 'Est. Balance Due Next April 15' line inside a separate tax sub-account so you have the exact cash ready on filing day."
+        }
+      ]
+    },
+    {
+      "id": "common-mistakes",
+      "heading": "Common Form 1040-ES & Safe Harbor Mistakes to Avoid",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Using last year's refund or balance-owed line instead of Form 1040 Line 24: Safe Harbor is calculated from your total tax liability on Line 24 before withholding, never from the net check you wrote or received last April.",
+            "Missing the June 15 Q2 deadline because it arrives only two months after Q1: IRS estimated tax quarters do not follow even 3-month calendar intervals—Q1 is April 15, Q2 is June 15 (two months later), Q3 is September 15, and Q4 is January 15.",
+            "Using the 100% rule when prior-year AGI exceeded $150,000 ($75,000 MFS): High-earning households that pay only 100% instead of 110% of prior-year tax fall 10% short of Safe Harbor and can still be assessed Form 2210 interest penalties.",
+            "Forgetting separate state estimated tax vouchers: IRS Direct Pay covers federal Form 1040-ES only; states such as California (unequal 30% / 40% / 0% / 30% installments) and New York enforce their own state safe-harbor schedules."
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is the IRS 100% vs. 110% Safe Harbor rule?",
+      "answer": "To avoid federal underpayment penalties, you must pay at least 90% of your current-year tax OR 100% of your prior-year total tax (Form 1040, Line 24), whichever is smaller. If your prior-year Adjusted Gross Income (AGI) exceeded $150,000 ($75,000 if Married Filing Separately), the prior-year percentage increases from 100% to 110%."
+    },
+    {
+      "question": "Which line on last year's Form 1040 is my Prior-Year Total Tax?",
+      "answer": "Look at Line 24 ('Total Tax') on your prior-year federal Form 1040—NOT the refund or balance-owed line at the bottom of the return. Line 11 shows your prior-year Adjusted Gross Income (AGI)."
+    },
+    {
+      "question": "What are the official IRS Form 1040-ES quarterly payment deadlines?",
+      "answer": "For calendar-year filers, federal quarterly estimated payments are due April 15 (Q1), June 15 (Q2), September 15 (Q3), and January 15 of the following year (Q4). When a date lands on a weekend or federal holiday, it moves to the next business day."
+    },
+    {
+      "question": "When am I exempt from making quarterly estimated tax payments?",
+      "answer": "You generally do not have to pay estimated taxes if you expect to owe less than $1,000 in federal tax after subtracting W-2 withholding and refundable credits, OR if you had $0 total federal tax liability for the full prior 12-month tax year as a US citizen or resident."
+    },
+    {
+      "question": "What if my freelance or e-commerce income is seasonal (like Q4 Black Friday)?",
+      "answer": "If most of your profit arrives in Q3 or Q4, you may be able to lower or eliminate penalties for smaller early-year payments by filing Form 2210 Schedule AI (Annualized Income Installment Method) with your tax return."
+    }
+  ],
+  "relatedSlugs": [
+    "1099-self-employment-tax-calculator",
+    "freelance-hourly-rate-calculator",
+    "stripe-paypal-fee-calculator"
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "slug": "dropshipping-profit-calculator",
+  "name": "Dropshipping Profit & Break-Even CPA Calculator",
+  "shortName": "Dropshipping Profit & CPA",
+  "icon": "dropshipping",
+  "primaryCategory": "ecommerce",
+  "categories": ["ecommerce", "marketing-ads"],
+  "seoTitle": "Dropshipping Profit & CPA Calculator (US) | {{brandName}}",
+  "metaDescription": "Calculate real dropshipping profit per order, payment fees, refund & chargeback reserves, maximum allowable CPA, Break-Even ROAS, and monthly net profit.",
+  "h1": "Dropshipping Profit & Break-Even CPA Calculator",
+  "intro": "Know whether a product can survive paid Meta or TikTok ads before launching. Calculate supplier COGS, ePacket/US warehouse shipping, payment gateway fees, refund/chargeback allowance, maximum allowable CPA, and monthly net profit.",
+  "cardSummary": "Model supplier COGS, shipping, gateway fees, refund allowance, and ad CPA to find your exact max allowable CPA and net margin.",
+  "highlights": ["Max Allowable CPA", "Refund & Chargeback Buffer"],
+  "keywords": [
+    "dropshipping profit calculator",
+    "dropshipping cpa calculator",
+    "break even cpa calculator",
+    "shopify dropshipping margin calculator",
+    "dropshipping roas calculator"
+  ],
+  "updatedLabel": "Calibrated for US DTC & Dropshipping Stores",
+  "presets": {},
+  "defaults": {
+    "sellingPrice": 49.99,
+    "shippingCharged": 0,
+    "supplierCogs": 11.5,
+    "supplierShippingCost": 5.25,
+    "gatewayRatePercent": 2.9,
+    "gatewayFixedFee": 0.3,
+    "adSpendCpa": 18.0,
+    "refundAllowancePercent": 4.0,
+    "monthlyOrders": 250,
+    "monthlyStoreOverhead": 149
+  },
+  "guide": [
+    {
+      "id": "how-to-use",
+      "heading": "How to Use This Dropshipping Profit & Break-Even CPA Calculator",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The biggest reason US dropshipping stores generate $30,000 in monthly Shopify revenue while losing money in their checking account is simple: they price products by multiplying supplier cost by 2.5x without accounting for payment processing fees, shipping surcharges, inevitable refunds or chargebacks, and ad spend per purchase (CPA). This calculator reveals your Maximum Allowable CPA—the exact dollar ceiling you can pay Meta, TikTok, or Google for one order before losing cash."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Enter your retail Selling Price and any Shipping Charged to the buyer (leave at $0.00 if you advertise Free US Shipping).",
+            "Enter your Supplier Product Cost (COGS) and actual Supplier Shipping Fee (CJdropshipping, Zendrop, AutoDS, or a US 3PL fulfillment line).",
+            "Keep the US standard Payment Gateway rate (2.9% + $0.30 for Shopify Payments or Stripe) or adjust it if PayPal Express accounts for a large share of your orders.",
+            "Set a realistic Refund & Chargeback Allowance %—most US dropshipping stores experience 3% to 6% in refunds, damaged-in-transit reships, or lost packages.",
+            "Enter your current or projected Ad Spend per Order (CPA) along with Monthly Orders and Monthly Store/App Overhead ($39 Shopify Basic + apps) to see unit profit, Break-Even ROAS, and real bank-account profit."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "formula-breakdown",
+      "heading": "Dropshipping Unit Economics Formula & Real US Example",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In paid-traffic dropshipping, your most important decision metric is Maximum Allowable CPA (also called Break-Even CPA). It represents every dollar left over from an order after paying the supplier, the shipping line, the card processor, and your refund reserve—before spending a dime on ads."
+        },
+        {
+          "type": "formula",
+          "label": "Max Allowable CPA & Dropshipping Net Profit Formulas",
+          "expression": "Gross Revenue = Selling Price + Buyer Shipping | Max Allowable CPA = Gross Revenue - Supplier COGS - Supplier Shipping - Payment Fee - (Gross Revenue × Refund %) | Net Profit / Order = Max Allowable CPA - Actual Ad CPA"
+        },
+        {
+          "type": "paragraph",
+          "text": "Suppose you sell a posture or kitchen gadget to US shoppers for $49.99 with free shipping. Your supplier charges $11.50 for the item plus $5.25 for 6–9 day tracked US shipping ($16.75 landed). Shopify Payments takes $1.75 (2.9% + $0.30), and a 4% refund/reship reserve sets aside $2.00 per order. That leaves $29.49 as your Maximum Allowable CPA (a 1.70x Break-Even ROAS). At an $18.00 Meta CPA, you pocket $11.49 net profit per order (22.98% net margin)."
+        },
+        {
+          "type": "table",
+          "caption": "Real US Dropshipping Comparison: $49.99 Product ($16.75 Landed, 2.9%+$0.30 Gateway, 4% Refund Reserve)",
+          "headers": ["Order Metric", "Winning Ad ($15 CPA)", "Typical Scale ($18 CPA)", "Warning Zone ($28 CPA)"],
+          "rows": [
+            ["Gross Order Revenue", "$49.99", "$49.99", "$49.99"],
+            ["Supplier COGS + Tracked US Shipping", "-$16.75", "-$16.75", "-$16.75"],
+            ["Payment Fee ($1.75) + 4% Refund Reserve ($2.00)", "-$3.75", "-$3.75", "-$3.75"],
+            ["Max Allowable (Break-Even) CPA", "$29.49 (1.70x ROAS)", "$29.49 (1.70x ROAS)", "$29.49 (1.70x ROAS)"],
+            ["Actual Ad Spend per Order (CPA)", "-$15.00", "-$18.00", "-$28.00"],
+            ["Net Profit per Order & Margin", "$14.49 (28.99%)", "$11.49 (22.98%)", "$1.49 (2.98%)"],
+            ["Monthly Net (250 Orders - $149 Apps)", "$3,473.50 / mo", "$2,723.50 / mo", "$223.50 / mo"]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "The $25 Minimum Margin Rule for Paid Social Dropshipping",
+          "text": "US Meta and TikTok auctions rarely sustain purchase CPAs below $12 to $18 at scale. If your Maximum Allowable CPA is under $20–$25 (for instance, on a $24.99 impulse item), even great video creatives will struggle to scale profitably unless you increase Average Order Value through quantity breaks or order bumps."
+        }
+      ]
+    },
+    {
+      "id": "maximize-profit",
+      "heading": "Actionable Tips to Expand Your Break-Even CPA & Scale Safely",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "1. Engineer Higher AOV with 'Buy 2, Save 15%' Quantity Tiers"
+        },
+        {
+          "type": "paragraph",
+          "text": "Acquiring a $79 multi-pack customer on Meta often costs nearly the same CPA as acquiring a $39 single-unit buyer, while your supplier shipping cost per unit drops significantly when two units ship in one poly mailer. Raising AOV from $45 to $70 typically adds $15 to $20 to your Maximum Allowable CPA on the exact same video creative."
+        },
+        {
+          "type": "subheading",
+          "text": "2. Cut Refund Rates by Switching to Fast US/Dedicated-Line Fulfillment"
+        },
+        {
+          "type": "paragraph",
+          "text": "Slow 18-day shipping triggers 'Where is my order?' tickets, PayPal holds, and $15 Stripe chargeback dispute fees. Once a SKU passes 15–20 daily orders, negotiate private-agent dedicated US lines (5–8 day delivery) or bulk-stock 200 units in a US 3PL to push refunds below 2% and slash landed unit cost by 15%–25%."
+        },
+        {
+          "type": "subheading",
+          "text": "3. Track Net Profit After Monthly Fixed Software & Testing Spend"
+        },
+        {
+          "type": "paragraph",
+          "text": "A winning product earning $11/order looks healthy until $300 in SaaS apps and $600 in losing creative tests wipe out the week. Always plug your full Shopify + app + spy-tool stack into Monthly Store Overhead so your monthly net profit reflects actual spendable cash."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is a good profit margin for US dropshipping in 2026?",
+      "answer": "After supplier COGS, shipping, payment fees, refunds, and paid ads, healthy US dropshipping stores typically aim for a 15% to 25% net profit margin. Before ad spend, aim for at least a 55% to 65% pre-ad margin (and at least $25 in Max Allowable CPA)."
+    },
+    {
+      "question": "What does Maximum Allowable CPA (Break-Even CPA) mean?",
+      "answer": "Maximum Allowable CPA is the exact dollar amount you can spend on ads to acquire one customer before the order loses money. It equals Gross Order Revenue minus Supplier COGS, Supplier Shipping, Payment Processing Fees, and your Refund/Chargeback Allowance."
+    },
+    {
+      "question": "Why should I include a 3%–5% refund allowance in a dropshipping calculator?",
+      "answer": "Even great products face transit damage, wrong addresses, and buyer's remorse. On dropshipped items, you rarely recover the item or the original ad spend when refunding an order—so baking a 3% to 5% reserve into every sale keeps your profit forecast honest."
+    },
+    {
+      "question": "What is the minimum selling price that works with Facebook or TikTok ads?",
+      "answer": "Because US purchase CPAs on Meta and TikTok commonly run $14 to $25+, most experienced dropshippers avoid single-item retail prices under $34.99 unless strong quantity bundles or post-purchase upsells raise Average Order Value past $50."
+    },
+    {
+      "question": "How does Break-Even ROAS relate to Break-Even CPA?",
+      "answer": "They express the exact same break-even point in two different ways: Break-Even CPA is measured in dollars ($29.49 max ad spend per order), while Break-Even ROAS is a ratio (Selling Price ÷ Break-Even CPA = $49.99 ÷ $29.49 = 1.70x)."
+    }
+  ],
+  "relatedSlugs": [
+    "shopify-fee-calculator",
+    "roas-break-even-calculator",
+    "tiktok-shop-profit-calculator",
+    "cpm-cpc-funnel-calculator"
+  ]
+}

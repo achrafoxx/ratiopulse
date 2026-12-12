@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ecommerce",
+    "name": "E-commerce",
+    "description": "Marketplace fee, profit margin, and unit economics calculators for US online sellers."
+  },
+  {
+    "id": "marketing-ads",
+    "name": "Marketing & Ads",
+    "description": "ROAS, creator affiliate commission, and customer acquisition cost calculators."
+  },
+  {
+    "id": "freelance-tax",
+    "name": "Freelance & US Tax",
+    "description": "Payment processing fee, invoice gross-up, and self-employed net payout calculators."
+  },
+  {
+    "id": "seo-tools",
+    "name": "SEO Tools",
+    "description": "Lightweight technical SEO, SERP preview, and content optimization utilities."
+  }
+]

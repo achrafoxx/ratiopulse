@@ -1,0 +1,26 @@
+{
+  "brandName": "RatioPulse",
+  "tagline": "Free US Business & E-commerce Calculators",
+  "description": "Free browser-based US financial calculators and SEO tools for small businesses, e-commerce sellers, and 1099 freelancers. Model fees, margins, and tax.",
+  "domain": "ratiopulse.com",
+  "url": "https://ratiopulse.com",
+  "contactEmail": "support@ratiopulse.com",
+  "locale": "en_US",
+  "currency": "USD",
+  "lastUpdated": "2026-12-09",
+  "adsEnabled": false,
+  "adsense": {
+    "enabled": false,
+    "clientId": "",
+    "showPlaceholders": true,
+    "slots": {
+      "header": "",
+      "sidebar": "",
+      "belowCalculator": ""
+    }
+  },
+  "legal": {
+    "jurisdiction": "United States",
+    "effectiveDate": "December 9, 2026"
+  }
+}

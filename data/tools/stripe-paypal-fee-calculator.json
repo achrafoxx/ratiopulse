@@ -1,0 +1,253 @@
+{
+  "slug": "stripe-paypal-fee-calculator",
+  "name": "Stripe & PayPal Fee Calculator (US)",
+  "shortName": "Stripe & PayPal Fees",
+  "icon": "stripe-paypal",
+  "primaryCategory": "freelance-tax",
+  "categories": ["freelance-tax", "ecommerce"],
+  "seoTitle": "Stripe & PayPal Fee Calculator (US) | {{brandName}}",
+  "metaDescription": "Compare US Stripe vs. PayPal processing fees side by side. Calculate net payouts or reverse gross-up invoice amounts, including Stripe's $5 ACH cap.",
+  "h1": "Stripe & PayPal Fee Calculator (US)",
+  "intro": "Compare US Stripe and PayPal processing fees side by side. Instantly calculate how much you keep from any charge—or switch to Reverse Fee mode to know the exact amount to invoice so you receive your full target payout.",
+  "cardSummary": "Compare Stripe vs. PayPal US rates side by side, including ACH $5 caps and reverse gross-up invoice pricing.",
+  "highlights": ["Standard & Reverse Mode", "Includes Stripe ACH $5 Cap"],
+  "keywords": [
+    "stripe fee calculator",
+    "paypal fee calculator us",
+    "stripe vs paypal fees",
+    "reverse paypal fee calculator",
+    "freelance invoice fee calculator"
+  ],
+  "updatedLabel": "Updated for 2026 US Merchant Rates",
+  "presets": {
+    "stripe": [
+      {
+        "id": "stripe-domestic-card",
+        "label": "Domestic US Card (2.9% + $0.30)",
+        "ratePercent": 2.9,
+        "fixedFee": 0.3,
+        "feeCap": 0,
+        "note": "Standard US online credit/debit card rate."
+      },
+      {
+        "id": "stripe-manual-card",
+        "label": "Manually Entered Card (3.4% + $0.30)",
+        "ratePercent": 3.4,
+        "fixedFee": 0.3,
+        "feeCap": 0,
+        "note": "Includes +0.5% surcharge for manually keyed card numbers."
+      },
+      {
+        "id": "stripe-intl-card",
+        "label": "International Card (4.4% + $0.30)",
+        "ratePercent": 4.4,
+        "fixedFee": 0.3,
+        "feeCap": 0,
+        "note": "2.9% base + 1.5% international card fee (USD settlement)."
+      },
+      {
+        "id": "stripe-intl-fx",
+        "label": "International + Currency Conv. (5.4% + $0.30)",
+        "ratePercent": 5.4,
+        "fixedFee": 0.3,
+        "feeCap": 0,
+        "note": "Includes +1.5% international card + 1.0% currency conversion."
+      },
+      {
+        "id": "stripe-ach",
+        "label": "ACH Direct Debit (0.8%, $5.00 cap)",
+        "ratePercent": 0.8,
+        "fixedFee": 0,
+        "feeCap": 5.0,
+        "note": "Ideal for large US B2B invoices—fee never exceeds $5.00."
+      },
+      {
+        "id": "stripe-custom",
+        "label": "Custom Stripe Rate",
+        "ratePercent": 2.9,
+        "fixedFee": 0.3,
+        "feeCap": 0,
+        "note": "Enter custom volume-discounted or Stripe Invoicing rates."
+      }
+    ],
+    "paypal": [
+      {
+        "id": "paypal-standard-cards",
+        "label": "Standard Credit/Debit Cards (2.99% + $0.49)",
+        "ratePercent": 2.99,
+        "fixedFee": 0.49,
+        "feeCap": 0,
+        "note": "US standard online card payments via PayPal."
+      },
+      {
+        "id": "paypal-checkout-invoicing",
+        "label": "PayPal Checkout / Invoicing (3.49% + $0.49)",
+        "ratePercent": 3.49,
+        "fixedFee": 0.49,
+        "feeCap": 0,
+        "note": "PayPal wallet checkout, Pay Later, Venmo, and PayPal Invoicing."
+      },
+      {
+        "id": "paypal-qr",
+        "label": "In-Person QR Code (2.29% + $0.09)",
+        "ratePercent": 2.29,
+        "fixedFee": 0.09,
+        "feeCap": 0,
+        "note": "US touchless QR code transactions."
+      },
+      {
+        "id": "paypal-micropayments",
+        "label": "Micropayments (4.99% + $0.09)",
+        "ratePercent": 4.99,
+        "fixedFee": 0.09,
+        "feeCap": 0,
+        "note": "Opt-in US rate for low-ticket digital items under ~$12."
+      },
+      {
+        "id": "paypal-intl",
+        "label": "International Commercial (4.99% + $0.49)",
+        "ratePercent": 4.99,
+        "fixedFee": 0.49,
+        "feeCap": 0,
+        "note": "Includes +1.5% US cross-border surcharge (before FX spread)."
+      },
+      {
+        "id": "paypal-custom",
+        "label": "Custom PayPal Rate",
+        "ratePercent": 3.49,
+        "fixedFee": 0.49,
+        "feeCap": 0,
+        "note": "Enter nonprofit, enterprise, or custom PayPal fee schedule."
+      }
+    ]
+  },
+  "defaults": {
+    "mode": "standard",
+    "amount": 500,
+    "transactionCount": 1,
+    "stripePresetId": "stripe-domestic-card",
+    "stripeRatePercent": 2.9,
+    "stripeFixedFee": 0.3,
+    "stripeFeeCap": 0,
+    "paypalPresetId": "paypal-checkout-invoicing",
+    "paypalRatePercent": 3.49,
+    "paypalFixedFee": 0.49,
+    "paypalFeeCap": 0
+  },
+  "guide": [
+    {
+      "id": "how-to-use",
+      "heading": "How to Use This Stripe & PayPal Fee Calculator",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "On a $2,500 freelance retainer invoice, a $500 client deposit, or 200 monthly e-commerce orders, a half-percent difference in merchant processing adds up to thousands of dollars a year. This dual-provider calculator compares US Stripe and PayPal fee schedules side by side in both standard and reverse modes."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Choose your Calculation Mode: select 'I Charge $X (Standard)' to see what you keep after fees, or 'I Want to Receive $X (Reverse)' to calculate the exact gross invoice amount needed so fees do not eat into your net payout.",
+            "Enter the US Dollar amount and optionally set the Number of Transactions (for example, 12 monthly retainers or 100 monthly store orders) to view annualized or monthly savings.",
+            "Select a Stripe US fee preset (Domestic Card, International Card, or ACH Direct Debit with the $5.00 fee cap) and a PayPal US preset (Standard Cards, PayPal Checkout/Invoicing, or QR Code), or customize the rates directly.",
+            "Compare the side-by-side cards and winner banner to see which processor leaves more cash in your business bank account, then click Copy Summary to save the breakdown."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "formula-breakdown",
+      "heading": "US Stripe vs. PayPal Fee Formulas & Real Invoice Examples",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Many freelancers try to pass a 2.9% fee to clients by multiplying a $1,000 invoice by 1.029 ($1,029.00). Unfortunately, that math leaves you short because Stripe or PayPal takes 2.9% of the larger $1,029.00 total—not of $1,000. To net exactly $1,000, you must use the true algebraic gross-up formula."
+        },
+        {
+          "type": "formula",
+          "label": "Standard Deduction & Reverse Gross-Up Formulas",
+          "expression": "Standard Net = Gross - ((Gross × Rate) + Fixed Fee) | Reverse Gross Invoice = (Desired Net + Fixed Fee) ÷ (1 - Rate)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Notice how small rate differences compound on higher-ticket US freelance invoices. Between Stripe's standard 2.9% + $0.30 domestic card rate and PayPal Invoicing's 3.49% + $0.49 rate, Stripe saves $0.19 fixed plus 0.59% on every dollar—and switching a large B2B invoice to Stripe ACH Direct Debit caps the entire fee at $5.00."
+        },
+        {
+          "type": "table",
+          "caption": "Real US Freelance Invoice Comparison: Standard Deduction vs. Reverse Gross-Up",
+          "headers": ["Invoice Scenario", "Stripe Domestic (2.9% + $0.30)", "PayPal Invoicing (3.49% + $0.49)", "Stripe ACH (0.8%, $5 Cap)"],
+          "rows": [
+            ["Charge $500.00 -> Fee Deducted", "-$14.80", "-$17.94", "-$4.00"],
+            ["Charge $500.00 -> Net Received", "$485.20", "$482.06", "$496.00"],
+            ["Net $500.00 -> Must Invoice", "$515.24", "$518.59", "$504.03"],
+            ["Charge $2,500.00 -> Fee Deducted", "-$72.80", "-$87.74", "-$5.00 (capped)"],
+            ["Charge $2,500.00 -> Net Received", "$2,427.20", "$2,412.26", "$2,495.00"]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Why the $5.00 ACH Cap Changes Everything for B2B Invoices",
+          "text": "Any invoice above $625.00 on Stripe ACH Direct Debit (0.8%) hits the $5.00 maximum cap. On a $5,000 web design or consulting invoice, switching from PayPal Invoicing ($174.99 fee) to Stripe ACH ($5.00 fee) saves $169.99 on a single payment."
+        }
+      ]
+    },
+    {
+      "id": "maximize-profit",
+      "heading": "Actionable Tips for US Freelancers & Small Businesses to Cut Processing Fees",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "1. Offer ACH Bank Transfers on Invoices Over $500"
+        },
+        {
+          "type": "paragraph",
+          "text": "US business clients are used to paying vendors by ACH. Enabling ACH Direct Debit in Stripe Invoices or QuickBooks keeps your fee at 0.8% capped at $5.00 while still giving your client a one-click online payment link."
+        },
+        {
+          "type": "subheading",
+          "text": "2. Bake Card Fees into Your Pricing Instead of Adding Line-Item Surcharges"
+        },
+        {
+          "type": "paragraph",
+          "text": "Credit card surcharging rules in the United States vary by state (for example, Connecticut and Massachusetts maintain strict prohibitions or caps, and Visa/Mastercard enforce 3% surcharge limits and notice rules). A cleaner, universally compliant practice is to bake expected processing costs into your base service rate using Reverse Fee mode—or offer a small cash/ACH discount."
+        },
+        {
+          "type": "subheading",
+          "text": "3. Deduct 100% of Merchant Processing Fees at Tax Time"
+        },
+        {
+          "type": "paragraph",
+          "text": "If you are a US sole proprietor or single-member LLC, remember that Form 1099-K reports your gross payment volume before fees. Keep your annual Stripe and PayPal fee statements and deduct those merchant fees as an ordinary business expense (commonly under Commissions & Fees or Bank Charges on Schedule C) so you never pay income or self-employment tax on money the processor kept."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which is cheaper in the US: Stripe or PayPal?",
+      "answer": "For standard US domestic online transactions, Stripe (2.9% + $0.30) is cheaper than both PayPal Standard Cards (2.99% + $0.49) and PayPal Checkout/Invoicing (3.49% + $0.49). On a $1,000 invoice, Stripe costs $29.30 compared to $35.39 on PayPal Invoicing, saving $6.09 per transaction."
+    },
+    {
+      "question": "How do I calculate the reverse fee so the client covers Stripe or PayPal fees?",
+      "answer": "Do not simply multiply by 1.029. Instead, use the gross-up formula: Invoice Amount = (Desired Net + Fixed Fee) ÷ (1 - Rate). For example, to net $1,000 on Stripe (2.9% + $0.30), divide $1,000.30 by 0.971 to get $1,030.18."
+    },
+    {
+      "question": "Is it legal in the US to pass credit card fees onto clients?",
+      "answer": "Credit card surcharge laws differ by US state and card-network rules—several states restrict or prohibit credit card surcharges, and debit card surcharging is prohibited nationwide under federal Durbin Amendment rules. Rather than adding a credit card surcharge line item, many US businesses build fees into their base pricing or offer an ACH/check discount."
+    },
+    {
+      "question": "How does Stripe's $5.00 ACH fee cap work?",
+      "answer": "Stripe charges 0.8% for ACH Direct Debit payments in the US, capped at a maximum of $5.00 per transaction. Once an invoice reaches $625.00 (0.8% × $625 = $5.00), any larger amount—whether $1,500 or $25,000—still costs only $5.00."
+    },
+    {
+      "question": "Are Stripe and PayPal processing fees tax deductible in the US?",
+      "answer": "Yes. For US freelancers, sole proprietors, and businesses, payment processing fees charged by Stripe, PayPal, and Shopify are ordinary and necessary business expenses generally deductible against your gross receipts on Schedule C or your business return."
+    }
+  ],
+  "relatedSlugs": [
+    "freelance-hourly-rate-calculator",
+    "1099-self-employment-tax-calculator",
+    "quarterly-estimated-tax-calculator",
+    "shopify-fee-calculator"
+  ]
+}

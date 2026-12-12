@@ -1,0 +1,144 @@
+{
+  "slug": "google-serp-preview-tool",
+  "name": "Google SERP Title & Meta Pixel Width Checker",
+  "shortName": "Google SERP Preview",
+  "icon": "serp",
+  "primaryCategory": "seo-tools",
+  "categories": ["seo-tools"],
+  "seoTitle": "Google SERP Title & Pixel Width Checker | {{brandName}}",
+  "metaDescription": "Preview your SEO title tag, meta description, and URL on Google Desktop and Mobile SERPs with real-time 580px and 920px pixel width checks.",
+  "h1": "Google SERP Title & Meta Pixel Width Checker",
+  "intro": "Test your SEO title tag, meta description, and URL breadcrumb in real time before publishing. Measure exact pixel widths for Google Desktop (580px / 920px) and Mobile search snippets so your listings never get awkwardly cut off.",
+  "cardSummary": "Preview live Desktop & Mobile Google search snippets with exact pixel width bars, keyword bolding, and truncation checks.",
+  "highlights": ["580px & 920px Pixel Check", "Desktop & Mobile Toggle"],
+  "keywords": [
+    "google serp preview tool",
+    "meta title pixel width checker",
+    "meta description length checker",
+    "serp simulator",
+    "seo title pixel calculator"
+  ],
+  "updatedLabel": "Calibrated for 2026 Google Desktop & Mobile SERPs",
+  "presets": {},
+  "defaults": {
+    "title": "TikTok Shop Seller Fee & Profit Calculator (US) | {{brandName}}",
+    "description": "Calculate US TikTok Shop referral fees (6%–8%), creator affiliate commissions, shipping, COGS, and break-even ROAS in real time. Free, instant, zero-signup tool.",
+    "url": "{{url}}/tools/tiktok-shop-profit-calculator",
+    "siteName": "{{brandName}}",
+    "boldKeywords": "TikTok Shop, profit calculator, referral fees",
+    "showDate": false,
+    "dateText": "Nov 24, 2026"
+  },
+  "guide": [
+    {
+      "id": "how-to-use",
+      "heading": "How to Use This Google SERP Pixel Width Checker",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Writing SEO title tags and meta descriptions by character count alone is one of the fastest ways to end up with truncated search snippets. Google does not cut off titles at 60 characters—it cuts them off based on horizontal pixel width in its search results container. Because uppercase letters like 'W' and 'M' take up more than three times the horizontal space of lowercase 'i' or 'l', a 55-character title in all caps will truncate while a 64-character lowercase title fits cleanly."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Paste your proposed Title Tag into the SEO Title field and watch the live pixel meter update toward the 580-pixel desktop safe zone (with 600px as Google's hard cutoff).",
+            "Write a compelling Meta Description and check both the 920-pixel desktop limit and the tighter 680-pixel mobile limit.",
+            "Enter your full Page URL and Brand Site Name to preview Google's modern breadcrumb display (for example, {{domain}} › tools › calculator).",
+            "Optionally toggle Show Date Prefix ON for blog posts or news guides—Google subtracts roughly 90–110 pixels from your available description budget when displaying a publish date.",
+            "Add comma-separated target keywords in Bolded Keywords and switch between the Desktop and Mobile preview tabs to inspect how real US searchers see your snippet before clicking Copy Summary."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pixel-breakdown",
+      "heading": "Google SERP Pixel Width Limits & Truncation Math",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "On US desktop search results, Google renders organic result titles in 20px Arial (or Google Sans on selected surfaces) inside a ~600px column, while meta descriptions render in 14px Arial across roughly two lines totaling ~920px to 960px. On mobile devices, titles wrap onto two lines (~680px combined budget), while descriptions are compressed to roughly 680px."
+        },
+        {
+          "type": "formula",
+          "label": "Snippet Pixel Width Budget",
+          "expression": "Total Pixel Width = Sum of Glyph Widths (at 20px Title / 14px Description) + Date Prefix (~90px if shown)"
+        },
+        {
+          "type": "table",
+          "caption": "2026 Google SERP Display Thresholds (US Desktop & Mobile)",
+          "headers": ["Element", "Recommended Pixel Limit", "Typical Character Range", "Truncation Risk"],
+          "rows": [
+            ["Desktop Title Tag", "550px – 580px (600px max)", "50 – 60 characters", "High above 580px; heavy W/M titles cut sooner"],
+            ["Mobile Title Tag", "Up to ~680px (2 lines)", "55 – 65 characters", "Google may rewrite overly long titles"],
+            ["Desktop Meta Description", "850px – 920px", "140 – 158 characters", "Cuts off early if publish date is displayed"],
+            ["Mobile Meta Description", "Up to ~680px", "110 – 125 characters", "Keep primary value proposition in first 115 chars"]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Why Google Sometimes Rewrites Your Title Tag Anyway",
+          "text": "Exceeding 600px is only one reason Google rewrites title tags. Google's title-generation system also replaces titles stuffed with repetitive keywords, missing a clear H1 match, or carrying boilerplate brand slogans that bloat pixel width. Keeping your core phrase within 560px and matching your page H1 dramatically lowers rewrite rates."
+        }
+      ]
+    },
+    {
+      "id": "maximize-ctr",
+      "heading": "Actionable Tips to Boost Organic Click-Through Rate (CTR)",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "1. Front-Load Your Primary Keyword & Value Proposition"
+        },
+        {
+          "type": "paragraph",
+          "text": "Place the exact term US searchers typed at the left edge of your title tag, followed by a specific hook ('Free Calculator', '2026 Rates', or 'Pricing Guide'). Put your brand name at the end separated by a pipe (|) so if mobile clips trailing pixels, your core offer stays visible. On a US collection page getting 20,000 monthly impressions at a $65 average order value and 3% conversion rate, lifting organic CTR from 2.2% to 3.1% adds 180 visits and ~$351/month in gross revenue."
+        },
+        {
+          "type": "subheading",
+          "text": "2. Write Mobile-First Meta Descriptions (First 115 Characters Matter Most)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Over 60% of US consumer and small-business searches happen on mobile devices, where descriptions often clip around 115–125 characters (680px). Front-load your main benefit and call to action in the first sentence, and use the remaining 30 characters on desktop for supporting proof or secondary keywords."
+        },
+        {
+          "type": "subheading",
+          "text": "3. Avoid All-Caps Words and Wide Special Symbols"
+        },
+        {
+          "type": "paragraph",
+          "text": "Writing 'BEST SHOPIFY CALCULATOR' in uppercase consumes roughly 25% more horizontal pixels than title case ('Best Shopify Calculator'). Swap wide em-dashes (—) or bulky emojis for compact dividers like pipes (|) or colons (:) when your title approaches 560px."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why does pixel width matter more than character count for Google titles?",
+      "answer": "Google's search result container has a fixed horizontal pixel width (~600px on desktop), not a fixed character count. Narrow characters like 'i', 'l', and 't' take ~4–6px at 20px Arial, whereas wide letters like 'W', 'M', and '@' take 16–20px. Measuring pixels prevents unexpected '...' truncation."
+    },
+    {
+      "question": "What is the ideal title tag pixel width in 2026?",
+      "answer": "Aim for 300px to 580px on desktop (roughly 50 to 60 characters in normal title case). Staying under 580px gives a clean safety buffer so minor font rendering differences across browsers or Chrome zoom levels do not clip your brand name."
+    },
+    {
+      "question": "How many pixels is a Google meta description?",
+      "answer": "On desktop, Google typically displays up to ~920px (about 145–158 characters). On mobile, snippets are narrower at ~680px (about 115–125 characters). If Google shows a publish date before your snippet, subtract roughly 90px from those budgets."
+    },
+    {
+      "question": "Why does Google bold certain words in the meta description preview?",
+      "answer": "When a user's search query matches words or close synonyms inside your meta description, Google bolds those terms in the search snippet. Testing your target keywords in the Bolded Keywords field lets you verify how naturally they stand out to a searcher scanning the page."
+    },
+    {
+      "question": "Does changing my meta description directly improve Google rankings?",
+      "answer": "Meta descriptions are not a direct ranking signal, but an accurate, well-formatted description increases organic Click-Through Rate (CTR) and reduces bounce-backs—and better user engagement helps pages perform stronger over time."
+    }
+  ],
+  "relatedSlugs": [
+    "meta-tag-og-generator",
+    "schema-markup-generator",
+    "robots-txt-generator",
+    "utm-builder-generator"
+  ]
+}

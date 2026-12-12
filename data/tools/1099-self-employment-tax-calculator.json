@@ -1,0 +1,188 @@
+{
+  "slug": "1099-self-employment-tax-calculator",
+  "name": "1099 Self-Employment Tax Estimator (US)",
+  "shortName": "1099 SE Tax Estimator",
+  "icon": "tax",
+  "primaryCategory": "freelance-tax",
+  "categories": ["freelance-tax"],
+  "seoTitle": "1099 Self-Employment Tax Calculator (US) | {{brandName}}",
+  "metaDescription": "Estimate your US 15.3% self-employment tax (Social Security + Medicare), 92.35% IRS Schedule SE base, 50% SE tax deduction, and quarterly 1040-ES payments.",
+  "h1": "1099 Self-Employment Tax Estimator (US)",
+  "intro": "Calculate your US IRS Schedule SE self-employment tax (12.4% Social Security + 2.9% Medicare), 50% SE tax deduction, W-2 wage cap offset, and quarterly Form 1040-ES set-aside in seconds.",
+  "cardSummary": "Estimate US 15.3% Schedule SE tax, the 92.35% IRS taxable base, 50% SE deduction, and quarterly Form 1040-ES payments.",
+  "highlights": ["92.35% IRS Schedule SE Math", "Quarterly 1040-ES Breakdown"],
+  "keywords": [
+    "1099 tax calculator",
+    "self employment tax calculator",
+    "quarterly estimated tax calculator",
+    "15.3 self employment tax estimator",
+    "freelancer tax calculator us"
+  ],
+  "updatedLabel": "Updated for 2026 & 2025 US IRS Wage Bases",
+  "presets": {},
+  "defaults": {
+    "taxYear": "2026",
+    "filingStatus": "single",
+    "gross1099Income": 95000,
+    "businessExpenses": 12000,
+    "w2Wages": 0,
+    "incomeTaxRatePercent": 15
+  },
+  "guide": [
+    {
+      "id": "how-to-use",
+      "heading": "How to Use This 1099 Self-Employment Tax Estimator",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When you earn freelance, consulting, or e-commerce income on Form 1099-NEC or Form 1099-K in the United States, no employer withholds Social Security or Medicare taxes from your payouts. Instead, you pay both the employer and employee shares (Self-Employment tax) alongside your federal and state income taxes through quarterly Form 1040-ES payments."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Select the Tax Year (2026 uses the $184,500 Social Security wage base; 2025 uses $176,100) and your IRS Filing Status (used to determine the 0.9% Additional Medicare Tax threshold).",
+            "Enter your total Annual Gross 1099 / Business Income and deductible Schedule C Business Expenses (software, Stripe/PayPal fees, equipment, mileage, home office, and supplies).",
+            "If you also hold a regular W-2 job, enter your Annual W-2 Wages so the calculator automatically applies any Social Security cap space already used by your employer payroll.",
+            "Adjust your Estimated Effective Federal + State Income Tax Rate % (for example, 12%–22% depending on deductions and state) to see your combined total tax liability and recommended quarterly set-aside.",
+            "Click Copy Summary to save your Schedule SE breakdown and IRS Form 1040-ES quarterly due-date schedule."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "formula-breakdown",
+      "heading": "IRS Schedule SE Formula & Real US Freelancer Example",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Many new US freelancers mistakenly multiply their net profit straight by 15.3%. Under IRS Schedule SE rules, you actually pay 15.3% on 92.35% of your net Schedule C business profit (representing a built-in 7.65% adjustment equivalent to the employer half of FICA), which makes the effective SE rate roughly 14.13% on net profit below the Social Security cap."
+        },
+        {
+          "type": "formula",
+          "label": "US IRS Schedule SE Calculation Steps",
+          "expression": "Net Profit = Gross 1099 - Expenses | Taxable SE Earnings = Net Profit × 0.9235 | SE Tax = (min(SE Earnings, Remaining SS Cap) × 12.4%) + (SE Earnings × 2.9%) (+ 0.9% Additional Medicare above threshold)"
+        },
+        {
+          "type": "paragraph",
+          "text": "After computing your base SE tax, the IRS allows an above-the-line deduction on Form 1040 Schedule 1 equal to 50% of your base self-employment tax, reducing your federal adjusted gross income (AGI) even when you take the standard deduction."
+        },
+        {
+          "type": "table",
+          "caption": "Example: US Freelancer Earning $95,000 Gross 1099 with $12,000 Expenses (2026 Single Filer, 15% Est. Income Tax)",
+          "headers": ["Tax Calculation Step", "Formula Applied", "Estimated Amount (USD)"],
+          "rows": [
+            ["Net Schedule C Profit", "$95,000 gross - $12,000 expenses", "$83,000.00"],
+            ["Taxable SE Earnings (92.35%)", "$83,000 × 0.9235", "$76,650.50"],
+            ["Social Security Tax (12.4%)", "$76,650.50 × 12.4% (under $184,500 cap)", "$9,504.66"],
+            ["Medicare Tax (2.9%)", "$76,650.50 × 2.9%", "$2,222.86"],
+            ["Total Self-Employment Tax", "Social Security + Medicare", "$11,727.53 (14.13% eff.)"],
+            ["Half-SE Tax Deduction (50%)", "50% × $11,727.53", "$5,863.76"],
+            ["Est. Income Tax (15% on $77,136.24)", "($83,000 - $5,863.76) × 15%", "$11,570.44"],
+            ["Quarterly Estimated Payment (÷ 4)", "($11,727.53 + $11,570.44) ÷ 4", "$5,824.49 / quarter"]
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Scenario 2: W-2 Salary ($145,000) + Side 1099 Consulting ($75,000 Net Profit)"
+        },
+        {
+          "type": "paragraph",
+          "text": "When you combine a full-time W-2 salary with 1099 consulting or e-commerce profit, your employer's payroll withholding uses up the annual $184,500 Social Security wage base first. Only the remaining wage-base room applies to your 1099 earnings, while the 2.9% Medicare tax continues on every dollar—and combined earnings over $200,000 (Single) trigger the 0.9% Additional Medicare surtax."
+        },
+        {
+          "type": "table",
+          "caption": "Scenario 2: 2026 Single Filer With $145,000 W-2 Wages + $75,000 Net Schedule C Profit",
+          "headers": ["Schedule SE Line Item", "How the Cap & Surtax Apply", "Amount (USD)"],
+          "rows": [
+            ["Taxable SE Base (92.35%)", "$75,000 net profit × 0.9235", "$69,262.50"],
+            ["Remaining 2026 Social Security Room", "$184,500 cap - $145,000 W-2 wages", "$39,500.00"],
+            ["Social Security Tax (12.4% Capped)", "12.4% × $39,500.00 (saves $3,690.55)", "$4,898.00"],
+            ["Base Medicare Tax (2.9% Uncapped)", "2.9% × $69,262.50", "$2,008.61"],
+            ["Additional Medicare Surtax (0.9%)", "0.9% × ($145,000 + $69,262.50 - $200,000)", "$128.36"],
+            ["Total Self-Employment Tax", "Effective 9.38% of net 1099 profit", "$7,034.97"],
+            ["Deductible Half of Base SE Tax", "50% × ($4,898.00 + $2,008.61)", "$3,453.31"]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Disclaimer: Educational Planning Estimate Only",
+          "text": "This estimator models Schedule SE self-employment tax and an approximate effective income tax percentage. Actual federal and state liabilities depend on your filing deductions, QBI (Section 199A) 20% pass-through deduction, retirement contributions (Solo 401k / SEP IRA), and state rules. Consult a licensed CPA or tax advisor before filing."
+        }
+      ]
+    },
+    {
+      "id": "maximize-savings",
+      "heading": "Actionable Tips to Reduce 1099 Tax Surprises & Penalties",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "1. Open a Dedicated Tax Savings Sub-Account (25%–30% Rule)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Transfer your estimated tax percentage into a separate high-yield business savings account the same day every client invoice lands. Separating tax cash from operating cash prevents April shortfalls and earns interest until each quarterly IRS Form 1040-ES deadline (April 15, June 15, September 15, and January 15)."
+        },
+        {
+          "type": "subheading",
+          "text": "2. Track Every Legitimate Schedule C Deduction"
+        },
+        {
+          "type": "paragraph",
+          "text": "Every $1,000 in legitimate business expenses—including Stripe/PayPal processing fees, Adobe/software tools, business mileage, and health insurance or retirement plans—directly lowers your net profit and saves roughly $141 in self-employment tax plus your marginal income tax rate."
+        },
+        {
+          "type": "subheading",
+          "text": "3. Know When to Evaluate an S-Corp Election (Usually Above $80k–$100k Net)"
+        },
+        {
+          "type": "paragraph",
+          "text": "As a sole proprietor or single-member LLC, 100% of your net profit is subject to the 15.3% SE tax up to the Social Security cap. Once your net profit consistently exceeds $80,000–$100,000 per year, ask a CPA whether an S-Corporation election (paying yourself a reasonable W-2 salary and taking remaining profit as distributions) produces net savings after payroll and corporate filing costs."
+        }
+      ]
+    },
+    {
+      "id": "common-mistakes",
+      "heading": "Common 1099 Self-Employment Tax Mistakes to Avoid",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Applying 15.3% to gross 1099 revenue instead of net Schedule C profit: Always subtract legitimate business expenses first, then apply the 92.35% Schedule SE factor—taxing gross 1099 receipts overstates your SE tax bill by hundreds or thousands of dollars.",
+            "Confusing Self-Employment Tax with your total tax bill: The ~14.13% effective SE rate only covers Social Security and Medicare; federal and state income taxes stack on top, which is why most full-time US contractors reserve 25% to 32% of net profit.",
+            "Forgetting to enter W-2 wages when doing side-hustle math: Ignoring day-job W-2 wages causes you to overpay 12.4% Social Security estimates once combined earnings pass the $184,500 annual cap.",
+            "Deducting personal owner draws as business expenses: Transfers from your business checking account to your personal bank account are owner draws, not Schedule C deductions, and do not reduce your 1099 tax liability."
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why does the IRS multiply my net profit by 92.35% before calculating the 15.3% tax?",
+      "answer": "Traditional W-2 employees do not pay income or FICA tax on the 7.65% FICA share their employer pays for them. To give self-employed filers parity, IRS Schedule SE reduces your net Schedule C earnings by 7.65% (multiplying by 92.35%) before applying the 15.3% rate."
+    },
+    {
+      "question": "When are US quarterly estimated taxes (Form 1040-ES) due?",
+      "answer": "For calendar-year taxpayers, federal quarterly estimated payments are generally due April 15 (Q1), June 15 (Q2), September 15 (Q3), and January 15 of the following year (Q4). If a due date falls on a weekend or federal holiday, the deadline shifts to the next business day."
+    },
+    {
+      "question": "What happens if I have both W-2 wages and 1099 freelance income?",
+      "answer": "Your W-2 wages count first toward the annual Social Security wage cap ($184,500 in 2026). If your W-2 salary already exceeds the cap, you owe 0% Social Security tax on your 1099 side income—only the 2.9% Medicare tax (plus 0.9% Additional Medicare above your filing threshold)."
+    },
+    {
+      "question": "Who has to pay the 0.9% Additional Medicare Tax?",
+      "answer": "If your combined W-2 wages and 92.35% taxable self-employment earnings exceed $200,000 (Single or Head of Household), $250,000 (Married Filing Jointly), or $125,000 (Married Filing Separately), an extra 0.9% Medicare surtax applies to the earnings above that threshold."
+    },
+    {
+      "question": "What is the 50% self-employment tax deduction?",
+      "answer": "You can deduct half of your base self-employment tax (the 12.4% Social Security + 2.9% Medicare portion, excluding the 0.9% Additional Medicare surtax) as an adjustment to income on Form 1040 Schedule 1. It lowers your income tax—not your self-employment tax."
+    }
+  ],
+  "relatedSlugs": [
+    "quarterly-estimated-tax-calculator",
+    "freelance-hourly-rate-calculator",
+    "stripe-paypal-fee-calculator"
+  ]
+}

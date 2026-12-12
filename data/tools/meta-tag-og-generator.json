@@ -1,0 +1,147 @@
+{
+  "slug": "meta-tag-og-generator",
+  "name": "Meta Tag & Open Graph Social Preview Generator",
+  "shortName": "Meta Tag & OG Preview",
+  "icon": "meta-og",
+  "primaryCategory": "seo-tools",
+  "categories": ["seo-tools"],
+  "seoTitle": "Meta Tag & Open Graph Preview Generator | {{brandName}}",
+  "metaDescription": "Generate clean SEO title, meta description, Open Graph (og:*), and X/Twitter Card HTML tags with live Facebook, LinkedIn, and X social share card previews.",
+  "h1": "Meta Tag & Open Graph Social Preview Generator",
+  "intro": "Generate error-free SEO meta tags, Open Graph (og:*) tags, and X/Twitter Card tags in one place—and preview exactly how your link card will look when shared on Facebook, LinkedIn, Slack, iMessage, and X before you publish.",
+  "cardSummary": "Generate SEO meta, Open Graph (og:*), and X/Twitter Card HTML tags with live Facebook/LinkedIn and X social card previews.",
+  "highlights": ["Live FB / LinkedIn / X Card", "Clean Escaped HTML Copy"],
+  "keywords": [
+    "open graph generator",
+    "meta tag generator",
+    "og tag preview tool",
+    "twitter card generator",
+    "social share preview generator"
+  ],
+  "updatedLabel": "Updated for 2026 Facebook, LinkedIn & X Specs",
+  "presets": {},
+  "defaults": {
+    "title": "Free Financial Calculators for US Sellers & Freelancers | {{brandName}}",
+    "description": "Calculate TikTok Shop, Shopify, Amazon FBA, Stripe fees, ROAS, and 1099 self-employment taxes in seconds. 100% free and browser-based.",
+    "canonicalUrl": "{{url}}/tools/shopify-fee-calculator",
+    "siteName": "{{brandName}}",
+    "ogType": "website",
+    "ogImageUrl": "{{url}}/og-image.png",
+    "ogImageAlt": "Clean dashboard preview of US e-commerce and freelance financial calculators",
+    "twitterCard": "summary_large_image",
+    "twitterHandle": "@ratiopulse",
+    "locale": "en_US"
+  },
+  "guide": [
+    {
+      "id": "how-to-use",
+      "heading": "How to Use This Meta Tag & Open Graph Social Preview Generator",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When someone pastes your URL into LinkedIn, Facebook, X (formerly Twitter), Slack, Discord, or iMessage, those platforms crawl your HTML `<head>` for Open Graph (`og:*`) and Twitter Card (`twitter:*`) meta tags to assemble a rich link preview card. If those tags are missing, malformed, or use relative image paths, your carefully written page shows up as an ugly bare URL—killing social click-through rates."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Enter your Primary Page Title (50–60 characters recommended) and Meta Description (120–155 characters) so both Google Search and social cards display your full message cleanly.",
+            "Paste your absolute Canonical URL (starting with `https://`) and Site Name, then choose the appropriate `og:type` (`website` for homepages/tools, `article` for blog guides, or `product` for e-commerce listings).",
+            "Add your absolute HTTPS Open Graph Image URL (ideal dimensions: `1200 × 630 px` in JPG, PNG, or WebP under 5 MB) along with concise `og:image:alt` accessibility text.",
+            "Choose `summary_large_image` (recommended for maximum visual impact on X/Twitter) or compact `summary`, add your optional `@handle`, and switch between the Facebook/LinkedIn and X preview tabs.",
+            "Resolve any character-length or HTTPS warnings, then click Copy HTML Tags and paste the block inside your page's `<head>` element."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tag-breakdown",
+      "heading": "Open Graph & Twitter Card Specifications (2026 US Standards)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Open Graph tags were originally introduced by Facebook and are now the universal standard read by LinkedIn, Pinterest, Slack, WhatsApp, Discord, and iMessage. X/Twitter reads its own `twitter:card` tag first and automatically falls back to `og:title`, `og:description`, and `og:image` when `twitter:*` equivalents are present or omitted—including both sets guarantees maximum compatibility across every crawler."
+        },
+        {
+          "type": "formula",
+          "label": "Standard Open Graph Image Aspect Ratio",
+          "expression": "1200 px × 630 px (1.91 : 1 Aspect Ratio) | Absolute HTTPS URL | Safe Text Zone: Keep text inside the center 1080 × 540 px"
+        },
+        {
+          "type": "table",
+          "caption": "Social Platform Meta Tag Requirements & Truncation Limits",
+          "headers": ["Platform", "Primary Tags Read", "Recommended Image Size", "Title / Description Display"],
+          "rows": [
+            ["Facebook & Messenger", "og:title, og:description, og:image, og:url", "1200 × 630 px (1.91:1)", "Title ~60 chars; 1–2 lines of description"],
+            ["LinkedIn Feed", "og:title, og:image, og:url (checks image first)", "1200 × 627 px (1.91:1)", "Bold title bar under large image; domain footer"],
+            ["X / Twitter", "twitter:card, twitter:title, twitter:image", "1200 × 628 px (summary_large_image)", "Overlay title badge on image; domain label below"],
+            ["Slack, Discord & iMessage", "og:site_name, og:title, og:description, og:image", "1200 × 630 px (< 5 MB)", "Rich unfurl card with site name and thumbnail"]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Why Relative Image Paths (/og.png) Break Social Shares",
+          "text": "While your browser resolves `/images/og.png` automatically, Facebook, LinkedIn, and X scrapers strictly require a full absolute URL starting with `https://` (such as `{{url}}/images/og.png`). Always verify your `og:image` URL returns HTTP 200 without login redirects or hotlink blocks."
+        }
+      ]
+    },
+    {
+      "id": "maximize-social-ctr",
+      "heading": "Actionable Tips for Higher Social Share Click-Through Rates",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "1. Always Use summary_large_image Instead of Compact summary on X"
+        },
+        {
+          "type": "paragraph",
+          "text": "The `summary_large_image` Twitter Card renders a full-width visual card across the feed rather than a tiny square thumbnail on the left. When launching a $79 Shopify product drop or sharing a B2B benchmark post across LinkedIn and X, full-width preview cards give your link much stronger visual prominence and consistently improve social preview click-through rates from the exact same feed impressions."
+        },
+        {
+          "type": "subheading",
+          "text": "2. Bust Stale Platform Caches After Updating Your OG Image"
+        },
+        {
+          "type": "paragraph",
+          "text": "LinkedIn, Facebook, and X aggressively cache Open Graph images for days. If you update your cover graphic and paste the URL again, the old image may persist until you clear cache via the Meta Sharing Debugger, LinkedIn Post Inspector, or by appending a version query string like `?v=2` to your image filename."
+        },
+        {
+          "type": "subheading",
+          "text": "3. Escape Special Characters Inside HTML Attributes"
+        },
+        {
+          "type": "paragraph",
+          "text": "Unescaped quotation marks (`\"`) or ampersands (`&`) inside a meta tag's `content=\"...\"` attribute can break the HTML tag mid-sentence and truncate your title on social platforms. Our generator automatically HTML-escapes every attribute value so your markup validates cleanly."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is the best Open Graph image size for Facebook, LinkedIn, and X?",
+      "answer": "1200 × 630 pixels (a 1.91:1 aspect ratio) in PNG, JPG, or WebP format under 5 MB works cleanly across Facebook, LinkedIn, X (summary_large_image), Slack, Discord, and iMessage without awkward cropping."
+    },
+    {
+      "question": "Do Open Graph tags directly improve Google SEO rankings?",
+      "answer": "Open Graph tags are not a direct Google ranking factor, but Google uses your <title>, <meta name=\"description\">, and <link rel=\"canonical\"> tags heavily—and crisp Open Graph cards drive higher social traffic, shares, and brand visibility that indirectly strengthen SEO."
+    },
+    {
+      "question": "Why isn't my new Open Graph image updating when I share my link on LinkedIn or Facebook?",
+      "answer": "Social networks cache scraped metadata aggressively. Run your page URL through the Facebook Sharing Debugger (click 'Scrape Again') or the LinkedIn Post Inspector to force an immediate refresh of your new title and og:image."
+    },
+    {
+      "question": "Should my og:url match my canonical URL?",
+      "answer": "Yes. Setting og:url to your exact clean canonical URL (without UTM tracking parameters like ?utm_source=...) ensures social networks consolidate all likes, shares, and engagement signals onto one canonical page."
+    },
+    {
+      "question": "Can I use WebP images for og:image?",
+      "answer": "Most modern crawlers including Facebook, X, Slack, and Discord support WebP, though standard PNG or JPG remains the safest universal fallback if your audience shares links heavily inside older enterprise email clients or legacy messaging apps."
+    }
+  ],
+  "relatedSlugs": [
+    "google-serp-preview-tool",
+    "schema-markup-generator",
+    "robots-txt-generator",
+    "utm-builder-generator"
+  ]
+}

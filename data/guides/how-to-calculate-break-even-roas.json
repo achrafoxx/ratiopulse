@@ -1,0 +1,210 @@
+{
+  "slug": "how-to-calculate-break-even-roas",
+  "title": "How to Calculate Break-Even ROAS for Shopify, Etsy & Amazon Sellers",
+  "shortTitle": "Break-Even ROAS Guide (Shopify, Etsy & Amazon)",
+  "seoTitle": "How to Calculate Break-Even ROAS for E-commerce | {{brandName}}",
+  "metaDescription": "Step-by-step US guide to calculating Break-Even ROAS, Target Profit ROAS, and Break-Even ACOS across Shopify, Etsy, Amazon FBA, and TikTok Shop.",
+  "h1": "How to Calculate Break-Even ROAS for Shopify, Etsy & Amazon Sellers",
+  "excerpt": "Learn the exact Break-Even ROAS and Target ROAS formulas for US e-commerce—and see why the exact same $60 product requires a 1.61x ROAS on Shopify, 1.81x on Etsy, 1.99x on Amazon FBA, and 2.23x on TikTok Shop.",
+  "category": "marketing-ads",
+  "categoryLabel": "Marketing & Ads",
+  "readingTimeMinutes": 8,
+  "publishedDate": "2026-12-09",
+  "updatedDate": "2026-12-10",
+  "lastVerified": "December 2026",
+  "author": "Achraf Fedjikh",
+  "officialSources": [
+    {
+      "label": "Google Ads Help: About Target ROAS Bidding",
+      "url": "https://support.google.com/google-ads/answer/6268637"
+    },
+    {
+      "label": "Shopify US Pricing",
+      "url": "https://www.shopify.com/pricing"
+    },
+    {
+      "label": "Amazon US Selling & FBA Pricing",
+      "url": "https://sell.amazon.com/pricing"
+    }
+  ],
+  "keyTakeaways": [
+    "Break-Even ROAS equals 1 divided by your Pre-Ad Contribution Margin decimal—never 1 divided by raw product markup.",
+    "Every variable order expense (landed COGS, outbound shipping, packaging, platform referral fees, card fees on sales tax, and refund allowances) must be subtracted before computing Break-Even ROAS.",
+    "Because marketplace fees differ sharply by channel, the exact same $60 SKU has a completely different Break-Even ROAS on Shopify (1.61x) versus Etsy (1.81x), Amazon FBA (1.99x), and TikTok Shop with creator commissions (2.23x).",
+    "On Amazon PPC, Break-Even ACOS is simply the inverse of Break-Even ROAS (Break-Even ACOS % = Pre-Ad Contribution Margin %)."
+  ],
+  "featuredCalculators": [
+    {
+      "slug": "roas-break-even-calculator",
+      "label": "ROAS & Break-Even ROAS Calculator",
+      "reason": "Calculate Actual ROAS, Break-Even ROAS, Target Margin ROAS, and net ad profit instantly."
+    },
+    {
+      "slug": "shopify-fee-calculator",
+      "label": "Shopify Fee & Profit Margin Calculator",
+      "reason": "Find exact Shopify Payments card fees and pre-ad contribution margin per order."
+    },
+    {
+      "slug": "etsy-seller-fee-calculator",
+      "label": "Etsy Seller Fee & Profit Calculator",
+      "reason": "Measure your Etsy pre-ad margin with and without 12%–15% Offsite Ads."
+    },
+    {
+      "slug": "amazon-fba-profit-calculator",
+      "label": "Amazon FBA & FBM Profit Calculator",
+      "reason": "Compute exact Amazon referral + FBA fees and your SKU-level Break-Even ACOS."
+    }
+  ],
+  "sections": [
+    {
+      "id": "why-platform-roas-deceives",
+      "heading": "Why a '3.0x ROAS' Can Print Cash for One Store and Bankrupt Another",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Inside Meta Ads Manager, Google Ads, and TikTok Ads Manager, Return on Ad Spend (ROAS) measures gross attributed revenue divided by ad spend. If you spend $1,000 on ads and generate $3,000 in checkout sales, the ad dashboard celebrates a 3.00x ROAS (300%). Yet the ad platform has zero visibility into whether your product costs $8 or $34 to manufacture, ship, and process."
+        },
+        {
+          "type": "paragraph",
+          "text": "A supplement or skincare brand with a 72% pre-ad contribution margin breaks even at 1.39x ROAS—meaning a 3.00x campaign pockets $1,160 in pure profit on $1,000 of spend. Meanwhile, a multi-brand electronics or print-on-demand reseller operating at a 28% pre-ad contribution margin needs a 3.57x ROAS just to break even—meaning that exact same 3.00x campaign loses $160 in hard cash on every $1,000 spent."
+        },
+        {
+          "type": "paragraph",
+          "text": "Knowing your exact Break-Even ROAS (and Target Profit ROAS) per channel turns paid media buying from guesswork into straightforward unit-economics math."
+        }
+      ]
+    },
+    {
+      "id": "core-roas-formulas",
+      "heading": "The 3 Core Formulas: Contribution Margin, Break-Even ROAS & Target ROAS",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Step 1: Compute Your True Pre-Ad Contribution Margin"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pre-ad contribution margin is the cash left over from a single order after paying every variable cost required to manufacture, process, ship, and service that order—excluding paid advertising and fixed monthly overhead (such as rent or base SaaS subscriptions)."
+        },
+        {
+          "type": "formula",
+          "label": "Pre-Ad Contribution Margin & Break-Even CPA",
+          "expression": "Pre-Ad Profit ($) = Order Revenue (Ex-Tax) - Landed COGS - Shipping & Pick/Pack - Platform & Card Fees - Refund Reserve | Contribution Margin (%) = Pre-Ad Profit ($) ÷ Order Revenue (Ex-Tax)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Notice a useful shortcut: your Pre-Ad Profit in dollars IS your Break-Even CPA (Cost Per Acquisition). If a $60.00 order leaves $39.00 after COGS, shipping, and Shopify Payments fees, you can spend up to $39.00 in ads to acquire that order before losing a penny."
+        },
+        {
+          "type": "subheading",
+          "text": "Step 2: Convert Contribution Margin Into Break-Even ROAS & Target ROAS"
+        },
+        {
+          "type": "formula",
+          "label": "Break-Even ROAS, Target Net-Margin ROAS & Amazon Break-Even ACOS",
+          "expression": "Break-Even ROAS = 1 ÷ Contribution Margin (decimal) | Target ROAS = 1 ÷ (Contribution Margin - Target Net Margin) | Amazon Break-Even ACOS (%) = 1 ÷ Break-Even ROAS = Contribution Margin (%)"
+        },
+        {
+          "type": "paragraph",
+          "text": "For example, if your pre-ad contribution margin is 65% (0.65), your Break-Even ROAS is 1 ÷ 0.65 = 1.54x. If you want to keep a 20% net profit margin (0.20) on every ad-driven order after paying for the ads, subtract 0.20 from 0.65 to get 0.45—meaning your ad spend cannot exceed 45% of revenue—and divide 1 by 0.45 to get a Target ROAS of 2.22x. Test any margin target directly in our ROAS & Break-Even ROAS Calculator."
+        }
+      ]
+    },
+    {
+      "id": "cross-channel-comparison",
+      "heading": "Worked Example: How One $60 Product Has 4 Different Break-Even ROAS Targets",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Multichannel US brands frequently make the mistake of copying their Shopify Meta Ads ROAS target straight over to Amazon PPC, Etsy Ads, or TikTok GMV Max. Because each marketplace deducts a very different cut before your ad budget even touches the order, your Break-Even ROAS changes dramatically across channels."
+        },
+        {
+          "type": "paragraph",
+          "text": "Take the exact same $60.00 home-goods SKU with $13.50 landed COGS, free US shipping ($5.20 actual seller/FBA cost), a 3% ($1.80) refund/damage reserve, and $4.20 average US sales tax where card processing applies:"
+        },
+        {
+          "type": "table",
+          "caption": "Cross-Channel Break-Even ROAS for the Exact Same $60.00 Product ($13.50 COGS, $1.80 Return Reserve)",
+          "headers": ["Unit Metric", "Shopify Basic (2.9% + $0.30)", "Etsy Organic (6.5% + 3% + $0.45)", "Amazon FBA (15% Ref + $5.35 FBA)", "TikTok Shop (6% Ref + 15% Creator)"],
+          "rows": [
+            ["Order Revenue (Ex-Tax)", "$60.00", "$60.00", "$60.00", "$60.00"],
+            ["Platform & Payment Fees", "-$2.16 (on $64.20)", "-$6.28 (incl. tax fee)", "-$9.00 (15% referral)", "-$12.60 (6% + 15% aff.)"],
+            ["Fulfillment / FBA Pick-Pack", "-$5.20 (USPS label)", "-$5.20 (USPS label)", "-$5.55 ($5.35 FBA + storage)", "-$5.20 (FBT / USPS)"],
+            ["COGS ($13.50) + Return Buffer ($1.80)", "-$15.30", "-$15.30", "-$15.30", "-$15.30"],
+            ["Pre-Ad Contribution Profit (Max CPA)", "$37.34", "$33.22", "$30.15", "$26.90"],
+            ["Pre-Ad Contribution Margin %", "62.23%", "55.37%", "50.25%", "44.83%"],
+            ["Break-Even ROAS ($0 Profit)", "1.61x", "1.81x", "1.99x", "2.23x"],
+            ["Target ROAS (for 15% Net Profit)", "2.12x", "2.48x", "2.84x", "3.35x"]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Notice How Amazon ACOS Mirrors Contribution Margin",
+          "text": "On the Amazon FBA column above, the pre-ad contribution margin is 50.25% and Break-Even ROAS is 1.99x. In Amazon Seller Central Campaign Manager—which reports Advertising Cost of Sales (ACOS = Ad Spend ÷ Ad Sales)—your Break-Even ACOS is simply 50.25%. Any Sponsored Products keyword running at 32% ACOS (3.13x ROAS) nets 18.25% profit ($10.95/unit) on that SKU."
+        }
+      ]
+    },
+    {
+      "id": "hidden-variables-and-ltv",
+      "heading": "Four Variables That Shift Your Real Break-Even ROAS",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "1. Discount Codes & Sitewide Flash Sales"
+        },
+        {
+          "type": "paragraph",
+          "text": "Offering '20% Off Black Friday' does not reduce your contribution margin by 20%—it cuts it far deeper because COGS and shipping stay fixed in dollars. On the $60.00 Shopify example above, a 20% discount drops revenue to $48.00 while COGS + shipping + fees + buffer still total ~$22.30, shrinking contribution margin from 62.2% to 53.5% and raising Break-Even ROAS from 1.61x to 1.87x. Always recalculate Break-Even ROAS at your discounted AOV before scaling holiday ad budgets."
+        },
+        {
+          "type": "subheading",
+          "text": "2. Unrefunded Gateway Fees & Return Shipping Drag"
+        },
+        {
+          "type": "paragraph",
+          "text": "Apparel, footwear, and gift brands experiencing 10%–18% return rates must include a 3%–6% refund reserve inside variable costs. Stripe, Shopify Payments, and PayPal keep the original processing fee on refunded orders, and return postage plus steaming/re-bagging comes directly out of your remaining orders' contribution pool."
+        },
+        {
+          "type": "subheading",
+          "text": "3. In-Platform Attribution Inflation vs. Blended MER"
+        },
+        {
+          "type": "paragraph",
+          "text": "When Meta reports $40,000 in attributed purchases, Google Ads claims $25,000, and Klaviyo claims $20,000—yet Shopify total store sales for the week are only $60,000—multiple channels are claiming credit for the same customer. Track Blended MER (Total Store Revenue ÷ Total All-Channel Ad Spend) alongside platform ROAS so overlapping attribution windows never trick you into overspending."
+        },
+        {
+          "type": "subheading",
+          "text": "4. Repeat Purchases & 90-Day LTV Payback (Consumables & Subscriptions)"
+        },
+        {
+          "type": "paragraph",
+          "text": "If you sell coffee, pet food, cosmetics, or refills where the average customer reorders 2.6 times in their first 90 days via email/SMS flows, you can intentionally bid right down to First-Order Break-Even ROAS (acquiring customers at $0 day-one profit) and harvest net profit on orders two and three—provided you track cash payback months carefully in our LTV to CAC Ratio Calculator."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Should I include fixed monthly expenses like Shopify's $39 fee or agency retainers in Break-Even ROAS?",
+      "answer": "Compute Unit Break-Even ROAS using strictly variable per-order costs first so you know whether each additional ad-driven order adds positive cash contribution. To ensure your monthly campaigns also cover fixed overhead (software, warehouse rent, or a $2,500 agency retainer), either bake your target overhead percentage into Target Net Margin % or add fixed agency fees to Total Ad Spend when measuring monthly blended ROAS."
+    },
+    {
+      "question": "How do I convert ROAS to ACOS and vice versa?",
+      "answer": "Divide 1 (or 100%) by the other number. A 4.0x ROAS equals 1 ÷ 4.0 = 25% ACOS. A 33.3% ACOS equals 1 ÷ 0.333 = 3.0x ROAS."
+    },
+    {
+      "question": "What if my Etsy shop is enrolled in mandatory 12% Offsite Ads?",
+      "answer": "You do not pay Etsy Onsite Ads and Offsite Ads on the same click, but if 15%–20% of your total shop orders carry a 12% Offsite Ads fee, your storewide blended Etsy fee rate rises by ~1.8%–2.4%. Test both your organic margin and your 12% Offsite Ads margin in our Etsy Seller Fee Calculator so neither channel loses money."
+    },
+    {
+      "question": "How do I lower my Break-Even ROAS without raising single-item prices?",
+      "answer": "Increase Average Order Value (AOV) using 2-pack/3-pack bundles, free-shipping thresholds (such as 'Free US shipping at $75+'), and one-click post-purchase upsells. Because outbound shipping and fixed $0.30 card cents hardly change when a buyer adds a second unit, contribution margin % jumps and Break-Even ROAS drops."
+    }
+  ],
+  "relatedToolSlugs": [
+    "roas-break-even-calculator",
+    "shopify-fee-calculator",
+    "etsy-seller-fee-calculator",
+    "amazon-fba-profit-calculator"
+  ]
+}

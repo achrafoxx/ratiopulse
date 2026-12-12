@@ -1,0 +1,218 @@
+{
+  "slug": "etsy-seller-fee-calculator",
+  "name": "Etsy Seller Fee & Profit Calculator (US)",
+  "shortName": "Etsy Fee & Profit",
+  "icon": "etsy",
+  "primaryCategory": "ecommerce",
+  "categories": ["ecommerce"],
+  "seoTitle": "Etsy Seller Fee & Profit Calculator (US) | {{brandName}}",
+  "metaDescription": "Calculate US Etsy listing fees ($0.20), 6.5% transaction fees, 3% + $0.25 Etsy Payments processing, 12%–15% Offsite Ads fees, COGS, and net profit margin.",
+  "h1": "Etsy Seller Fee & Profit Calculator (US)",
+  "intro": "Calculate every US Etsy fee on your handmade, vintage, or print-on-demand listings in seconds—including the $0.20 listing fee, 6.5% transaction fee, 3% + $0.25 Etsy Payments fee, optional Offsite Ads (12% or 15%), shipping, and true net profit.",
+  "cardSummary": "Break down Etsy's $0.20 listing fee, 6.5% transaction fee, 3% + $0.25 payment processing, Offsite Ads, and true net profit.",
+  "highlights": ["6.5% + 3% + $0.25 US Rates", "Includes Offsite Ads Toggle"],
+  "keywords": [
+    "etsy fee calculator",
+    "etsy profit calculator us",
+    "etsy seller fee calculator",
+    "etsy offsite ads calculator",
+    "etsy print on demand margin calculator"
+  ],
+  "updatedLabel": "Updated for 2026 US Etsy Fee Schedule",
+  "presets": {
+    "offsiteTiers": [
+      {
+        "id": "none",
+        "label": "No Offsite Ad Attribution (0%)",
+        "ratePercent": 0,
+        "note": "Direct organic Etsy search, direct shop link, or opted-out shop (<$10k/yr)."
+      },
+      {
+        "id": "standard-15",
+        "label": "Standard Offsite Ads Attribution (15%)",
+        "ratePercent": 15,
+        "note": "Default 15% Offsite Ads fee for shops under $10,000 trailing 12-month sales ($100 max cap)."
+      },
+      {
+        "id": "mandatory-12",
+        "label": "High-Volume Offsite Ads Attribution (12%)",
+        "ratePercent": 12,
+        "note": "Discounted 12% mandatory Offsite Ads tier for US shops over $10,000/yr ($100 max cap)."
+      }
+    ]
+  },
+  "defaults": {
+    "offsiteTierId": "none",
+    "itemPrice": 42,
+    "shippingCharged": 4.99,
+    "sellerDiscount": 0,
+    "salesTaxCollected": 3.29,
+    "quantity": 1,
+    "listingFeePerUnit": 0.2,
+    "transactionFeePercent": 6.5,
+    "paymentProcessingPercent": 3.0,
+    "paymentProcessingFixed": 0.25,
+    "offsiteAdsPercent": 0,
+    "cogs": 12.5,
+    "sellerShippingCost": 4.65,
+    "etsyAdsSpendPerOrder": 1.5,
+    "packagingAndOtherCost": 0.85
+  },
+  "guide": [
+    {
+      "id": "how-to-use",
+      "heading": "How to Use This US Etsy Seller Fee & Profit Calculator",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Etsy attracts high-intent US buyers for handmade goods, personalized gifts, digital downloads, vintage items, and print-on-demand apparel. Because Etsy stacks four separate charges ($0.20 listing, 6.5% transaction on item plus shipping, 3.0% + $0.25 Etsy Payments on total funds including tax, and 12%–15% Offsite Ads), sellers routinely misjudge take-home profit by 8% to 15%."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Enter your Item Listing Price, any Seller Coupon / Sale Discount, and the Shipping Charged to the buyer (or $0.00 if you run an Etsy Free Shipping Guarantee listing).",
+            "Add estimated US Sales Tax Collected if you want exact Etsy Payments precision—while Etsy remits state sales tax automatically as a marketplace facilitator, the 3.0% payment processing percentage is assessed on the total checkout charge including sales tax.",
+            "Select an Offsite Ads Attribution scenario (0% for normal organic orders, 15% for standard Offsite Ads, or 12% for mandatory high-volume shops over $10,000 in annual sales) to stress-test your margins when a shopper clicks an Etsy Google Shopping or Meta ad.",
+            "Input your Materials / Print-on-Demand COGS, actual USPS/UPS shipping label cost, packaging supplies, and average Etsy Onsite Ads spend per order.",
+            "Review your itemized Etsy fee breakdown, effective fee rate, Net Profit, Margin %, ROI, and Break-Even Price in real time, then click Copy Summary to save the numbers."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "formula-breakdown",
+      "heading": "Etsy US Fee Formula & Complete Order Breakdown",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "To price your Etsy shop sustainably, you need to know the exact base each fee multiplies against. Etsy's 6.5% transaction fee applies to the net item price plus whatever you charge the customer for shipping and gift wrap. Etsy Payments in the United States charges 3.0% + $0.25 on the entire funds captured from the buyer's card—which includes the item, shipping, and state sales tax."
+        },
+        {
+          "type": "formula",
+          "label": "US Etsy Total Fee & Net Profit Equations",
+          "expression": "Order Revenue = (Item Price - Discount) + Buyer Shipping | Etsy Fees = ($0.20 × Qty) + (6.5% × Order Revenue) + (3.0% × (Order Revenue + Sales Tax) + $0.25) + min($100, Offsite Ads % × Order Revenue) | Net Profit = Order Revenue - Etsy Fees - COGS - Actual Shipping - Ads - Packaging"
+        },
+        {
+          "type": "paragraph",
+          "text": "Before considering Offsite Ads, a typical US Etsy order pays roughly 9.5% + $0.45 in combined platform and payment fees (plus a few extra cents from the 3% payment fee on state sales tax), bringing the real baseline effective fee rate on a $30–$50 item to roughly 10.5% to 11.2%."
+        },
+        {
+          "type": "table",
+          "caption": "Real US Etsy Order Comparison: $42.00 Custom Item + $4.99 Shipping + $3.29 Sales Tax ($46.99 Seller Revenue)",
+          "headers": ["Fee / Cost Component", "Organic Etsy Sale (0% Offsite)", "With 15% Offsite Ad", "With 12% Offsite Ad (>$10k Shop)"],
+          "rows": [
+            ["Gross Order Revenue (Ex-Tax)", "$46.99", "$46.99", "$46.99"],
+            ["Listing Fee ($0.20) + Transaction Fee (6.5%)", "-$3.25", "-$3.25", "-$3.25"],
+            ["Etsy Payments (3.0% of $50.28 + $0.25)", "-$1.76", "-$1.76", "-$1.76"],
+            ["Offsite Ads Commission ($100 cap)", "$0.00", "-$7.05 (15%)", "-$5.64 (12%)"],
+            ["Total Etsy Platform & Payment Fees", "-$5.01 (10.67%)", "-$12.06 (25.67%)", "-$10.65 (22.66%)"],
+            ["COGS ($12.50) + Label ($4.65) + Pack/Ads ($2.35)", "-$19.50", "-$19.50", "-$19.50"],
+            ["Net Profit Kept by Seller", "$22.48 (47.84%)", "$15.43 (32.84%)", "$16.84 (35.84%)"]
+          ]
+        },
+        {
+          "type": "subheading",
+          "text": "Scenario 2: Print-on-Demand (POD) Sweatshirt With 15% Shop Sale + Mandatory 12% Offsite Ad"
+        },
+        {
+          "type": "paragraph",
+          "text": "Print-on-demand sellers using Printify or Printful carry higher base COGS than handmade studios, leaving thinner room for stacked discounts and Offsite Ads. Watch what happens when a $46.00 POD sweatshirt runs a 15% storewide sale ($39.10 net price with free shipping and $2.93 state tax) and converts through a mandatory 12% Etsy Offsite Ad:"
+        },
+        {
+          "type": "table",
+          "caption": "Scenario 2: $46.00 POD Sweatshirt on 15% Sale ($39.10 Revenue, $42.03 Captured) With 12% Offsite Ad",
+          "headers": ["Order Cost / Fee Line", "Calculation Basis", "Amount (USD)"],
+          "rows": [
+            ["Discounted Seller Revenue (Ex-Tax)", "$46.00 list - $6.90 (15% sale)", "$39.10"],
+            ["Listing ($0.20) + 6.5% Transaction Fee", "$0.20 + (6.5% × $39.10)", "-$2.74"],
+            ["Etsy Payments (3.0% + $0.25 on $42.03)", "(3.0% × $42.03 incl. tax) + $0.25", "-$1.51"],
+            ["Mandatory Offsite Ads Fee (12%)", "12.0% × $39.10 order revenue", "-$4.69"],
+            ["POD Base Sweatshirt + Supplier Shipping", "$18.40 garment/print + $5.25 label", "-$23.65"],
+            ["Etsy Onsite Ads Allocation", "Blended daily ad spend / order", "-$2.00"],
+            ["Net Profit Kept by Seller", "22.86% total Etsy fee drag", "$4.51 (11.53%)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Why Etsy Charges the 6.5% Transaction Fee on Buyer-Paid Shipping",
+          "text": "Years ago, some marketplace sellers listed $25 items for $5 with $20 shipping to dodge commission fees. To close that loophole, Etsy applies the 6.5% transaction fee (and Offsite Ads fee) equally to the item price and the shipping price you charge the customer—so splitting your price into shipping never lowers your Etsy fee."
+        }
+      ]
+    },
+    {
+      "id": "maximize-profit",
+      "heading": "Actionable Tips to Protect Your Etsy Shop Profit Margins",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "1. Price Every SKU so It Still Profits on a 12%–15% Offsite Ad Sale"
+        },
+        {
+          "type": "paragraph",
+          "text": "Once your shop crosses $10,000 in trailing 12-month sales on Etsy, enrollment in the 12% Offsite Ads program becomes mandatory for the life of your account. Especially for Printify or Printful print-on-demand sellers whose base gross margins sit around 35%–40%, testing every SKU with the 12% or 15% Offsite Ads toggle enabled ensures a Google Shopping attribution never pushes an order into the red."
+        },
+        {
+          "type": "subheading",
+          "text": "2. Fold Shipping Into Your Item Price for the $35 Free Shipping Guarantee"
+        },
+        {
+          "type": "paragraph",
+          "text": "US shoppers filter heavily by free shipping, and Etsy gives search visibility perks to shops offering free US shipping on orders $35 and up. Because Etsy charges the exact same 6.5% + 3.0% fee whether a customer pays $42 + $5 shipping or $47 with free shipping, rolling your average USPS Ground Advantage label cost into the item price improves conversion rate without costing a single extra penny in platform fees."
+        },
+        {
+          "type": "subheading",
+          "text": "3. Use Multi-Item Variations or Bundles to Dilute Fixed Per-Order Fees"
+        },
+        {
+          "type": "paragraph",
+          "text": "On a $6.00 sticker or digital file, the $0.20 listing fee plus $0.25 Etsy Payments fixed fee takes 7.5% before the percentage rates even start—pushing total fees past 17%. Offering 3-packs, gift sets, or tiered bundle variations raises your average order value and cuts fixed-fee drag dramatically."
+        }
+      ]
+    },
+    {
+      "id": "common-mistakes",
+      "heading": "Common Etsy Seller Pricing Mistakes to Avoid",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Running 25%–30% shop-wide sales on POD items without checking Offsite Ads math: Combining a 25% coupon with a 12%–15% Offsite Ads fee and ~10.5% base Etsy fees routinely pushes print-on-demand orders into a net cash loss.",
+            "Undercharging flat-rate buyer shipping without baking the 6.5% + 3.0% fee into the label: If USPS charges you $5.00 and you charge the buyer $5.00, Etsy takes ~$0.48 in transaction and payment fees out of that $5.00 shipping charge.",
+            "Ignoring the 30-day Offsite Ads attribution window: Once a shopper clicks one of Etsy's external Google Shopping or Meta ads, any order they place in your shop over the next 30 days—even on a different listing—incurs the 12% or 15% Offsite Ads fee.",
+            "Leaving out auto-renewal listing fees on multi-quantity orders: When one buyer purchases 4 bridesmaid gifts in a single checkout, Etsy assesses four $0.20 listing fees ($0.80 total), not just $0.20."
+          ]
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does Etsy take per sale in the US in 2026?",
+      "answer": "For standard US orders without Offsite Ads, Etsy charges a $0.20 listing fee per item, a 6.5% transaction fee on the item and shipping total, and a 3.0% + $0.25 Etsy Payments processing fee (which also applies to state sales tax). Combined, most US sellers pay roughly 10.5% to 11.5% on a typical $35–$50 order."
+    },
+    {
+      "question": "How do Etsy Offsite Ads fees work and can I opt out?",
+      "answer": "When Etsy advertises your listing on Google, Facebook, Instagram, Pinterest, or Bing and a shopper clicks that ad and buys from your shop within 30 days, Etsy charges a 15% Offsite Ads fee (or 12% if your shop made $10,000+ in the past 365 days), capped at $100 per order. Shops under $10,000 in annual sales can opt out in Settings; shops at or above $10,000 cannot opt out."
+    },
+    {
+      "question": "Does Etsy charge fees on US state sales tax?",
+      "answer": "Etsy collects and remits US state sales tax automatically under marketplace facilitator laws, and the 6.5% transaction fee does NOT apply to sales tax. However, the 3.0% Etsy Payments processing fee DOES apply to the total amount charged to the buyer's card, including sales tax."
+    },
+    {
+      "question": "Do I pay the $0.20 listing fee again when an item sells?",
+      "answer": "Whenever an item sells and auto-renews (or when a customer buys multiple quantities in one order), Etsy charges $0.20 per quantity sold to renew/list the unit. That is why every sold unit includes a $0.20 listing cost in your per-order unit economics."
+    },
+    {
+      "question": "What is a healthy net profit margin for an Etsy shop?",
+      "answer": "Handmade and digital-product sellers on Etsy generally target a 40% to 65% net margin (before paying themselves for studio labor), while print-on-demand (POD) Etsy sellers typically aim for a 22% to 35% net margin so they remain profitable even on orders attributed to Offsite Ads."
+    }
+  ],
+  "relatedSlugs": [
+    "shopify-fee-calculator",
+    "tiktok-shop-profit-calculator",
+    "amazon-fba-profit-calculator",
+    "stripe-paypal-fee-calculator"
+  ]
+}

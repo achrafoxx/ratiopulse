@@ -1,0 +1,151 @@
+{
+  "slug": "cpm-cpc-funnel-calculator",
+  "name": "CPM, CPC & Conversion Funnel Calculator",
+  "shortName": "CPM & Funnel Calculator",
+  "icon": "cpm-funnel",
+  "primaryCategory": "marketing-ads",
+  "categories": ["marketing-ads", "ecommerce"],
+  "seoTitle": "CPM, CPC & Ad Funnel Calculator (CPA) | {{brandName}}",
+  "metaDescription": "Model your full paid media funnel from Ad Budget and CPM to Impressions, Clicks (CPC), Leads (CPL), Sales (CPA), ROAS, and Net Profit in real time.",
+  "h1": "CPM, CPC & Conversion Funnel Calculator",
+  "intro": "Forecast your entire paid advertising funnel before spending a dollar. Enter your Ad Budget, CPM, Click-Through Rate (CTR%), Landing Page Step-1 Rate, Checkout Close Rate, AOV, and COGS to calculate Impressions, CPC, CPL, CPA, ROAS, and Net Profit.",
+  "cardSummary": "Simulate your full ad funnel from Budget & CPM down to Clicks (CPC), Leads (CPL), Purchases (CPA), ROAS, and Net Profit.",
+  "highlights": ["Full Funnel: CPM -> CPC -> CPA", "Instant P&L & Break-Even CPA"],
+  "keywords": [
+    "cpm calculator",
+    "cpc calculator",
+    "cpa funnel calculator",
+    "ad funnel conversion calculator",
+    "paid media forecast calculator"
+  ],
+  "updatedLabel": "Built for US Meta, TikTok, YouTube & Display Media Buyers",
+  "presets": {},
+  "defaults": {
+    "adBudget": 3000,
+    "cpm": 15,
+    "ctrPercent": 1.6,
+    "optInRatePercent": 18,
+    "closeRatePercent": 16,
+    "averageOrderValue": 85,
+    "cogsPerOrder": 28
+  },
+  "guide": [
+    {
+      "id": "how-to-use",
+      "heading": "How to Use This CPM, CPC & Conversion Funnel Calculator",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every paid social and search campaign on Meta, TikTok, YouTube, or Google Display is governed by a chain of connected funnel metrics. You buy impressions at a CPM (Cost per 1,000 Impressions), your ad creative converts a percentage of those impressions into clicks (CTR), your product or landing page converts clicks into leads or carts, and your checkout or sales flow closes those leads into paying customers. Changing any single link in that chain ripples straight through to your effective Cost Per Acquisition (CPA) and bottom-line profit."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Enter your planned Ad Budget in US dollars and your expected CPM (Cost per 1,000 Impressions—for example, $12–$22 on US Meta feeds or $6–$12 on TikTok).",
+            "Set your expected Click-Through Rate (CTR %) to see total projected Clicks and your Effective CPC (Cost Per Click).",
+            "Model a 2-step funnel using Step 1 Conversion % (Landing Page Opt-In or Add-to-Cart Rate) and Step 2 Close % (Lead-to-Sale or Cart-to-Purchase Rate). If you want to model a simple 1-step store conversion rate (such as a 2.8% overall Shopify conversion rate), set Step 1 to 100% and Step 2 to 2.8%.",
+            "Enter your Average Order Value (AOV) and per-order COGS / Fulfillment Cost to calculate your Break-Even CPA, actual Effective CPA, Gross Revenue, ROAS, and Net Campaign Profit.",
+            "Test 'what-if' improvements (like lifting CTR from 1.2% to 1.8%) and click Copy Summary to export the media plan."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "formula-breakdown",
+      "heading": "Paid Media Funnel Formulas & US Campaign Example",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Even though Meta and TikTok bill your ad account on a CPM (impression) basis, media buyers care about CPC, CPL, and CPA. Understanding the algebraic link between CPM and CPC explains why better creative is the fastest way to lower acquisition costs in competitive US auctions."
+        },
+        {
+          "type": "formula",
+          "label": "Core Ad Funnel Equations",
+          "expression": "Impressions = (Budget ÷ CPM) × 1,000 | Clicks = Impressions × CTR % | Effective CPC = Budget ÷ Clicks = CPM ÷ (10 × CTR %) | Leads/Carts = Clicks × Step 1 % | Sales = Leads × Step 2 % | Effective CPA = Budget ÷ Sales | Break-Even CPA = AOV - COGS"
+        },
+        {
+          "type": "paragraph",
+          "text": "Notice the shortcut formula `Effective CPC = CPM ÷ (10 × CTR %)`. At a $15.00 US CPM and a 1.0% CTR, you pay $1.50 per click. If a stronger hook lifts your CTR to 2.0% at the exact same $15.00 CPM, your CPC drops in half to $0.75—doubling your traffic and sales for the exact same $3,000 budget."
+        },
+        {
+          "type": "table",
+          "caption": "Example US E-commerce Funnel: $3,000 Budget at $15.00 CPM, $85 AOV, $28 COGS ($57 Break-Even CPA)",
+          "headers": ["Funnel Stage", "Baseline Creative (1.1% CTR)", "Winning Hook (1.6% CTR)", "Hook + Checkout Lift (1.6% CTR, 20% Close)"],
+          "rows": [
+            ["Total Impressions ($15 CPM)", "200,000", "200,000", "200,000"],
+            ["Outbound Clicks & Effective CPC", "2,200 ($1.36 CPC)", "3,200 ($0.94 CPC)", "3,200 ($0.94 CPC)"],
+            ["Add-to-Carts / Leads (18% Step 1)", "396 ($7.58 CPL)", "576 ($5.21 CPL)", "576 ($5.21 CPL)"],
+            ["Completed Orders (Step 2 Close)", "63.4 (16% close)", "92.2 (16% close)", "115.2 (20% close)"],
+            ["Effective CPA (vs. $57 Break-Even)", "$47.35 CPA", "$32.55 CPA", "$26.04 CPA"],
+            ["Gross Revenue & ROAS", "$5,386 (1.80x)", "$7,834 (2.61x)", "$9,792 (3.26x)"],
+            ["Net Campaign Profit (After COGS & Ads)", "$612.00", "$2,253.00", "$3,566.00"]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "How to Model a Single-Step Store Conversion Rate",
+          "text": "If your analytics dashboard reports a single overall Click-to-Purchase Conversion Rate (for example, 2.88% on Shopify), simply enter 100% in Step 1 (Click -> Lead/Cart) and 2.88% in Step 2 (Close Rate). Notice that 18% Add-to-Cart × 16% Cart-to-Purchase equals an exact 2.88% overall store conversion rate."
+        }
+      ]
+    },
+    {
+      "id": "maximize-funnel",
+      "heading": "Actionable Tips to Fix Bottlenecks Across Your Ad Funnel",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "1. Diagnose High CPC by Testing First-3-Second Creative Hooks"
+        },
+        {
+          "type": "paragraph",
+          "text": "If your US Meta or TikTok CPC climbs above $1.50–$2.50 on consumer goods, do not immediately blame audience targeting. Check your CPM and CTR separately: if CPM is normal ($12–$18) but CTR is below 1.0%, your creative hook isn't stopping the scroll. Test 3 to 5 distinct visual openings on the same body script to lift CTR above 1.5%."
+        },
+        {
+          "type": "subheading",
+          "text": "2. Diagnose Low Step-1 Rates by Matching Landing Page Headline to the Ad"
+        },
+        {
+          "type": "paragraph",
+          "text": "When CTR is strong (1.8%+) but visitors bounce without adding to cart or opting in (Step 1 below 10%), you have a message-match or page-speed drop-off. Ensure the headline and hero image above the fold mirror the exact promise of the ad they just clicked, and keep mobile load time under 1.5 seconds."
+        },
+        {
+          "type": "subheading",
+          "text": "3. Compare Effective CPA Directly Against Break-Even CPA"
+        },
+        {
+          "type": "paragraph",
+          "text": "Your Break-Even CPA equals your pre-ad gross profit per order (AOV minus COGS, shipping, and processing fees). As long as your funnel's Effective CPA stays at least 25%–35% below Break-Even CPA, every new customer adds immediate net profit to your bank account."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How do you calculate CPC from CPM and CTR?",
+      "answer": "Divide your CPM by (10 × CTR percentage). For example, if your CPM is $16.00 and your CTR is 1.6%, multiply 10 × 1.6 = 16, then divide $16.00 ÷ 16 to get an exact $1.00 Cost Per Click (CPC)."
+    },
+    {
+      "question": "What is a normal CPM and CTR for US Facebook/Instagram and TikTok ads?",
+      "answer": "In the US market, typical e-commerce and lead-generation CPMs range from $10 to $25 on Meta (rising higher during Q4 Black Friday) and $5 to $14 on TikTok. A healthy outbound CTR for direct-response ads generally sits between 1.2% and 2.5%."
+    },
+    {
+      "question": "What is the difference between CPL and CPA?",
+      "answer": "CPL (Cost Per Lead) is the ad spend required to generate one top-of-funnel prospect (such as an email opt-in, booked call, or add-to-cart). CPA (Cost Per Acquisition) is the ad spend required to generate one completed paying purchase."
+    },
+    {
+      "question": "What does Break-Even CPA mean?",
+      "answer": "Break-Even CPA is the maximum dollar amount you can pay to acquire one order before losing money on that transaction. It equals your Average Order Value minus per-order COGS, fulfillment, and merchant fees."
+    },
+    {
+      "question": "Which funnel lever has the biggest impact on net profit?",
+      "answer": "Because funnel steps multiply together (Clicks × Step 1 % × Step 2 % × AOV), small 15%–20% improvements across three stages—such as lifting CTR from 1.3% to 1.6%, lifting checkout close rate from 15% to 18%, and adding a $10 order bump to AOV—can double or triple net campaign profit without increasing ad budget."
+    }
+  ],
+  "relatedSlugs": [
+    "roas-break-even-calculator",
+    "ltv-cac-ratio-calculator",
+    "tiktok-shop-profit-calculator",
+    "shopify-fee-calculator"
+  ]
+}

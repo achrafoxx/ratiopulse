@@ -1,0 +1,149 @@
+{
+  "slug": "robots-txt-generator",
+  "name": "Robots.txt & Meta Robots Tag Generator",
+  "shortName": "Robots.txt Generator",
+  "icon": "robots",
+  "primaryCategory": "seo-tools",
+  "categories": ["seo-tools"],
+  "seoTitle": "Robots.txt & Meta Robots Tag Generator | {{brandName}}",
+  "metaDescription": "Generate clean robots.txt files and HTML meta robots tags with presets for Next.js, WordPress, Shopify, and AI crawlers (GPTBot, ClaudeBot, CCBot).",
+  "h1": "Robots.txt & Meta Robots Tag Generator",
+  "intro": "Build a clean, syntax-verified robots.txt file and matching HTML meta robots / X-Robots-Tag directives in seconds—with one-click presets for Next.js, WordPress, and Shopify, plus optional AI training bot blocking (GPTBot, ClaudeBot, Google-Extended).",
+  "cardSummary": "Generate custom robots.txt files and meta robots tags with Next.js/WordPress/Shopify presets and AI bot blocking.",
+  "highlights": ["CMS & AI Bot Presets", "Copy or Download .txt"],
+  "keywords": [
+    "robots txt generator",
+    "meta robots tag generator",
+    "block gptbot robots txt",
+    "nextjs robots txt generator",
+    "wordpress robots txt generator"
+  ],
+  "updatedLabel": "Includes 2026 AI Crawler & Googlebot Directives",
+  "presets": {},
+  "defaults": {
+    "presetId": "nextjs",
+    "sitemapUrl": "{{url}}/sitemap.xml",
+    "crawlDelay": "",
+    "disallowPathsText": "/api/\n/admin/\n/private/",
+    "allowPathsText": "/",
+    "blockAiBots": false,
+    "metaIndex": "index",
+    "metaFollow": "follow",
+    "metaNoArchive": false,
+    "metaNoSnippet": false,
+    "maxImagePreview": "large"
+  },
+  "guide": [
+    {
+      "id": "how-to-use",
+      "heading": "How to Use This Robots.txt & Meta Robots Tag Generator",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Every search engine crawl of your website starts at `https://yourdomain.com/robots.txt`. A well-crafted `robots.txt` file keeps Googlebot and Bingbot focused on your high-value revenue and content pages instead of wasting crawl budget on internal `/api/` routes, `/cart` URLs, or staging folders. At the same time, knowing when to use `robots.txt` (crawl control) versus an HTML `<meta name=\"robots\" content=\"noindex\" />` tag (index removal) prevents costly technical SEO accidents."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Pick a Platform Preset (Next.js / React Web App, WordPress & WooCommerce, Shopify Store, Standard Allow All, or Block Staging) to load standard production Allow and Disallow paths.",
+            "Customize your Disallow Paths and Allow Paths (one URL prefix per line, always starting with a forward slash like `/admin/`), and enter your full XML Sitemap URL.",
+            "Toggle 'Block AI Training & Scraper Bots' ON if you want to append explicit `Disallow: /` rules for `GPTBot`, `ChatGPT-User`, `Google-Extended`, `ClaudeBot`, `CCBot`, and `PerplexityBot`.",
+            "Configure your page-level Meta Robots directives (`index` vs. `noindex`, `follow` vs. `nofollow`, and `max-image-preview:large` for Google Discover eligibility).",
+            "Copy the generated output or click Download robots.txt to place the file directly in your site's root `/public` directory."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technical-breakdown",
+      "heading": "Robots.txt vs. Meta Robots Tag: Core Technical SEO Rules",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The most common technical SEO mistake developers make is blocking a URL in `robots.txt` AND putting a `noindex` meta tag on that same page, expecting Google to drop it from search results. If a URL is disallowed in `robots.txt`, Googlebot is forbidden from fetching the page HTML—which means it can never see your `noindex` meta tag, and the blocked URL can still appear in Google search results as a bare link if other pages link to it."
+        },
+        {
+          "type": "formula",
+          "label": "Core Rule of Crawl vs. Index Control",
+          "expression": "Use robots.txt Disallow -> To stop bots from wasting crawl requests on private/utility routes | Use <meta name=\"robots\" content=\"noindex\"> -> To guarantee a page is excluded from Google Search results (and DO NOT block that URL in robots.txt)"
+        },
+        {
+          "type": "table",
+          "caption": "2026 Quick Reference: Common Robots.txt & Meta Directives Explained",
+          "headers": ["Directive / Bot", "Where It Lives", "What It Instructs Search Engines to Do"],
+          "rows": [
+            ["User-agent: * / Disallow: /api/", "/robots.txt", "Tells all compliant crawlers not to fetch URLs starting with /api/"],
+            ["Sitemap: https://.../sitemap.xml", "/robots.txt", "Points Googlebot & Bingbot directly to your canonical XML sitemap"],
+            ["User-agent: GPTBot / Disallow: /", "/robots.txt", "Opts your content out of OpenAI's GPT training crawler"],
+            ["content=\"index, follow, max-image-preview:large\"", "HTML <head>", "Allows indexing, link equity flow, and large Google Discover image cards"],
+            ["content=\"noindex, follow\"", "HTML <head>", "Keeps the page out of search results while still following internal links"]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Never Block /_next/static/ or CSS/JS Asset Folders",
+          "text": "Googlebot renders modern websites using a headless Chromium browser. If you disallow `/_next/static/`, `/wp-content/themes/`, or your CSS/JS bundle directories in `robots.txt`, Google sees a broken unstyled page, which can severely hurt mobile-friendliness and rankings."
+        }
+      ]
+    },
+    {
+      "id": "best-practices",
+      "heading": "Actionable Tips for Optimizing Crawl Budget & AI Bot Access",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "1. Always Enable max-image-preview:large on Content & Product Pages"
+        },
+        {
+          "type": "paragraph",
+          "text": "Without `max-image-preview:large` in your meta robots tag, Google often defaults to tiny thumbnail previews in mobile search and excludes your articles from full-width Google Discover cards. Including `max-image-preview:large` is one of the simplest zero-cost CTR upgrades for US publishers and e-commerce blogs."
+        },
+        {
+          "type": "subheading",
+          "text": "2. Block Internal Site Search Results (/?s= or /search) in Robots.txt"
+        },
+        {
+          "type": "paragraph",
+          "text": "Automated spam bots frequently hit WordPress and e-commerce search bars with thousands of junk queries, generating infinite thin URLs like `/search?q=...`. For a 5,000-SKU US Shopify or WooCommerce catalog doing $80,000/month in organic sales, disallowing `/search` and `/?s=` in `robots.txt` keeps Googlebot focused on revenue-producing category and product pages instead of parameter noise."
+        },
+        {
+          "type": "subheading",
+          "text": "3. Decide Strategically Between AI Training Bots and AI Search Citation Bots"
+        },
+        {
+          "type": "paragraph",
+          "text": "Many US brands block pure dataset scrapers like `CCBot` (Common Crawl) or `Google-Extended` (Gemini training opt-out, which does not affect Google Search rankings), while intentionally allowing search-citation agents when they want their products and tools cited with live links inside AI search answers. You can edit the generated `robots.txt` text box directly after toggling AI bots ON to tailor which specific user-agents you disallow."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Where do I upload or place my robots.txt file?",
+      "answer": "Your robots.txt file must live at the top-level root of your domain (for example, {{url}}/robots.txt). In Next.js, place it inside the /public/robots.txt folder; in WordPress or standard hosting, upload it to the root public_html directory."
+    },
+    {
+      "question": "Does blocking Google-Extended in robots.txt hurt my Google Search rankings?",
+      "answer": "No. Google created the Google-Extended user-agent specifically so web publishers can opt out of having their pages used to train Gemini generative AI models without affecting how Googlebot crawls or ranks the site in standard Google Search."
+    },
+    {
+      "question": "How do I remove an already-indexed page from Google Search?",
+      "answer": "Do NOT block it in robots.txt first. Instead, add <meta name=\"robots\" content=\"noindex, follow\" /> to the page's <head> (or return an X-Robots-Tag: noindex HTTP header) and allow Googlebot to recrawl the URL so it sees the noindex directive and drops it from the index."
+    },
+    {
+      "question": "Does Googlebot obey the Crawl-delay directive in robots.txt?",
+      "answer": "Googlebot ignores the non-standard Crawl-delay line in robots.txt (it adjusts crawl rate automatically based on your server response speed). However, Bingbot, Yandex, and several third-party SEO crawlers do respect Crawl-delay."
+    },
+    {
+      "question": "Should robots.txt guard sensitive private data or admin passwords?",
+      "answer": "Never rely on robots.txt for security. Because robots.txt is a public text file anyone can read, listing secret URLs inside it actually reveals their location. Always protect admin dashboards and private routes with real authentication."
+    }
+  ],
+  "relatedSlugs": [
+    "google-serp-preview-tool",
+    "meta-tag-og-generator",
+    "schema-markup-generator",
+    "utm-builder-generator"
+  ]
+}

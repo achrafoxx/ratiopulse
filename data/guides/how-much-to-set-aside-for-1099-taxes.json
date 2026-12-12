@@ -1,0 +1,207 @@
+{
+  "slug": "how-much-to-set-aside-for-1099-taxes",
+  "title": "How Much to Set Aside for 1099 Self-Employment Taxes in 2026 (US Guide)",
+  "shortTitle": "2026 US 1099 Tax Set-Aside Guide",
+  "seoTitle": "How Much to Set Aside for 1099 Taxes in 2026 (US) | {{brandName}}",
+  "metaDescription": "Learn what percentage of 1099 freelance income to save for 2026 IRS self-employment taxes, federal brackets, state taxes, and Form 1040-ES deadlines.",
+  "h1": "How Much to Set Aside for 1099 Self-Employment Taxes in 2026 (US Guide)",
+  "excerpt": "Stop guessing with a flat 30% rule. See exact 2026 US tax set-aside percentages across $45k to $220k net Schedule C profit, including the 92.35% SE tax adjustment, 50% SE deduction, Social Security wage cap, and Safe Harbor quarterly payments.",
+  "category": "freelance-tax",
+  "categoryLabel": "Freelance & US Tax",
+  "readingTimeMinutes": 8,
+  "publishedDate": "2026-12-09",
+  "updatedDate": "2026-12-10",
+  "lastVerified": "December 2026",
+  "author": "Achraf Fedjikh",
+  "officialSources": [
+    {
+      "label": "IRS Self-Employment Tax (Schedule SE)",
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes"
+    },
+    {
+      "label": "SSA Contribution & Benefit Base",
+      "url": "https://www.ssa.gov/oact/cola/cbb.html"
+    },
+    {
+      "label": "IRS Estimated Taxes (Form 1040-ES)",
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes"
+    }
+  ],
+  "keyTakeaways": [
+    "Self-employment tax is 15.3% on 92.35% of net Schedule C profit (an effective 14.13% FICA rate below the $184,500 Social Security cap in 2026).",
+    "Most full-time US 1099 freelancers should transfer 22% to 28% of net profit in no-income-tax states (such as Texas or Florida), or 27% to 34% in states with a 5%–9% state income tax.",
+    "Always apply your savings percentage to net business profit (gross 1099 receipts minus deductible Schedule C expenses), not gross client invoices.",
+    "If you also earn a W-2 salary, your employer's paycheck withholding uses up the $184,500 Social Security cap first and offsets your Form 1040-ES quarterly Safe Harbor floor."
+  ],
+  "featuredCalculators": [
+    {
+      "slug": "1099-self-employment-tax-calculator",
+      "label": "1099 Self-Employment Tax Estimator",
+      "reason": "Compute your exact 92.35% Schedule SE tax, 50% deduction, and quarterly payment."
+    },
+    {
+      "slug": "quarterly-estimated-tax-calculator",
+      "label": "Quarterly Tax & Safe Harbor Calculator",
+      "reason": "Compare 90% current-year vs. 100%/110% prior-year IRS Safe Harbor floors."
+    },
+    {
+      "slug": "freelance-hourly-rate-calculator",
+      "label": "Freelance Hourly & Project Rate Calculator",
+      "reason": "Reverse-engineer your billing rate so after-tax cash hits your annual income goal."
+    }
+  ],
+  "sections": [
+    {
+      "id": "why-flat-30-percent-misleads",
+      "heading": "Why the Generic 'Save 30%' Rule Over- or Under-Shoots Real US Taxes",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ask almost any online forum how much to save from a 1099-NEC or 1099-K check, and you will hear the blanket advice to set aside 30% of every payment. While 30% works reasonably well for a single consultant netting $95,000 in a mid-tax state, it can be off by $6,000 to $14,000 at other income levels."
+        },
+        {
+          "type": "paragraph",
+          "text": "A part-time graphic designer netting $42,000 in Texas or Florida owes zero state income tax, claims the federal standard deduction plus the 50% self-employment tax deduction and potential 20% Qualified Business Income (Section 199A) deduction, and ends up paying closer to 19%–21% combined federal tax—leaving thousands unnecessarily locked away at 30%. Conversely, a single software contractor netting $185,000 in California or New York faces 14.13% effective SE tax, a 24%–32% marginal federal bracket, and 6%–9.3% state income tax, where 30% falls dangerously short on April 15."
+        },
+        {
+          "type": "paragraph",
+          "text": "Getting an accurate set-aside percentage takes less than five minutes once you separate your 1099 tax bill into its three distinct buckets: federal Self-Employment (Schedule SE) tax, federal progressive income tax, and state/local income tax."
+        }
+      ]
+    },
+    {
+      "id": "two-federal-tax-layers",
+      "heading": "The Two Federal Tax Layers on Every 1099 Dollar",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "Layer 1: IRS Schedule SE Self-Employment Tax (15.3% Nominal / 14.13% Effective)"
+        },
+        {
+          "type": "paragraph",
+          "text": "In a traditional W-2 job, you pay 7.65% of your paycheck toward Social Security (6.2%) and Medicare (1.45%), and your employer directly matches the other 7.65% out of corporate funds. When you operate as a sole proprietor, independent contractor, or single-member LLC, the IRS treats you as both employer and employee—combining both halves into a 15.3% rate."
+        },
+        {
+          "type": "formula",
+          "label": "2026 IRS Schedule SE Formula",
+          "expression": "Net Profit = Gross 1099 Receipts - Schedule C Expenses | Taxable SE Base = Net Profit × 0.9235 | Social Security = 12.4% × min(Taxable SE Base, $184,500 - W-2 Wages) | Medicare = 2.9% × Taxable SE Base (+ 0.9% over $200k Single / $250k MFJ)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Notice two built-in breaks inside Schedule SE that lower your true cost. First, multiplying net profit by 92.35% removes the 7.65% 'employer equivalent' before applying 15.3%, bringing your effective SE tax rate down to 14.13% on net profit up to the Social Security wage base ($184,500 for tax year 2026). Second, once your 92.35% taxable base (or combined W-2 + SE base) crosses $184,500, the 12.4% Social Security portion stops completely—leaving only the 2.9% Medicare tax plus the 0.9% Additional Medicare surtax above $200,000 Single ($250,000 Married Filing Jointly)."
+        },
+        {
+          "type": "subheading",
+          "text": "Layer 2: Federal & State Income Tax (After Built-In 1099 Deductions)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Unlike Self-Employment tax—which starts as soon as your net self-employment earnings reach $400 for the year—federal income tax only applies after subtracting three major deductions from your net Schedule C profit:"
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "50% of Base Self-Employment Tax (Schedule 1 Deduction): You deduct half of your Social Security and base Medicare SE tax directly from gross income to lower your Adjusted Gross Income (AGI), even if you do not itemize.",
+            "Federal Standard Deduction (or Itemized Deductions): Shelter the first slice of your AGI at 0% federal income tax before the 10%, 12%, 22%, and 24% progressive brackets begin.",
+            "Qualified Business Income (QBI / Section 199A) & Retirement Deductions: Eligible US pass-through sole proprietors and LLCs may qualify for up to a 20% QBI deduction on net qualified business income, alongside deductible Solo 401(k), SEP-IRA, and self-employed health insurance premiums."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "set-aside-table-2026",
+      "heading": "2026 US 1099 Tax Set-Aside Benchmarks by Net Profit Tier",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Use the benchmark table below to pick a realistic transfer percentage for every net dollar your business earns after operating expenses. Always run your exact numbers in our 1099 Self-Employment Tax Estimator to account for your filing status and W-2 income."
+        },
+        {
+          "type": "table",
+          "caption": "Recommended Percentage of Net Schedule C Profit to Set Aside in 2026 (Single Filer, No W-2 Income)",
+          "headers": ["Annual Net 1099 Profit", "Est. Federal SE Tax", "No-Income-Tax State Set-Aside (TX, FL, WA, NV, TN)", "Moderate/High-Tax State Set-Aside (CA, NY, IL, MA, NC)"],
+          "rows": [
+            ["$45,000 Net Profit", "$6,358 (14.13%)", "20% – 22% ($9,000 – $9,900/yr)", "24% – 27% ($10,800 – $12,150/yr)"],
+            ["$85,000 Net Profit", "$12,010 (14.13%)", "24% – 26% ($20,400 – $22,100/yr)", "29% – 33% ($24,650 – $28,050/yr)"],
+            ["$140,000 Net Profit", "$19,781 (14.13%)", "26% – 29% ($36,400 – $40,600/yr)", "32% – 37% ($44,800 – $51,800/yr)"],
+            ["$220,000 Net Profit", "~$28,798 (SS Cap Hit)", "28% – 31% ($61,600 – $68,200/yr)", "35% – 41% ($77,000 – $90,200/yr)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Calculate Your Percentage on Net Profit—Not Gross Invoices",
+          "text": "If an e-commerce store or agency collects $160,000 in gross Stripe payouts but spends $75,000 on COGS, ad spend, software, and subcontractors, its taxable Schedule C net profit is $85,000—not $160,000. Setting aside 28% of $160,000 ($44,800) would starve working capital unnecessarily; apply your 25%–32% tax transfer strictly to net profit after expenses."
+        }
+      ]
+    },
+    {
+      "id": "w2-plus-1099-side-income",
+      "heading": "Special Case: How Much to Save From a 1099 Side Hustle When You Have a W-2 Job",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Freelancing on nights and weekends while holding a full-time W-2 job changes your tax math in two opposite directions at the exact same time:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "Your Marginal Income Tax Bracket Starts Higher: Because your W-2 salary already used up your standard deduction and your 10% and 12% federal brackets, your very first dollar of net 1099 profit is taxed at your top marginal income rate (commonly 22%, 24%, or 32%).",
+            "Your Social Security Cap May Already Be Maxed Out: If your W-2 salary is $190,000 in 2026, your employer already withheld the maximum 6.2% Social Security tax up to $184,500. That means your 1099 side profit owes 0% Social Security tax—only the 2.9% Medicare tax (plus 0.9% Additional Medicare above $200k/$250k)."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Worked Comparison: Suppose a W-2 engineer earns $130,000 at their day job (putting them squarely in the 24% federal bracket after the standard deduction) and nets $30,000 from weekend 1099 consulting in a 5% flat-tax state. Their $30,000 net 1099 profit owes $4,239 in SE tax (14.13%), roughly $5,400–$6,600 in federal income tax (after the 50% SE deduction and any QBI deduction), and ~$1,400 in state tax—totaling roughly 37%–40% of that $30,000 side profit. Entering your exact W-2 salary inside our 1099 Self-Employment Tax Estimator models that Social Security cap interaction automatically."
+        }
+      ]
+    },
+    {
+      "id": "quarterly-workflow",
+      "heading": "A Practical Weekly & Quarterly Tax System for US Freelancers",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "1. Automate a Separate High-Yield Tax Vault"
+        },
+        {
+          "type": "paragraph",
+          "text": "Open a dedicated, fee-free business savings sub-account labeled 'IRS & State Tax Reserve'. Every Friday (or whenever a Stripe/ACH payout settles), subtract that week's direct vendor expenses and move your target percentage (for example, 28%) into the tax vault. Keeping those funds in a 4.0%–4.5% APY treasury or high-yield savings account earns hundreds of dollars in interest while waiting for quarterly due dates."
+        },
+        {
+          "type": "subheading",
+          "text": "2. Hit IRS Safe Harbor on the Four Form 1040-ES Deadlines"
+        },
+        {
+          "type": "paragraph",
+          "text": "The IRS divides the calendar year into four uneven payment periods: Q1 (Jan 1–Mar 31, due April 15), Q2 (Apr 1–May 31, due June 15), Q3 (Jun 1–Aug 31, due September 15), and Q4 (Sep 1–Dec 31, due January 15 of the following year). To avoid federal Form 2210 underpayment penalties when your business is growing, you only need to remit 100% of last year's Form 1040 Line 24 Total Tax (or 110% if last year's AGI exceeded $150,000) across four equal quarterly installments via IRS Direct Pay—then hold any extra current-year tax inside your savings vault until April 15."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I owe 1099 self-employment tax if I make under $600 from a client?",
+      "answer": "Yes. Even if a client does not send you a Form 1099-NEC because they paid you under the reporting threshold, all business income must be reported on Schedule C. Once your combined net self-employment earnings from all clients reach $400 or more for the year, you must file Schedule SE."
+    },
+    {
+      "question": "Does forming a single-member LLC lower my 15.3% self-employment tax?",
+      "answer": "No. By default, the IRS treats a single-member LLC as a 'disregarded entity' taxed identically to a sole proprietorship on Schedule C and Schedule SE. Self-employment tax rules only change if the LLC files Form 2553 to be taxed as an S-Corporation and runs formal W-2 payroll."
+    },
+    {
+      "question": "Should I pay quarterly taxes based on last year's income or this year's income?",
+      "answer": "If your income rose sharply this year, paying 100% (or 110% if prior AGI exceeded $150,000) of last year's Form 1040 Line 24 total tax is usually the lowest penalty-free Safe Harbor floor—just keep the extra cash reserved for April 15. If your income dropped this year, paying 90% of your lower projected current-year tax prevents overpaying."
+    },
+    {
+      "question": "Are Stripe, PayPal, and home-office expenses deducted before calculating the 15.3% SE tax?",
+      "answer": "Yes. Payment processing fees, business software, professional equipment, business mileage, and the simplified ($5/sq ft up to 300 sq ft) or actual-expense home office deduction reduce your Schedule C net profit—which lowers both your 15.3% SE tax and your income tax."
+    }
+  ],
+  "relatedToolSlugs": [
+    "1099-self-employment-tax-calculator",
+    "quarterly-estimated-tax-calculator",
+    "freelance-hourly-rate-calculator",
+    "stripe-paypal-fee-calculator"
+  ]
+}

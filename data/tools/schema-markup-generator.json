@@ -1,0 +1,146 @@
+{
+  "slug": "schema-markup-generator",
+  "name": "JSON-LD Schema Markup Generator (SEO Structured Data)",
+  "shortName": "JSON-LD Schema Generator",
+  "icon": "schema",
+  "primaryCategory": "seo-tools",
+  "categories": ["seo-tools"],
+  "seoTitle": "JSON-LD Schema Markup Generator | {{brandName}}",
+  "metaDescription": "Generate valid, Google-ready JSON-LD structured data for FAQPage, Product, Article, and LocalBusiness pages. Instant validation and one-click copy.",
+  "h1": "JSON-LD Schema Markup Generator",
+  "intro": "Build clean, Google-compliant JSON-LD structured data for FAQPage, Product, Article, and LocalBusiness pages in seconds—with live required-field validation and one-click copy ready for your HTML head.",
+  "cardSummary": "Generate valid FAQPage, Product, Article, and US LocalBusiness JSON-LD structured data with instant validation and copy.",
+  "highlights": ["4 Schema.org Types", "Live Validation & Copy"],
+  "keywords": [
+    "json-ld schema generator",
+    "schema markup generator",
+    "faqpage schema generator",
+    "product schema json ld",
+    "localbusiness schema generator"
+  ],
+  "updatedLabel": "Compliant with Google Search Central Specs",
+  "presets": {},
+  "defaults": {
+    "type": "FAQPage"
+  },
+  "guide": [
+    {
+      "id": "how-to-use",
+      "heading": "How to Use This JSON-LD Schema Markup Generator",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Structured data gives Google, Bing, and AI answer engines explicit machine-readable facts about your web page—turning plain blue links into rich product listings with prices, local business profiles, article attributions, and verified FAQ entities. While hand-coding JSON-LD is prone to missing commas, broken quotes, or omitted required properties, this generator builds syntactically valid JSON-LD automatically as you type."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Select the Schema Type tab that matches your page's primary purpose: FAQPage, Product, Article, or LocalBusiness.",
+            "Fill in the required fields marked for Google Rich Results (for example, Product Name, USD Price, and Availability for e-commerce SKUs, or US Street Address, City, and State for LocalBusiness).",
+            "Watch the real-time Validation Status pill above the code box—any missing required properties or recommended warnings appear immediately before you deploy.",
+            "Toggle 'Wrap in <script> tag' ON if you are pasting directly into an HTML <head>, WordPress header plugin, or Shopify theme.liquid file, or leave it OFF to copy raw JSON for Next.js or GTM.",
+            "Click Copy JSON-LD and test the deployed URL with Google's Rich Results Test or Schema.org Validator."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schema-breakdown",
+      "heading": "JSON-LD Schema Types & Google Rich Result Requirements",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Google strongly recommends JSON-LD (JavaScript Object Notation for Linked Data) over older Microdata or RDFa formats because JSON-LD sits cleanly inside a single script tag without tangling up your visual HTML markup. Each schema type carries specific required and recommended properties."
+        },
+        {
+          "type": "formula",
+          "label": "Standard HTML Head Embedding Pattern",
+          "expression": "<script type=\"application/ld+json\">{ \"@context\": \"https://schema.org\", \"@type\": \"...\" }</script>"
+        },
+        {
+          "type": "table",
+          "caption": "Quick Reference: Choosing the Right Schema.org Type for US Websites",
+          "headers": ["Schema Type", "Best Used On", "Key Required Properties", "Primary SEO Benefit"],
+          "rows": [
+            ["FAQPage", "Help centers, SaaS & calculator guides", "mainEntity[].name + acceptedAnswer.text", "Explicit Q&A entity mapping for search & AI snippets"],
+            ["Product", "Shopify, WooCommerce & DTC product pages", "name + offers.price + priceCurrency + availability", "Price, InStock status & star ratings in Google SERPs"],
+            ["Article", "Blog posts, news & editorial guides", "headline + author.name + datePublished", "Author authority, publish dates & Top Stories eligibility"],
+            ["LocalBusiness", "US service businesses, clinics & retail stores", "name + PostalAddress (street, city, state, country)", "Consistent NAP signals for Google Business & Maps"]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Critical Rule: Only Mark Up Content Visible on the Page",
+          "text": "Google's structured data spam policies strictly prohibit marking up hidden FAQs, fake 5-star review counts, or prices that do not match what a human visitor sees on the page. Always keep your JSON-LD values synchronized with your visible page content."
+        }
+      ]
+    },
+    {
+      "id": "maximize-seo",
+      "heading": "Actionable Tips for Implementing Schema Markup Cleanly",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "1. Always Include Currency and Availability on US Product Pages"
+        },
+        {
+          "type": "paragraph",
+          "text": "Many Shopify themes output incomplete Product JSON-LD missing `priceCurrency: \"USD\"` or `availability: \"https://schema.org/InStock\"`. Including the full Offer block—such as a $34.99 USD price, SKU, and InStock status—gives Google Shopping and organic Merchant listings the structured fields required to display live price badges and stock status right under your blue link."
+        },
+        {
+          "type": "subheading",
+          "text": "2. Pair Specific LocalBusiness Subtypes with Accurate US Addresses"
+        },
+        {
+          "type": "paragraph",
+          "text": "While generic `LocalBusiness` works for any brick-and-mortar or service-area company, using a more specific Schema.org subtype—such as `Dentist`, `AutoRepair`, `LegalService`, or `Store`—gives search engines sharper category context. Make sure your business name, street address, and phone number (NAP) match your Google Business Profile character for character."
+        },
+        {
+          "type": "subheading",
+          "text": "3. Place JSON-LD in the Document <head> and Avoid Duplicate Conflicting Blocks"
+        },
+        {
+          "type": "paragraph",
+          "text": "Although Google can parse JSON-LD placed in the body, placing it inside `<head>` ensures immediate discovery during the initial HTML pass. Before pasting new schema into WordPress or Shopify, inspect your page source to make sure an SEO plugin isn't already outputting a conflicting `Product` or `Article` block."
+        },
+        {
+          "type": "subheading",
+          "text": "4. Keep Article Author Entities and Modification Dates Current"
+        },
+        {
+          "type": "paragraph",
+          "text": "For US editorial guides, SaaS blogs, and financial resources, E-E-A-T signals matter more than ever. Always specify a real named `Person` or `Organization` inside the `author` property rather than leaving generic 'Admin' labels, and update `dateModified` only when you make meaningful factual or pricing updates to the article. Pairing clean `Article` markup with accurate `datePublished` and `dateModified` ISO timestamps helps search engines trust the freshness of your content."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Where should I paste generated JSON-LD schema on my website?",
+      "answer": "Paste the <script type=\"application/ld+json\"> block inside the <head> section of the specific page it describes (or at the bottom of <body> if your CMS restricts head edits). Never paste page-specific Product or FAQ schema sitewide across unrelated URLs."
+    },
+    {
+      "question": "Is JSON-LD better than Microdata for Google SEO?",
+      "answer": "Yes. Google explicitly recommends JSON-LD because it is easier to maintain, less fragile when your HTML layout changes, and cleanly separates structured metadata from visual CSS classes."
+    },
+    {
+      "question": "Can I use multiple JSON-LD schema types on the same page?",
+      "answer": "Yes. For example, an e-commerce product page can safely include a Product schema block, a BreadcrumbList block, and an FAQPage block for product-specific questions—just keep each block accurate to the visible content."
+    },
+    {
+      "question": "Does FAQPage schema still help SEO after Google deprecated FAQ rich results?",
+      "answer": "Google retired visual FAQ rich result dropdowns across all search results in May 2026, so FAQPage markup no longer triggers expandable snippets in Google SERPs. Clean FAQPage JSON-LD remains useful for mapping explicit question-and-answer entities for search crawlers and AI-powered answer engines."
+    },
+    {
+      "question": "How do I validate my JSON-LD after adding it to my site?",
+      "answer": "First confirm our generator shows a green 'Valid JSON-LD' status with zero errors. After publishing, run your live URL through Google's Rich Results Test and the Schema Markup Validator to verify there are no duplicate plugin conflicts."
+    }
+  ],
+  "relatedSlugs": [
+    "google-serp-preview-tool",
+    "meta-tag-og-generator",
+    "robots-txt-generator",
+    "utm-builder-generator"
+  ]
+}

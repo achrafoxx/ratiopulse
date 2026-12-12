@@ -1,0 +1,230 @@
+{
+  "slug": "amazon-fba-profit-calculator",
+  "name": "Amazon FBA & FBM Profit Calculator (US)",
+  "shortName": "Amazon FBA & FBM",
+  "icon": "amazon",
+  "primaryCategory": "ecommerce",
+  "categories": ["ecommerce", "marketing-ads"],
+  "seoTitle": "Amazon FBA & FBM Profit Calculator (US) | {{brandName}}",
+  "metaDescription": "Calculate US Amazon referral fees ($0.30 min), FBA fulfillment and storage fees, FBM shipping, COGS, net margin, ROI, and Break-Even ACOS in real time.",
+  "h1": "Amazon FBA & FBM Profit Calculator (US)",
+  "intro": "Compare Amazon FBA vs. Merchant Fulfilled (FBM) unit economics in seconds. Calculate US Amazon category referral fees, FBA fulfillment and monthly storage fees, COGS, net profit margin, ROI, and Break-Even ACOS.",
+  "cardSummary": "Model Amazon FBA vs. FBM profitability with US category referral fees, size-tier pick/pack rates, storage, and Break-Even ACOS.",
+  "highlights": ["FBA vs. FBM Toggle", "Break-Even ACOS %"],
+  "keywords": [
+    "amazon fba profit calculator",
+    "amazon fba fee calculator us",
+    "amazon fbm calculator",
+    "amazon break even acos calculator",
+    "amazon referral fee calculator"
+  ],
+  "updatedLabel": "Updated for 2026 US Amazon Referral & FBA Schedules",
+  "presets": {
+    "referralCategories": [
+      {
+        "id": "standard-15",
+        "label": "Most Categories: Home, Kitchen, Toys, Beauty >$10 (15%)",
+        "ratePercent": 15,
+        "note": "Standard 15% US Amazon referral fee ($0.30 minimum per item)."
+      },
+      {
+        "id": "apparel-17",
+        "label": "Clothing & Accessories >$20 (17%)",
+        "ratePercent": 17,
+        "note": "US Apparel items priced over $20 (items $15–$20 are 10%; under $15 are 5%)."
+      },
+      {
+        "id": "electronics-8",
+        "label": "Consumer Electronics & Cameras (8%)",
+        "ratePercent": 8,
+        "note": "Lower 8% referral rate for qualifying US consumer electronics."
+      },
+      {
+        "id": "accessories-15",
+        "label": "Electronics Accessories (15% up to $100)",
+        "ratePercent": 15,
+        "note": "15% on the portion up to $100 (8% on portion over $100)."
+      },
+      {
+        "id": "beauty-low-8",
+        "label": "Beauty, Health & Grocery <=$10 (8%)",
+        "ratePercent": 8,
+        "note": "Reduced 8% referral rate for low-ticket beauty/personal care <= $10."
+      },
+      {
+        "id": "custom",
+        "label": "Custom Referral Percentage",
+        "ratePercent": 15,
+        "note": "Enter any specific category rate from Seller Central."
+      }
+    ],
+    "fbaTiers": [
+      {
+        "id": "small-std",
+        "label": "Small Standard (<= 16 oz) — ~$3.22",
+        "ratePercent": 0,
+        "fixedFee": 3.22,
+        "note": "Typical US non-apparel small standard FBA fulfillment fee."
+      },
+      {
+        "id": "large-std-1lb",
+        "label": "Large Standard (12–16 oz) — ~$4.15",
+        "ratePercent": 0,
+        "fixedFee": 4.15,
+        "note": "Common 1 lb packaged SKU in US non-apparel."
+      },
+      {
+        "id": "large-std-2lb",
+        "label": "Large Standard (1.5–2 lb) — ~$5.25",
+        "ratePercent": 0,
+        "fixedFee": 5.25,
+        "note": "Mid-weight large standard box or polybag."
+      },
+      {
+        "id": "large-bulky",
+        "label": "Large Bulky (up to 5 lb) — ~$10.65",
+        "ratePercent": 0,
+        "fixedFee": 10.65,
+        "note": "Oversize / large bulky tier; check exact dimensional weight."
+      },
+      {
+        "id": "custom-fba",
+        "label": "Custom FBA Fee",
+        "ratePercent": 0,
+        "fixedFee": 4.15,
+        "note": "Enter exact Seller Central FBA fee (or low-price FBA discount)."
+      }
+    ]
+  },
+  "defaults": {
+    "fulfillmentMode": "fba",
+    "referralCategoryId": "standard-15",
+    "fbaTierId": "large-std-1lb",
+    "sellingPrice": 29.99,
+    "buyerShippingCharged": 0,
+    "referralFeePercent": 15,
+    "fbaFulfillmentFee": 4.15,
+    "monthlyStorageFee": 0.22,
+    "inboundPrepCost": 0.65,
+    "merchantShippingCost": 5.4,
+    "cogs": 7.25,
+    "ppcAdSpendPerUnit": 3.0,
+    "otherCostsPerUnit": 0.5
+  },
+  "guide": [
+    {
+      "id": "how-to-use",
+      "heading": "How to Use This Amazon FBA & FBM Profit Calculator",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "On Amazon US, top-line sales volume can look strong while 15% referral commissions, FBA pick-and-pack weight tiers, Q4 storage surcharges, and Sponsored Products PPC clicks eat through unit margins. Before placing a $5,000 inventory deposit or deciding if an oversized SKU belongs in FBA or Merchant Fulfilled (FBM), run your exact landed costs here."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Toggle between Amazon FBA (Fulfillment by Amazon) and FBM (Merchant Fulfilled) to compare platform fulfillment fees against your own shipping label costs.",
+            "Enter your Selling Price and any Buyer-Paid Shipping (leave at $0.00 for Prime / Free Shipping listings), then select your US Category Referral Fee tier (15% for most categories, with an automatic $0.30 minimum).",
+            "In FBA mode, choose an FBA Size Tier preset or enter your exact Seller Central FBA Fulfillment Fee, estimated Monthly Inventory Storage Fee per unit, and Inbound Freight / Prep Cost.",
+            "Add your Landed COGS, average Amazon PPC Ad Spend per unit sold, and a small Other Costs buffer for returns or damaged units.",
+            "Inspect Net Profit per Unit, Net Margin, ROI, Break-Even Price, and Break-Even ACOS %—the ceiling your PPC campaigns cannot cross without losing money."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "formula-breakdown",
+      "heading": "Amazon US Fee Formula & FBA vs. FBM Example",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Amazon calculates its US referral fee as a percentage of the total sales price paid by the buyer (item price + any buyer-paid shipping + gift wrap), subject to a $0.30 minimum per item. Under FBA, you also pay a fixed per-unit fulfillment fee based on size tier and shipping weight (actual or dimensional weight, whichever is greater), plus monthly storage per cubic foot."
+        },
+        {
+          "type": "formula",
+          "label": "Amazon Unit Profit & Break-Even ACOS Formulas",
+          "expression": "Referral Fee = max($0.30, Gross Revenue × Referral %) | Net Profit = Gross Revenue - Referral Fee - Fulfillment/Shipping - Storage - COGS - PPC Spend - Other | Break-Even ACOS = (Pre-Ad Profit ÷ Gross Revenue) × 100"
+        },
+        {
+          "type": "table",
+          "caption": "Real US Amazon Comparison: $29.99 Home & Kitchen Product (15% Referral, $7.25 COGS, $3.00 PPC)",
+          "headers": ["Line Item", "Amazon FBA (1 lb Tier)", "Merchant Fulfilled (FBM)"],
+          "rows": [
+            ["Selling Price (Prime / Free Ship)", "$29.99", "$29.99"],
+            ["Amazon Referral Fee (15%)", "-$4.50", "-$4.50"],
+            ["FBA Fulfillment + Storage ($4.15 + $0.22)", "-$4.37", "$0.00"],
+            ["Inbound Prep vs. FBM Shipping Label", "-$0.65 (inbound)", "-$5.40 (USPS/UPS)"],
+            ["Landed Product Cost (COGS) + Return Buffer", "-$7.75", "-$7.75"],
+            ["Amazon PPC Spend / Unit (10% TACOS)", "-$3.00", "-$3.00"],
+            ["Net Profit / Unit & Margin", "$9.72 (32.41%)", "$9.34 (31.14%)"],
+            ["Break-Even ACOS (Max PPC %)", "42.41%", "41.14%"]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Why Break-Even ACOS Is the Most Important Number for Amazon PPC",
+          "text": "If your pre-ad profit margin on a $29.99 product is 42.41%, then an ad campaign running at 30% ACOS generates profit on every ad-driven sale, whereas a 50% ACOS campaign loses money on every click unless organic rank lift offsets it. Always set keyword bid caps with Break-Even ACOS in mind."
+        }
+      ]
+    },
+    {
+      "id": "maximize-profit",
+      "heading": "Actionable Tips to Protect Your Amazon US Profit Margin",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "1. Shave 0.25 Inches Off Packaging to Drop an FBA Size Tier"
+        },
+        {
+          "type": "paragraph",
+          "text": "Amazon FBA fulfillment fees jump sharply at dimensional weight and length boundaries (for instance, crossing 18\" × 14\" × 8\" or crossing from 12 oz into the 16 oz bracket). Compressing retail box dimensions by half an inch before mass production routinely saves $0.80 to $1.50 on every single unit shipped."
+        },
+        {
+          "type": "subheading",
+          "text": "2. Watch Q4 Peak Storage & Aged Inventory Surcharges"
+        },
+        {
+          "type": "paragraph",
+          "text": "US FBA storage rates roughly triple from October through December compared to January–September, and inventory sitting past 180–270 days triggers steep aged-inventory surcharges. Send smaller, faster-turning replenishment batches rather than overstocking FBA warehouses."
+        },
+        {
+          "type": "subheading",
+          "text": "3. Test Low-Price FBA or FBM for Bulky / Under-$10 Items"
+        },
+        {
+          "type": "paragraph",
+          "text": "Products priced under $10 qualify for Amazon's Low-Price FBA fee discounts (saving roughly $0.77 per unit on standard sizes), while oversized or heavy items with slow velocity often earn noticeably higher margins via FBM regional ground shipping."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How much does Amazon US charge for FBA and referral fees?",
+      "answer": "Most US Amazon categories charge a 15% referral fee (with a $0.30 minimum), while categories like Consumer Electronics are 8% and Clothing over $20 is 17%. FBA fulfillment fees are added on top and start around ~$3.22 for small standard items, scaling by size tier and shipping weight."
+    },
+    {
+      "question": "What is Break-Even ACOS on Amazon?",
+      "answer": "Break-Even ACOS is equal to your pre-ad profit margin percentage before PPC spend. For example, if you keep $12.00 on a $30.00 sale before advertising (40% pre-ad margin), your Break-Even ACOS is 40%. Any PPC campaign with ACOS below 40% is directly profitable on that sale."
+    },
+    {
+      "question": "When is FBM better than FBA for US sellers?",
+      "answer": "FBM (Fulfilled by Merchant) is often better for oversized, heavy, fragile, or slow-moving SKUs where FBA storage and bulky fulfillment fees erode margins—or as a backup SKU during Q4 FBA restock bottlenecks."
+    },
+    {
+      "question": "Does Amazon calculate the 15% referral fee on shipping too?",
+      "answer": "Yes. If you sell an FBM item for $20.00 plus $5.00 shipping ($25.00 total paid by the buyer), Amazon applies the category referral fee to the full $25.00 ($3.75)."
+    },
+    {
+      "question": "What is a healthy profit margin and ROI for Amazon FBA?",
+      "answer": "Most experienced US private-label and wholesale FBA sellers look for at least a 20% to 30% net margin after all Amazon fees and PPC ads, and a minimum 50% to 100% ROI on landed COGS so capital compounds safely across inventory reorders."
+    }
+  ],
+  "relatedSlugs": [
+    "tiktok-shop-profit-calculator",
+    "shopify-fee-calculator",
+    "etsy-seller-fee-calculator",
+    "roas-break-even-calculator"
+  ]
+}

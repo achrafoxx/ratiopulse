@@ -1,0 +1,148 @@
+{
+  "slug": "email-marketing-roi-calculator",
+  "name": "Email Marketing ROI & Revenue Per Subscriber Calculator",
+  "shortName": "Email Marketing ROI",
+  "icon": "email-roi",
+  "primaryCategory": "marketing-ads",
+  "categories": ["marketing-ads", "ecommerce"],
+  "seoTitle": "Email Marketing ROI Calculator (US) | {{brandName}}",
+  "metaDescription": "Calculate email marketing ROI, net profit, revenue per email, and monthly revenue per subscriber from list size, CTR, CVR, AOV, and ESP cost.",
+  "h1": "Email Marketing ROI & Revenue Per Subscriber Calculator",
+  "intro": "Quantify the exact dollar value of your email list. Enter your subscriber count, monthly sends, open rate, CTR, checkout conversion rate, AOV, gross margin, and Klaviyo/ESP cost to calculate Email ROI %, Net Profit, Revenue per Email Sent, and Revenue per Subscriber.",
+  "cardSummary": "Measure email campaign ROI %, net profit, revenue per email sent, and monthly revenue per subscriber for US stores and newsletters.",
+  "highlights": ["Revenue Per Subscriber", "Margin-Adjusted Email ROI"],
+  "keywords": [
+    "email marketing roi calculator",
+    "revenue per email subscriber calculator",
+    "klaviyo roi calculator",
+    "email conversion revenue calculator",
+    "newsletter monetization calculator"
+  ],
+  "updatedLabel": "Built for US E-commerce, Klaviyo & Newsletter Teams",
+  "presets": {},
+  "defaults": {
+    "listSize": 25000,
+    "campaignsPerMonth": 6,
+    "openRatePercent": 34,
+    "ctrPercent": 1.8,
+    "conversionRatePercent": 4.5,
+    "averageOrderValue": 82,
+    "grossMarginPercent": 60,
+    "monthlyEspCost": 450
+  },
+  "guide": [
+    {
+      "id": "how-to-use",
+      "heading": "How to Use This Email Marketing ROI & Revenue Per Subscriber Calculator",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Email remains the highest-margin owned revenue channel for US e-commerce stores, SaaS brands, and creators—regularly generating 25% to 40% of total store revenue without paying Meta or Google for every click. Yet many brands look only at ESP software cost versus gross attributed revenue without accounting for product gross margins, list hygiene, or how much each active subscriber is actually worth per month."
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Enter your Active Subscriber List Size (the engaged contacts you actually mail—not suppressed or bounced profiles) and how many Campaigns Sent per Month you schedule.",
+            "Input your Average Open Rate % (helpful for checking implied Click-to-Open Rate) and your true Click-Through Rate (CTR % of total delivered emails, typically 1.0%–2.5% for e-commerce campaigns).",
+            "Enter your Landing Page / Checkout Conversion Rate % of email clicks (usually higher than cold traffic—often 3% to 7% for warm buyers) and your Average Order Value (AOV).",
+            "Add your Gross Profit Margin % (after product COGS and fulfillment) and your Monthly ESP Platform & Agency Cost (for example, Klaviyo, Mailchimp, ConvertKit, or retainer fees).",
+            "Review your Monthly Net Email Profit, Margin-Adjusted ROI %, Revenue per Subscriber, and Revenue per Email Sent, then click Copy Summary."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "formula-breakdown",
+      "heading": "Email ROI, Revenue Per Email & Subscriber Value Formulas",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Because Apple Mail Privacy Protection (MPP) pre-loads tracking pixels and inflates open rates across US iOS devices, smart retention marketers anchor financial projections directly on Click-Through Rate (CTR = Clicks ÷ Emails Delivered) and Conversion Rate rather than relying on open rates alone."
+        },
+        {
+          "type": "formula",
+          "label": "Core Email Marketing Economics Formulas",
+          "expression": "Emails Sent = List Size × Sends/Mo | Clicks = Emails Sent × CTR % | Orders = Clicks × Conversion % | Gross Revenue = Orders × AOV | Net Email Profit = (Gross Revenue × Gross Margin %) - ESP Cost | Email ROI % = (Net Email Profit ÷ ESP Cost) × 100"
+        },
+        {
+          "type": "paragraph",
+          "text": "Look at a US Shopify brand with 25,000 active subscribers sending 6 campaigns per month (150,000 emails sent) at a 1.8% CTR (2,700 clicks), 4.5% click-to-order conversion rate (121.5 orders), $82 AOV ($9,963 monthly revenue), 60% gross margin ($5,977.80 gross profit), and a $450/month Klaviyo subscription. That program nets $5,527.80 per month (1,228% margin-adjusted ROI), earning $0.40 per subscriber per month and $0.066 per email sent."
+        },
+        {
+          "type": "table",
+          "caption": "2026 US E-commerce Email Benchmark Scenarios (25,000 Engaged List, $82 AOV, 60% Margin, $450 ESP)",
+          "headers": ["Email Program Tier", "CTR / Click CVR", "Monthly Revenue", "Rev / Subscriber", "Net Profit (After COGS & ESP)"],
+          "rows": [
+            ["Unsegmented Batch Blasts (4 sends/mo)", "0.9% CTR / 2.5% CVR", "$1,845.00", "$0.07 / mo", "$657.00 (146% ROI)"],
+            ["Solid DTC Program (6 sends/mo)", "1.8% CTR / 4.5% CVR", "$9,963.00", "$0.40 / mo", "$5,527.80 (1,228% ROI)"],
+            ["Segmented + Automated Flows (8 sends/mo)", "2.4% CTR / 5.5% CVR", "$21,648.00", "$0.87 / mo", "$12,538.80 (2,786% ROI)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "Why You Should Track Revenue Per Recipient (RPR) Alongside ROI",
+          "text": "A huge ROI percentage looks great on a tiny $45/month plan, but Revenue per Subscriber (monthly revenue ÷ active list size) tells you how much you can afford to pay for a new email lead via Meta Lead Ads or on-site popups. If each subscriber generates $0.60/month ($7.20/year in revenue, or $4.32/year in gross profit), paying $1.50 to acquire an email opt-in pays back in under 5 months."
+        }
+      ]
+    },
+    {
+      "id": "maximize-email-roi",
+      "heading": "Actionable Tips to Double Revenue Per Email Subscriber",
+      "blocks": [
+        {
+          "type": "subheading",
+          "text": "1. Build Your 4 High-Intent Automated Flows Before Adding More Broadcasts"
+        },
+        {
+          "type": "paragraph",
+          "text": "Welcome Series, Abandoned Checkout, Browse Abandonment, and Post-Purchase Replenishment flows regularly convert at 3x to 5x the CTR and CVR of general weekly newsletters, turning a $0.10 revenue-per-recipient broadcast benchmark into $1.50 to $4.00 per recipient from triggered lifecycle traffic."
+        },
+        {
+          "type": "subheading",
+          "text": "2. Prune Unengaged Subscribers Every 90 Days to Lower ESP Bills & Lift Deliverability"
+        },
+        {
+          "type": "paragraph",
+          "text": "Platforms like Klaviyo bill by active profile count, and Gmail/Yahoo sender rules penalize domains that keep emailing unengaged contacts. Suppressing subscribers who haven't clicked or purchased in 120–180 days immediately lowers your Monthly ESP Cost while pushing more of your emails into the Gmail Primary tab instead of Promotions or Spam."
+        },
+        {
+          "type": "subheading",
+          "text": "3. Use One Clear Call-to-Action Above the Fold on Mobile"
+        },
+        {
+          "type": "paragraph",
+          "text": "Over 70% of US retail emails are opened on smartphones. Placing a crisp value proposition and a high-contrast tappable CTA button within the first 400 pixels consistently lifts CTR from 1.1% toward 2.0%+ without increasing send frequency."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is a good Email Marketing ROI in the United States?",
+      "answer": "Industry reports often cite $36 to $42 in gross revenue per $1 spent (3,600%–4,200% revenue return). Once you properly deduct product COGS and fulfillment (margin-adjusted net ROI), well-run US e-commerce email programs typically achieve 500% to 2,000%+ net ROI."
+    },
+    {
+      "question": "What is a good Revenue Per Subscriber per month?",
+      "answer": "For US e-commerce brands, $0.30 to $1.00+ in monthly gross revenue per active engaged subscriber is a strong benchmark (with high-frequency consumables and well-built automated flows often exceeding $1.50/subscriber/month)."
+    },
+    {
+      "question": "What is the difference between CTR and CTOR in email marketing?",
+      "answer": "CTR (Click-Through Rate) divides clicks by total delivered emails (Clicks ÷ Emails Sent), while CTOR (Click-to-Open Rate) divides clicks by opened emails (Clicks ÷ Opens). Because Apple Mail Privacy Protection inflates open counts, CTR is the more reliable metric for revenue forecasting."
+    },
+    {
+      "question": "Why does this calculator multiply email revenue by Gross Margin % before calculating ROI?",
+      "answer": "If an email generates $10,000 in sales on a $400 ESP bill, your true net profit is NOT $9,600—you still had to manufacture and ship the products. Multiplying by Gross Margin % ensures your Email Marketing ROI reflects real bank-account profit."
+    },
+    {
+      "question": "How much should I pay to acquire an email subscriber?",
+      "answer": "Use your Revenue per Subscriber × Gross Margin % to calculate monthly gross profit per subscriber. If a subscriber produces $0.40/month in gross profit ($2.40 over 6 months), keeping your cost per email lead below $1.50 to $2.00 ensures rapid payback."
+    }
+  ],
+  "relatedSlugs": [
+    "ltv-cac-ratio-calculator",
+    "utm-builder-generator",
+    "cpm-cpc-funnel-calculator",
+    "roas-break-even-calculator"
+  ]
+}
