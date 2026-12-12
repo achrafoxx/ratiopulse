@@ -27,6 +27,21 @@ vendor/
 .DS_Store
 Thumbs.db
 
+# AI assistant tools and context files
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+.cursorrules
+.cursor/
+.claude/
+.gemini/
+.antigravity/
+.ai/
+.aider*
+.copilot/
+.windsurf/
+.mlai/
+
 # Logs
 npm-debug.log*
 yarn-debug.log*
