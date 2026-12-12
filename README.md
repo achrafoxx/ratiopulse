@@ -94,4 +94,4 @@ Content files can reference these values with placeholders such as `{{brandName}
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+No license file is included. All rights reserved by the author.
